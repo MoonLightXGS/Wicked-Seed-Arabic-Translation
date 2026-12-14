@@ -1,0 +1,446 @@
+string_key_id	Arabic	Arabic_TMP_visual
+merit_alldone_name	انتهى كل شيء	ءﻲﺷ ﻞﻛ ﻰﻬﺘﻧﺍ
+merit_alldone_desc	أفرغ آلة البيع العجيبة من كل محتوياتها.	.ﺎﻬﺗﺎﻳﻮﺘﺤﻣ ﻞﻛ ﻦﻣ ﺔﺒﻴﺠﻌﻟﺍ ﻊﻴﺒﻟﺍ ﺔﻟﺁ ﻍﺮﻓﺃ
+merit_investigationanimals_name	تحقيق: الحيوانات	ﺕﺎﻧﺍﻮﻴﺤﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationanimals_desc	اعثر على كل ملاحظات الحيوانات الغريبة.	.ﺔﺒﻳﺮﻐﻟﺍ ﺕﺎﻧﺍﻮﻴﺤﻟﺍ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_armoradjusteri_name	خبير الدروع I	I ﻉﻭﺭﺪﻟﺍ ﺮﻴﺒﺧ
+merit_armoradjusteri_desc	ركّب قطعة على درع.	.ﻉﺭﺩ ﻰﻠﻋ ﺔﻌﻄﻗ ﺐﻛﺭ
+merit_armoradjusterii_name	خبير الدروع II	II ﻉﻭﺭﺪﻟﺍ ﺮﻴﺒﺧ
+merit_armoradjusterii_desc	ركّب 3 قطع على درع واحد.	.ﺪﺣﺍﻭ ﻉﺭﺩ ﻰﻠﻋ ﻊﻄﻗ 3 ﺐﻛﺭ
+merit_ascensioni_name	الارتقاء I	I ءﺎﻘﺗﺭﻻﺍ
+merit_ascensioni_desc	بلغ المستوى 5.	.5 ﻯﻮﺘﺴﻤﻟﺍ ﻎﻠﺑ
+merit_ascensionii_name	الارتقاء II	II ءﺎﻘﺗﺭﻻﺍ
+merit_ascensionii_desc	بلغ المستوى 10.	.10 ﻯﻮﺘﺴﻤﻟﺍ ﻎﻠﺑ
+merit_ascensioniii_name	الارتقاء III	III ءﺎﻘﺗﺭﻻﺍ
+merit_ascensioniii_desc	بلغ المستوى 25.	.25 ﻯﻮﺘﺴﻤﻟﺍ ﻎﻠﺑ
+merit_ascensioniv_name	الارتقاء IV	IV ءﺎﻘﺗﺭﻻﺍ
+merit_ascensioniv_desc	بلغ المستوى 50.	.50 ﻯﻮﺘﺴﻤﻟﺍ ﻎﻠﺑ
+merit_ascensionv_name	الارتقاء V	V ءﺎﻘﺗﺭﻻﺍ
+merit_ascensionv_desc	بلغ المستوى 100.	.100 ﻯﻮﺘﺴﻤﻟﺍ ﻎﻠﺑ
+merit_badgermastery_name	إتقان بادجر	ﺮﺟﺩﺎﺑ ﻥﺎﻘﺗﺇ
+merit_badgermastery_desc	اقضِ على 75 عدوًا باستخدام بادجر.	.ﺮﺟﺩﺎﺑ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_barbecue_name	المشواة	ﺓﺍﻮﺸﻤﻟﺍ
+merit_barbecue_desc	ألحق إجمالي 100,000 ضرر ناري تراكمي بمرور الوقت.	.ﺖﻗﻮﻟﺍ ﺭﻭﺮﻤﺑ ﻲﻤﻛﺍﺮﺗ ﻱﺭﺎﻧ ﺭﺮﺿ 100,000 ﻲﻟﺎﻤﺟﺇ ﻖﺤﻟﺃ
+merit_beanjuice_name	عصير البن	ﻦﺒﻟﺍ ﺮﻴﺼﻋ
+merit_beanjuice_desc	اشرب القهوة في منطقة استراحة.	.ﺔﺣﺍﺮﺘﺳﺍ ﺔﻘﻄﻨﻣ ﻲﻓ ﺓﻮﻬﻘﻟﺍ ﺏﺮﺷﺍ
+merit_bellafortunamastery_name	إتقان بيلا فورتونا	ﺎﻧﻮﺗﺭﻮﻓ ﻼﻴﺑ ﻥﺎﻘﺗﺇ
+merit_bellafortunamastery_desc	اقضِ على 75 عدوًا باستخدام بيلا فورتونا.	.ﺎﻧﻮﺗﺭﻮﻓ ﻼﻴﺑ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_bestiarymasteri_name	خبير موسوعة الوحوش I	I ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﺮﻴﺒﺧ
+merit_bestiarymasteri_desc	أكمل 3 سجلات في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﺕﻼﺠﺳ 3 ﻞﻤﻛﺃ
+merit_bestiarymasterii_name	خبير موسوعة الوحوش II	II ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﺮﻴﺒﺧ
+merit_bestiarymasterii_desc	أكمل 10 سجلات في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﺕﻼﺠﺳ 10 ﻞﻤﻛﺃ
+merit_bestiarymasteriii_name	خبير موسوعة الوحوش III	III ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﺮﻴﺒﺧ
+merit_bestiarymasteriii_desc	أكمل 30 سجلًا في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻼﺠﺳ 30 ﻞﻤﻛﺃ
+merit_bestiarymasteriii_unlock	الصياد (زي)	(ﻱﺯ) ﺩﺎﻴﺼﻟﺍ
+merit_bestiarygrandmaster_name	أستاذ موسوعة الوحوش	ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﺫﺎﺘﺳﺃ
+merit_bestiarygrandmaster_desc	أكمل 38 سجلًا في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻼﺠﺳ 38 ﻞﻤﻛﺃ
+merit_bestiaryparagon_name	أسطورة موسوعة الوحوش	ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﺓﺭﻮﻄﺳﺃ
+merit_bestiaryparagon_desc	أكمل 50 سجلًا في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻼﺠﺳ 50 ﻞﻤﻛﺃ
+merit_bestiarytrackeri_name	متتبع الوحوش I	I ﺵﻮﺣﻮﻟﺍ ﻊﺒﺘﺘﻣ
+merit_bestiarytrackeri_desc	دوّن 3 سجلات في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﺕﻼﺠﺳ 3 ﻥﻭﺩ
+merit_bestiarytrackerii_name	متتبع الوحوش II	II ﺵﻮﺣﻮﻟﺍ ﻊﺒﺘﺘﻣ
+merit_bestiarytrackerii_desc	دوّن 20 سجلًا في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻼﺠﺳ 20 ﻥﻭﺩ
+merit_bestiarytrackeriii_name	متتبع الوحوش III	III ﺵﻮﺣﻮﻟﺍ ﻊﺒﺘﺘﻣ
+merit_bestiarytrackeriii_desc	دوّن 38 سجلًا في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻼﺠﺳ 38 ﻥﻭﺩ
+merit_bestiarytrackeriv_name	متتبع الوحوش IV	IV ﺵﻮﺣﻮﻟﺍ ﻊﺒﺘﺘﻣ
+merit_bestiarytrackeriv_desc	دوّن 50 سجلًا في موسوعة الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻼﺠﺳ 50 ﻥﻭﺩ
+merit_blitzmastery_name	إتقان بليتز	ﺰﺘﻴﻠﺑ ﻥﺎﻘﺗﺇ
+merit_blitzmastery_desc	اقضِ على 75 عدوًا باستخدام بليتز.	.ﺰﺘﻴﻠﺑ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_blockeri_name	الصادّ I	I ﺩﺎﺼﻟﺍ
+merit_blockeri_desc	صدّ هجومًا 10 مرات.	.ﺕﺍﺮﻣ 10 ﺎﻣﻮﺠﻫ ﺪﺻ
+merit_blockerii_name	الصادّ II	II ﺩﺎﺼﻟﺍ
+merit_blockerii_desc	صدّ هجومًا 100 مرة.	.ﺓﺮﻣ 100 ﺎﻣﻮﺠﻫ ﺪﺻ
+merit_investigationbrother_name	تحقيق: الأخ	ﺥﻷﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationbrother_desc	اعثر على كل ملاحظات جاكوب.	.ﺏﻮﻛﺎﺟ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_bloodymessi_name	فوضى دموية I	I ﺔﻳﻮﻣﺩ ﻰﺿﻮﻓ
+merit_bloodymessi_desc	اقضِ على 10 أعداء بهجمات ساحقة.	.ﺔﻘﺣﺎﺳ ﺕﺎﻤﺠﻬﺑ ءﺍﺪﻋﺃ 10 ﻰﻠﻋ ﺾﻗﺍ
+merit_bloodymessii_name	فوضى دموية II	II ﺔﻳﻮﻣﺩ ﻰﺿﻮﻓ
+merit_bloodymessii_desc	اقضِ على 50 عدوًا بهجمات ساحقة.	.ﺔﻘﺣﺎﺳ ﺕﺎﻤﺠﻬﺑ ﺍﻭﺪﻋ 50 ﻰﻠﻋ ﺾﻗﺍ
+merit_bloodymessiii_name	فوضى دموية III	III ﺔﻳﻮﻣﺩ ﻰﺿﻮﻓ
+merit_bloodymessiii_desc	اقضِ على 200 عدو بهجمات ساحقة.	.ﺔﻘﺣﺎﺳ ﺕﺎﻤﺠﻬﺑ ﻭﺪﻋ 200 ﻰﻠﻋ ﺾﻗﺍ
+merit_investigationcampers_name	تحقيق: المخيمون	ﻥﻮﻤﻴﺨﻤﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationcampers_desc	اعثر على كل ملاحظات المخيمين المفقودين.	.ﻦﻳﺩﻮﻘﻔﻤﻟﺍ ﻦﻴﻤﻴﺨﻤﻟﺍ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_capacitycarrieri_name	خبير السعة I	I ﺔﻌﺴﻟﺍ ﺮﻴﺒﺧ
+merit_capacitycarrieri_desc	ارفع مستوى سعة سلاح إلى 3.	.3 ﻰﻟﺇ ﺡﻼﺳ ﺔﻌﺳ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_capacitycarrierii_name	خبير السعة II	II ﺔﻌﺴﻟﺍ ﺮﻴﺒﺧ
+merit_capacitycarrierii_desc	ارفع مستوى سعة سلاح إلى 5.	.5 ﻰﻟﺇ ﺡﻼﺳ ﺔﻌﺳ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_capacitycarrieriii_name	خبير السعة III	III ﺔﻌﺴﻟﺍ ﺮﻴﺒﺧ
+merit_capacitycarrieriii_desc	ارفع مستوى سعة سلاح إلى 10.	.10 ﻰﻟﺇ ﺡﻼﺳ ﺔﻌﺳ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_capacitycarrieriv_name	خبير السعة IV	IV ﺔﻌﺴﻟﺍ ﺮﻴﺒﺧ
+merit_capacitycarrieriv_desc	ارفع مستوى سعة سلاح إلى 15.	.15 ﻰﻟﺇ ﺡﻼﺳ ﺔﻌﺳ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_castlecrashermastery_name	إتقان كاسل كراشر	ﺮﺷﺍﺮﻛ ﻞﺳﺎﻛ ﻥﺎﻘﺗﺇ
+merit_castlecrashermastery_desc	اقضِ على 75 عدوًا باستخدام كاسل كراشر.	.ﺮﺷﺍﺮﻛ ﻞﺳﺎﻛ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_cataclysmi_name	الكارثة I	I ﺔﺛﺭﺎﻜﻟﺍ
+merit_cataclysmi_desc	ألحق إجمالي 10,000 ضرر.	.ﺭﺮﺿ 10,000 ﻲﻟﺎﻤﺟﺇ ﻖﺤﻟﺃ
+merit_cataclysmii_name	الكارثة II	II ﺔﺛﺭﺎﻜﻟﺍ
+merit_cataclysmii_desc	ألحق إجمالي 1,000,000 ضرر.	.ﺭﺮﺿ 1,000,000 ﻲﻟﺎﻤﺟﺇ ﻖﺤﻟﺃ
+merit_cataclysmiii_name	الكارثة III	III ﺔﺛﺭﺎﻜﻟﺍ
+merit_cataclysmiii_desc	ألحق إجمالي 10,000,000 ضرر.	.ﺭﺮﺿ 10,000,000 ﻲﻟﺎﻤﺟﺇ ﻖﺤﻟﺃ
+merit_exterminator_name	المبيد	ﺪﻴﺒﻤﻟﺍ
+merit_exterminator_desc	أكمل كل تحديات الإبادة في المختبر.	.ﺮﺒﺘﺨﻤﻟﺍ ﻲﻓ ﺓﺩﺎﺑﻹﺍ ﺕﺎﻳﺪﺤﺗ ﻞﻛ ﻞﻤﻛﺃ
+merit_closedcasketmastery_name	إتقان كلوزد كاسكيت	ﺖﻴﻜﺳﺎﻛ ﺩﺯﻮﻠﻛ ﻥﺎﻘﺗﺇ
+merit_closedcasketmastery_desc	اقضِ على 75 عدوًا باستخدام كلوزد كاسكيت.	.ﺖﻴﻜﺳﺎﻛ ﺩﺯﻮﻠﻛ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_collateraldamage_name	ضرر جانبي	ﻲﺒﻧﺎﺟ ﺭﺮﺿ
+merit_collateraldamage_desc	ألحق الضرر بـ25 عدوًا باستخدام عدو منفجر.	.ﺮﺠﻔﻨﻣ ﻭﺪﻋ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 25ـﺑ ﺭﺮﻀﻟﺍ ﻖﺤﻟﺃ
+merit_combinatori_name	خبير الدمج I	I ﺞﻣﺪﻟﺍ ﺮﻴﺒﺧ
+merit_combinatori_desc	ادمج عنصرين معًا.	.ﺎﻌﻣ ﻦﻳﺮﺼﻨﻋ ﺞﻣﺩﺍ
+merit_combinatorii_name	خبير الدمج II	II ﺞﻣﺪﻟﺍ ﺮﻴﺒﺧ
+merit_combinatorii_desc	ادمج عنصرين معًا 10 مرات.	.ﺕﺍﺮﻣ 10 ﺎﻌﻣ ﻦﻳﺮﺼﻨﻋ ﺞﻣﺩﺍ
+merit_conquerori_name	الفاتح I	I ﺢﺗﺎﻔﻟﺍ
+merit_conquerori_desc	أكمل 10 مواجهات.	.ﺕﺎﻬﺟﺍﻮﻣ 10 ﻞﻤﻛﺃ
+merit_conquerorii_name	الفاتح II	II ﺢﺗﺎﻔﻟﺍ
+merit_conquerorii_desc	أكمل 50 مواجهة.	.ﺔﻬﺟﺍﻮﻣ 50 ﻞﻤﻛﺃ
+merit_conqueroriii_name	الفاتح III	III ﺢﺗﺎﻔﻟﺍ
+merit_conqueroriii_desc	أكمل 200 مواجهة.	.ﺔﻬﺟﺍﻮﻣ 200 ﻞﻤﻛﺃ
+merit_investigationcrawl_name	تحقيق: الممر الزاحف	ﻒﺣﺍﺰﻟﺍ ﺮﻤﻤﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationcrawl_desc	اعثر على كل ملاحظات الممر الزاحف.	.ﻒﺣﺍﺰﻟﺍ ﺮﻤﻤﻟﺍ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_cripple_name	الشلل	ﻞﻠﺸﻟﺍ
+merit_cripple_desc	دمّر 20 جانبًا من جوانب الأعداء.	.ءﺍﺪﻋﻷﺍ ﺐﻧﺍﻮﺟ ﻦﻣ ﺎﺒﻧﺎﺟ 20 ﺮﻣﺩ
+merit_criticalhitteri_name	الضارب الحرج I	I ﺝﺮﺤﻟﺍ ﺏﺭﺎﻀﻟﺍ
+merit_criticalhitteri_desc	ألحق 100 ضربة حرجة.	.ﺔﺟﺮﺣ ﺔﺑﺮﺿ 100 ﻖﺤﻟﺃ
+merit_criticalhitterii_name	الضارب الحرج II	II ﺝﺮﺤﻟﺍ ﺏﺭﺎﻀﻟﺍ
+merit_criticalhitterii_desc	ألحق 500 ضربة حرجة.	.ﺔﺟﺮﺣ ﺔﺑﺮﺿ 500 ﻖﺤﻟﺃ
+merit_dansemacabremastery_name	إتقان دانس ماكابر	ﺮﺑﺎﻛﺎﻣ ﺲﻧﺍﺩ ﻥﺎﻘﺗﺇ
+merit_dansemacabremastery_desc	اقضِ على 75 عدوًا باستخدام دانس ماكابر.	.ﺮﺑﺎﻛﺎﻣ ﺲﻧﺍﺩ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_decaf_name	بلا كافيين	ﻦﻴﻴﻓﺎﻛ ﻼﺑ
+merit_decaf_desc	أكمل اللعبة على أي صعوبة دون شرب أي قهوة.	.ﺓﻮﻬﻗ ﻱﺃ ﺏﺮﺷ ﻥﻭﺩ ﺔﺑﻮﻌﺻ ﻱﺃ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_deliverancemastery_name	إتقان ديليفرانس	ﺲﻧﺍﺮﻔﻴﻠﻳﺩ ﻥﺎﻘﺗﺇ
+merit_deliverancemastery_desc	اقضِ على 75 عدوًا باستخدام ديليفرانس.	.ﺲﻧﺍﺮﻔﻴﻠﻳﺩ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_descendingdeeperi_name	إلى الأعماق I	I ﻕﺎﻤﻋﻷﺍ ﻰﻟﺇ
+merit_descendingdeeperi_desc	أكمل العمق 10 في الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻲﻓ 10 ﻖﻤﻌﻟﺍ ﻞﻤﻛﺃ
+merit_descendingdeeperii_name	إلى الأعماق II	II ﻕﺎﻤﻋﻷﺍ ﻰﻟﺇ
+merit_descendingdeeperii_desc	أكمل العمق 20 في الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻲﻓ 20 ﻖﻤﻌﻟﺍ ﻞﻤﻛﺃ
+merit_descendingdeeperiii_name	إلى الأعماق III	III ﻕﺎﻤﻋﻷﺍ ﻰﻟﺇ
+merit_descendingdeeperiii_desc	أكمل العمق 30 في الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻲﻓ 30 ﻖﻤﻌﻟﺍ ﻞﻤﻛﺃ
+merit_descendingdeeperiv_name	إلى الأعماق IV	IV ﻕﺎﻤﻋﻷﺍ ﻰﻟﺇ
+merit_descendingdeeperiv_desc	أكمل العمق 40 في الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻲﻓ 40 ﻖﻤﻌﻟﺍ ﻞﻤﻛﺃ
+merit_descendingdeeperv_name	إلى الأعماق V	V ﻕﺎﻤﻋﻷﺍ ﻰﻟﺇ
+merit_descendingdeeperv_desc	أكمل العمق 50 في الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻲﻓ 50 ﻖﻤﻌﻟﺍ ﻞﻤﻛﺃ
+merit_despairdestroyer_name	قاهر اليأس	ﺱﺄﻴﻟﺍ ﺮﻫﺎﻗ
+merit_despairdestroyer_desc	أكمل اللعبة على صعوبة اليأس.	.ﺱﺄﻴﻟﺍ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_despairdestroyer_unlock	(زي) البحّارة	ﺓﺭﺎﺤﺒﻟﺍ (ﻱﺯ)
+merit_imperatrix_name	الإمبراطورة العليا	ﺎﻴﻠﻌﻟﺍ ﺓﺭﻮﻃﺍﺮﺒﻣﻹﺍ
+merit_imperatrix_desc	أكمل اللعبة على صعوبة اليأس بتقييم S+. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .S+ ﻢﻴﻴﻘﺘﺑ ﺱﺄﻴﻟﺍ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_imperatrix_unlock	(زي) منتصف الليل	ﻞﻴﻠﻟﺍ ﻒﺼﺘﻨﻣ (ﻱﺯ)
+merit_investigationdiscovery_name	تحقيق: الاكتشاف	ﻑﺎﺸﺘﻛﻻﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationdiscovery_desc	اعثر على كل ملاحظات الاكتشاف.	.ﻑﺎﺸﺘﻛﻻﺍ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_dissolve_name	الإذابة	ﺔﺑﺍﺫﻹﺍ
+merit_dissolve_desc	ألحق إجمالي 100,000 ضرر باستخدام برك الحمض.	.ﺾﻤﺤﻟﺍ ﻙﺮﺑ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺭﺮﺿ 100,000 ﻲﻟﺎﻤﺟﺇ ﻖﺤﻟﺃ
+merit_dodgeball_name	كرة المراوغة	ﺔﻏﻭﺍﺮﻤﻟﺍ ﺓﺮﻛ
+merit_dodgeball_desc	نفّذ سلسلة إجراءات تبدأ برمي حجر يتبعه استخدام سكاكين الرمي.	.ﻲﻣﺮﻟﺍ ﻦﻴﻛﺎﻜﺳ ﻡﺍﺪﺨﺘﺳﺍ ﻪﻌﺒﺘﻳ ﺮﺠﺣ ﻲﻣﺮﺑ ﺃﺪﺒﺗ ﺕﺍءﺍﺮﺟﺇ ﺔﻠﺴﻠﺳ ﺬﻔﻧ
+merit_ellavatormusic_name	موسيقى مصعد إيلا	ﻼﻳﺇ ﺪﻌﺼﻣ ﻰﻘﻴﺳﻮﻣ
+merit_ellavatormusic_desc	دندن بلحن لتمضية الوقت.	.ﺖﻗﻮﻟﺍ ﺔﻴﻀﻤﺘﻟ ﻦﺤﻠﺑ ﻥﺪﻧﺩ
+merit_expeditioneri_name	المستكشف I	I ﻒﺸﻜﺘﺴﻤﻟﺍ
+merit_expeditioneri_desc	بلغ مستوى الرحلة 10.	.10 ﺔﻠﺣﺮﻟﺍ ﻯﻮﺘﺴﻣ ﻎﻠﺑ
+merit_expeditioneri_unlock	الجاذبية (زي)	(ﻱﺯ) ﺔﻴﺑﺫﺎﺠﻟﺍ
+merit_expeditionerii_name	المستكشف II	II ﻒﺸﻜﺘﺴﻤﻟﺍ
+merit_expeditionerii_desc	بلغ مستوى الرحلة 50.	.50 ﺔﻠﺣﺮﻟﺍ ﻯﻮﺘﺴﻣ ﻎﻠﺑ
+merit_expeditioneriii_name	المستكشف III	III ﻒﺸﻜﺘﺴﻤﻟﺍ
+merit_expeditioneriii_desc	بلغ مستوى الرحلة 200.	.200 ﺔﻠﺣﺮﻟﺍ ﻯﻮﺘﺴﻣ ﻎﻠﺑ
+merit_exposeweaknessi_name	كشف الضعف I	I ﻒﻌﻀﻟﺍ ﻒﺸﻛ
+merit_exposeweaknessi_desc	ألحق 25 ضربة مضادة.	.ﺓﺩﺎﻀﻣ ﺔﺑﺮﺿ 25 ﻖﺤﻟﺃ
+merit_exposeweaknessii_name	كشف الضعف II	II ﻒﻌﻀﻟﺍ ﻒﺸﻛ
+merit_exposeweaknessii_desc	ألحق 100 ضربة مضادة.	.ﺓﺩﺎﻀﻣ ﺔﺑﺮﺿ 100 ﻖﺤﻟﺃ
+merit_exposeweaknessiii_name	كشف الضعف III	III ﻒﻌﻀﻟﺍ ﻒﺸﻛ
+merit_exposeweaknessiii_desc	ألحق 250 ضربة مضادة.	.ﺓﺩﺎﻀﻣ ﺔﺑﺮﺿ 250 ﻖﺤﻟﺃ
+merit_investigationhomestead_name	تحقيق: المزرعة	ﺔﻋﺭﺰﻤﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationhomestead_desc	اعثر على كل ملاحظات منزل المزرعة.	.ﺔﻋﺭﺰﻤﻟﺍ ﻝﺰﻨﻣ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_farmer_name	المزارع	ﻉﺭﺍﺰﻤﻟﺍ
+merit_farmer_desc	خذ قسطًا من الراحة في منطقة استراحة وصحتك مكتملة.	.ﺔﻠﻤﺘﻜﻣ ﻚﺘﺤﺻﻭ ﺔﺣﺍﺮﺘﺳﺍ ﺔﻘﻄﻨﻣ ﻲﻓ ﺔﺣﺍﺮﻟﺍ ﻦﻣ ﺎﻄﺴﻗ ﺬﺧ
+merit_firestarteri_name	مشعل النيران I	I ﻥﺍﺮﻴﻨﻟﺍ ﻞﻌﺸﻣ
+merit_firestarteri_desc	أشعل النار في 10 أعداء.	.ءﺍﺪﻋﺃ 10 ﻲﻓ ﺭﺎﻨﻟﺍ ﻞﻌﺷﺃ
+merit_firestarterii_name	مشعل النيران II	II ﻥﺍﺮﻴﻨﻟﺍ ﻞﻌﺸﻣ
+merit_firestarterii_desc	أشعل النار في 50 عدوًا.	.ﺍﻭﺪﻋ 50 ﻲﻓ ﺭﺎﻨﻟﺍ ﻞﻌﺷﺃ
+merit_flawlessboss_name	زعيم بلا إصابات	ﺕﺎﺑﺎﺻﺇ ﻼﺑ ﻢﻴﻋﺯ
+merit_flawlessboss_desc	أكمل مواجهة زعيم دون تلقي أي ضرر.	.ﺭﺮﺿ ﻱﺃ ﻲﻘﻠﺗ ﻥﻭﺩ ﻢﻴﻋﺯ ﺔﻬﺟﺍﻮﻣ ﻞﻤﻛﺃ
+merit_flawlessvictoryi_name	نصر مثالي I	I ﻲﻟﺎﺜﻣ ﺮﺼﻧ
+merit_flawlessvictoryi_desc	أكمل 5 مواجهات دون تلقي أي ضرر.	.ﺭﺮﺿ ﻱﺃ ﻲﻘﻠﺗ ﻥﻭﺩ ﺕﺎﻬﺟﺍﻮﻣ 5 ﻞﻤﻛﺃ
+merit_flawlessvictoryii_name	نصر مثالي II	II ﻲﻟﺎﺜﻣ ﺮﺼﻧ
+merit_flawlessvictoryii_desc	أكمل 20 مواجهة دون تلقي أي ضرر.	.ﺭﺮﺿ ﻱﺃ ﻲﻘﻠﺗ ﻥﻭﺩ ﺔﻬﺟﺍﻮﻣ 20 ﻞﻤﻛﺃ
+merit_fulfilled_name	رضا تام	ﻡﺎﺗ ﺎﺿﺭ
+merit_fulfilled_desc	حقق الرضا التام.	.ﻡﺎﺘﻟﺍ ﺎﺿﺮﻟﺍ ﻖﻘﺣ
+merit_fullpower_name	القوة القصوى	ﻯﻮﺼﻘﻟﺍ ﺓﻮﻘﻟﺍ
+merit_fullpower_desc	نفّذ هجومًا ساحقًا على عدو عند بلوغ مكافأة الترنّح أقصاها.	.ﺎﻫﺎﺼﻗﺃ ﺢﻧﺮﺘﻟﺍ ﺓﺄﻓﺎﻜﻣ ﻍﻮﻠﺑ ﺪﻨﻋ ﻭﺪﻋ ﻰﻠﻋ ﺎﻘﺣﺎﺳ ﺎﻣﻮﺠﻫ ﺬﻔﻧ
+merit_goingdown_name	النزول	ﻝﻭﺰﻨﻟﺍ
+merit_goingdown_desc	اجتز إجمالي 100 عمق في الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻲﻓ ﻖﻤﻋ 100 ﻲﻟﺎﻤﺟﺇ ﺰﺘﺟﺍ
+merit_handlingholderi_name	خبير التحكم I	I ﻢﻜﺤﺘﻟﺍ ﺮﻴﺒﺧ
+merit_handlingholderi_desc	ارفع مستوى التحكم بسلاح إلى 3.	.3 ﻰﻟﺇ ﺡﻼﺴﺑ ﻢﻜﺤﺘﻟﺍ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_handlingholderii_name	خبير التحكم II	II ﻢﻜﺤﺘﻟﺍ ﺮﻴﺒﺧ
+merit_handlingholderii_desc	ارفع مستوى التحكم بسلاح إلى 5.	.5 ﻰﻟﺇ ﺡﻼﺴﺑ ﻢﻜﺤﺘﻟﺍ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_handlingholderiii_name	خبير التحكم III	III ﻢﻜﺤﺘﻟﺍ ﺮﻴﺒﺧ
+merit_handlingholderiii_desc	ارفع مستوى التحكم بسلاح إلى 10.	.10 ﻰﻟﺇ ﺡﻼﺴﺑ ﻢﻜﺤﺘﻟﺍ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_handlingholderiv_name	خبير التحكم IV	IV ﻢﻜﺤﺘﻟﺍ ﺮﻴﺒﺧ
+merit_handlingholderiv_desc	ارفع مستوى التحكم بسلاح إلى 15.	.15 ﻰﻟﺇ ﺡﻼﺴﺑ ﻢﻜﺤﺘﻟﺍ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_hardhacker_name	قاهر الصعب	ﺐﻌﺼﻟﺍ ﺮﻫﺎﻗ
+merit_hardhacker_desc	أكمل اللعبة على الصعوبة الصعبة على الأقل.	.ﻞﻗﻷﺍ ﻰﻠﻋ ﺔﺒﻌﺼﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_hardhacker_unlock	(زي) البهجة	ﺔﺠﻬﺒﻟﺍ (ﻱﺯ)
+merit_empress_name	الإمبراطورة	ﺓﺭﻮﻃﺍﺮﺒﻣﻹﺍ
+merit_empress_desc	أكمل اللعبة على الصعوبة الصعبة على الأقل بتقييم S+. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .S+ ﻢﻴﻴﻘﺘﺑ ﻞﻗﻷﺍ ﻰﻠﻋ ﺔﺒﻌﺼﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_empress_unlock	(زي) المغير	ﺮﻴﻐﻤﻟﺍ (ﻱﺯ)
+merit_hithere_name	أهلًا هناك	ﻙﺎﻨﻫ ﻼﻫﺃ
+merit_hithere_desc	التحديق دليل الاهتمام.	.ﻡﺎﻤﺘﻫﻻﺍ ﻞﻴﻟﺩ ﻖﻳﺪﺤﺘﻟﺍ
+merit_hitless_name	دون إصابة	ﺔﺑﺎﺻﺇ ﻥﻭﺩ
+merit_hitless_desc	أكمل اللعبة دون تلقي ضرر ودون حفظ. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﻆﻔﺣ ﻥﻭﺩﻭ ﺭﺮﺿ ﻲﻘﻠﺗ ﻥﻭﺩ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_howpeculiar_name	كم هو عجيب	ﺐﻴﺠﻋ ﻮﻫ ﻢﻛ
+merit_howpeculiar_desc	احصل على شيء ما من آلة البيع العجيبة.	.ﺔﺒﻴﺠﻌﻟﺍ ﻊﻴﺒﻟﺍ ﺔﻟﺁ ﻦﻣ ﺎﻣ ءﻲﺷ ﻰﻠﻋ ﻞﺼﺣﺍ
+merit_imightneeditlater_name	قد أحتاجه لاحقًا	ﺎﻘﺣﻻ ﻪﺟﺎﺘﺣﺃ ﺪﻗ
+merit_imightneeditlater_desc	أكمل اللعبة ومعك أكثر من 100 ذخيرة عالية القوة.	.ﺓﻮﻘﻟﺍ ﺔﻴﻟﺎﻋ ﺓﺮﻴﺧﺫ 100 ﻦﻣ ﺮﺜﻛﺃ ﻚﻌﻣﻭ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_icecarving_name	نحت الجليد	ﺪﻴﻠﺠﻟﺍ ﺖﺤﻧ
+merit_icecarving_desc	حطّم 25 عدوًا متجمدًا.	.ﺍﺪﻤﺠﺘﻣ ﺍﻭﺪﻋ 25 ﻢﻄﺣ
+merit_illusory_name	الوهم	ﻢﻫﻮﻟﺍ
+merit_illusory_desc	اكشف عن غرفة مخفية.	.ﺔﻴﻔﺨﻣ ﺔﻓﺮﻏ ﻦﻋ ﻒﺸﻛﺍ
+merit_expertinvestigator_name	المحقق الخبير	ﺮﻴﺒﺨﻟﺍ ﻖﻘﺤﻤﻟﺍ
+merit_expertinvestigator_desc	اعثر على 75 ملاحظة.	.ﺔﻈﺣﻼﻣ 75 ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_jewelryrestorer_name	مرمم المجوهرات	ﺕﺍﺮﻫﻮﺠﻤﻟﺍ ﻢﻣﺮﻣ
+merit_jewelryrestorer_desc	أعد بريق تذكار عزيز إلى سابق عهده.	.ﻩﺪﻬﻋ ﻖﺑﺎﺳ ﻰﻟﺇ ﺰﻳﺰﻋ ﺭﺎﻛﺬﺗ ﻖﻳﺮﺑ ﺪﻋﺃ
+merit_bilegorgerbester_name	قاهر ملتهم الصفراء	ءﺍﺮﻔﺼﻟﺍ ﻢﻬﺘﻠﻣ ﺮﻫﺎﻗ
+merit_bilegorgerbester_desc	اقضِ على ملتهم الصفراء.	.ءﺍﺮﻔﺼﻟﺍ ﻢﻬﺘﻠﻣ ﻰﻠﻋ ﺾﻗﺍ
+merit_bilegorgerbasher_name	محطم ملتهم الصفراء	ءﺍﺮﻔﺼﻟﺍ ﻢﻬﺘﻠﻣ ﻢﻄﺤﻣ
+merit_bilegorgerbasher_desc	اقضِ على ملتهم الصفراء دون تنظيف برك الحمض.	.ﺾﻤﺤﻟﺍ ﻙﺮﺑ ﻒﻴﻈﻨﺗ ﻥﻭﺩ ءﺍﺮﻔﺼﻟﺍ ﻢﻬﺘﻠﻣ ﻰﻠﻋ ﺾﻗﺍ
+merit_bloodclutchbester_name	قاهر قابض الدم	ﻡﺪﻟﺍ ﺾﺑﺎﻗ ﺮﻫﺎﻗ
+merit_bloodclutchbester_desc	اهزم قابض الدم.	.ﻡﺪﻟﺍ ﺾﺑﺎﻗ ﻡﺰﻫﺍ
+merit_carvercutter_name	قاطع النحاتين	ﻦﻴﺗﺎﺤﻨﻟﺍ ﻊﻃﺎﻗ
+merit_carvercutter_desc	اهزم النحاتين الذين ينصبون الكمين.	.ﻦﻴﻤﻜﻟﺍ ﻥﻮﺒﺼﻨﻳ ﻦﻳﺬﻟﺍ ﻦﻴﺗﺎﺤﻨﻟﺍ ﻡﺰﻫﺍ
+merit_carvercrusher_name	ساحق النحاتين	ﻦﻴﺗﺎﺤﻨﻟﺍ ﻖﺣﺎﺳ
+merit_carvercrusher_desc	استدرج النحاتين الذين ينصبون الكمين إلى الحمض 15 مرة على الأقل في قتال واحد.	.ﺪﺣﺍﻭ ﻝﺎﺘﻗ ﻲﻓ ﻞﻗﻷﺍ ﻰﻠﻋ ﺓﺮﻣ 15 ﺾﻤﺤﻟﺍ ﻰﻟﺇ ﻦﻴﻤﻜﻟﺍ ﻥﻮﺒﺼﻨﻳ ﻦﻳﺬﻟﺍ ﻦﻴﺗﺎﺤﻨﻟﺍ ﺝﺭﺪﺘﺳﺍ
+merit_causticculler_name	مبيد التاج الكاوي	ﻱﻭﺎﻜﻟﺍ ﺝﺎﺘﻟﺍ ﺪﻴﺒﻣ
+merit_causticculler_desc	اهزم التاج الكاوي.	.ﻱﻭﺎﻜﻟﺍ ﺝﺎﺘﻟﺍ ﻡﺰﻫﺍ
+merit_needabiggerboat_name	نحتاج إلى قارب أكبر	ﺮﺒﻛﺃ ﺏﺭﺎﻗ ﻰﻟﺇ ﺝﺎﺘﺤﻧ
+merit_needabiggerboat_desc	اقضِ على القرش المجنح الأبيض العظيم.	.ﻢﻴﻈﻌﻟﺍ ﺾﻴﺑﻷﺍ ﺢﻨﺠﻤﻟﺍ ﺵﺮﻘﻟﺍ ﻰﻠﻋ ﺾﻗﺍ
+merit_krakencracker_name	محطم الكراكن	ﻦﻛﺍﺮﻜﻟﺍ ﻢﻄﺤﻣ
+merit_krakencracker_desc	اقضِ على ذراع الكراكن.	.ﻦﻛﺍﺮﻜﻟﺍ ﻉﺍﺭﺫ ﻰﻠﻋ ﺾﻗﺍ
+merit_matronmasher_name	ساحق أم الفوريد	ﺪﻳﺭﻮﻔﻟﺍ ﻡﺃ ﻖﺣﺎﺳ
+merit_matronmasher_desc	اهزم أم الفوريد.	.ﺪﻳﺭﻮﻔﻟﺍ ﻡﺃ ﻡﺰﻫﺍ
+merit_orphanobliterator_name	مبيد الأيتام	ﻡﺎﺘﻳﻷﺍ ﺪﻴﺒﻣ
+merit_orphanobliterator_desc	اقضِ على المطاردين الأيتام.	.ﻡﺎﺘﻳﻷﺍ ﻦﻳﺩﺭﺎﻄﻤﻟﺍ ﻰﻠﻋ ﺾﻗﺍ
+merit_vanquishi_name	القضاء I	I ءﺎﻀﻘﻟﺍ
+merit_vanquishi_desc	اقضِ على 50 عدوًا.	.ﺍﻭﺪﻋ 50 ﻰﻠﻋ ﺾﻗﺍ
+merit_vanquishii_name	القضاء II	II ءﺎﻀﻘﻟﺍ
+merit_vanquishii_desc	اقضِ على 200 عدو.	.ﻭﺪﻋ 200 ﻰﻠﻋ ﺾﻗﺍ
+merit_vanquishiii_name	القضاء III	III ءﺎﻀﻘﻟﺍ
+merit_vanquishiii_desc	اقضِ على 500 عدو.	.ﻭﺪﻋ 500 ﻰﻠﻋ ﺾﻗﺍ
+merit_vanquishiv_name	القضاء IV	IV ءﺎﻀﻘﻟﺍ
+merit_vanquishiv_desc	اقضِ على 1,000 عدو.	.ﻭﺪﻋ 1,000 ﻰﻠﻋ ﺾﻗﺍ
+merit_vanquishv_name	القضاء V	V ءﺎﻀﻘﻟﺍ
+merit_vanquishv_desc	اقضِ على 2,000 عدو.	.ﻭﺪﻋ 2,000 ﻰﻠﻋ ﺾﻗﺍ
+merit_savior_name	المنقذة	ﺓﺬﻘﻨﻤﻟﺍ
+merit_savior_desc	اهزم البذرة الشريرة.	.ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ ﻡﺰﻫﺍ
+merit_stalkerstomper_name	محطم المطارد	ﺩﺭﺎﻄﻤﻟﺍ ﻢﻄﺤﻣ
+merit_stalkerstomper_desc	اقضِ على المطارد دون استخدام أي قراد شره.	.ﻩﺮﺷ ﺩﺍﺮﻗ ﻱﺃ ﻡﺍﺪﺨﺘﺳﺍ ﻥﻭﺩ ﺩﺭﺎﻄﻤﻟﺍ ﻰﻠﻋ ﺾﻗﺍ
+merit_stalkersweeper_name	مبيد المطارد	ﺩﺭﺎﻄﻤﻟﺍ ﺪﻴﺒﻣ
+merit_stalkersweeper_desc	اقضِ على المطارد.	.ﺩﺭﺎﻄﻤﻟﺍ ﻰﻠﻋ ﺾﻗﺍ
+merit_titanthrasher_name	محطم العملاق	ﻕﻼﻤﻌﻟﺍ ﻢﻄﺤﻣ
+merit_titanthrasher_desc	اقضِ على السلطعون الشاطر العملاق.	.ﻕﻼﻤﻌﻟﺍ ﺮﻃﺎﺸﻟﺍ ﻥﻮﻌﻄﻠﺴﻟﺍ ﻰﻠﻋ ﺾﻗﺍ
+merit_titanthrasherii_name	محطم العملاق II	II ﻕﻼﻤﻌﻟﺍ ﻢﻄﺤﻣ
+merit_titanthrasherii_desc	دمّر أكياس الحمض لدى السلطعون الشاطر العملاق.	.ﻕﻼﻤﻌﻟﺍ ﺮﻃﺎﺸﻟﺍ ﻥﻮﻌﻄﻠﺴﻟﺍ ﻯﺪﻟ ﺾﻤﺤﻟﺍ ﺱﺎﻴﻛﺃ ﺮﻣﺩ
+merit_titanthrasheriii_name	محطم العملاق III	III ﻕﻼﻤﻌﻟﺍ ﻢﻄﺤﻣ
+merit_titanthrasheriii_desc	دمّر أكياس البيض لدى السلطعون الشاطر العملاق.	.ﻕﻼﻤﻌﻟﺍ ﺮﻃﺎﺸﻟﺍ ﻥﻮﻌﻄﻠﺴﻟﺍ ﻯﺪﻟ ﺾﻴﺒﻟﺍ ﺱﺎﻴﻛﺃ ﺮﻣﺩ
+merit_vilekinvanquisher_name	قاهر الفايلكين	ﻦﻴﻜﻠﻳﺎﻔﻟﺍ ﺮﻫﺎﻗ
+merit_vilekinvanquisher_desc	اقضِ على الفايلكين.	.ﻦﻴﻜﻠﻳﺎﻔﻟﺍ ﻰﻠﻋ ﺾﻗﺍ
+merit_wardenwhacker_name	محطم الحارس	ﺱﺭﺎﺤﻟﺍ ﻢﻄﺤﻣ
+merit_wardenwhacker_desc	اهزم حارس البذرة.	.ﺓﺭﺬﺒﻟﺍ ﺱﺭﺎﺣ ﻡﺰﻫﺍ
+merit_toycollectori_name	جامع الألعاب I	I ﺏﺎﻌﻟﻷﺍ ﻊﻣﺎﺟ
+merit_toycollectori_desc	اعثر على تمثال فارس على صعوبة عادي أو صعب.	.ﺐﻌﺻ ﻭﺃ ﻱﺩﺎﻋ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﺱﺭﺎﻓ ﻝﺎﺜﻤﺗ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_toycollectorii_name	جامع الألعاب II	II ﺏﺎﻌﻟﻷﺍ ﻊﻣﺎﺟ
+merit_toycollectorii_desc	اعثر على 7 تماثيل فرسان على صعوبة عادي أو صعب.	.ﺐﻌﺻ ﻭﺃ ﻱﺩﺎﻋ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﻥﺎﺳﺮﻓ ﻞﻴﺛﺎﻤﺗ 7 ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_toycollectoriii_name	جامع الألعاب III	III ﺏﺎﻌﻟﻷﺍ ﻊﻣﺎﺟ
+merit_toycollectoriii_desc	اعثر على كل تماثيل الفرسان على صعوبة عادي أو صعب.	.ﺐﻌﺻ ﻭﺃ ﻱﺩﺎﻋ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﻥﺎﺳﺮﻔﻟﺍ ﻞﻴﺛﺎﻤﺗ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_toycollectoriii_unlock	(زي) الأحزمة	ﺔﻣﺰﺣﻷﺍ (ﻱﺯ)
+merit_toycollectoriv_name	جامع الألعاب IV	IV ﺏﺎﻌﻟﻷﺍ ﻊﻣﺎﺟ
+merit_toycollectoriv_desc	اعثر على كل تماثيل الفرسان على صعوبة اليأس.	.ﺱﺄﻴﻟﺍ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﻥﺎﺳﺮﻔﻟﺍ ﻞﻴﺛﺎﻤﺗ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_toycollectoriv_unlock	(زي) أونيكس	ﺲﻜﻴﻧﻭﺃ (ﻱﺯ)
+merit_unbeleafable_name	لا يصدق!	!ﻕﺪﺼﻳ ﻻ
+merit_unbeleafable_desc	ألا يوجد شيء أهم لتفعله؟	؟ﻪﻠﻌﻔﺘﻟ ﻢﻫﺃ ءﻲﺷ ﺪﺟﻮﻳ ﻻﺃ
+merit_lighttheway_name	أنر الطريق	ﻖﻳﺮﻄﻟﺍ ﺮﻧﺃ
+merit_lighttheway_desc	أنر الطريق بالكامل.	.ﻞﻣﺎﻜﻟﺎﺑ ﻖﻳﺮﻄﻟﺍ ﺮﻧﺃ
+merit_limitbreaki_name	تحطيم الحدود I	I ﺩﻭﺪﺤﻟﺍ ﻢﻴﻄﺤﺗ
+merit_limitbreaki_desc	ألحق 1,000 ضرر في هجوم واحد.	.ﺪﺣﺍﻭ ﻡﻮﺠﻫ ﻲﻓ ﺭﺮﺿ 1,000 ﻖﺤﻟﺃ
+merit_limitbreakii_name	تحطيم الحدود II	II ﺩﻭﺪﺤﻟﺍ ﻢﻴﻄﺤﺗ
+merit_limitbreakii_desc	ألحق 9,999 ضررًا في هجوم واحد.	.ﺪﺣﺍﻭ ﻡﻮﺠﻫ ﻲﻓ ﺍﺭﺮﺿ 9,999 ﻖﺤﻟﺃ
+merit_limitbreakiii_name	تحطيم الحدود III	III ﺩﻭﺪﺤﻟﺍ ﻢﻴﻄﺤﺗ
+merit_limitbreakiii_desc	ألحق 25,000 ضرر في هجوم واحد.	.ﺪﺣﺍﻭ ﻡﻮﺠﻫ ﻲﻓ ﺭﺮﺿ 25,000 ﻖﺤﻟﺃ
+merit_limitbreakiv_name	تحطيم الحدود IV	IV ﺩﻭﺪﺤﻟﺍ ﻢﻴﻄﺤﺗ
+merit_limitbreakiv_desc	ألحق 99,999 ضررًا في هجوم واحد.	.ﺪﺣﺍﻭ ﻡﻮﺠﻫ ﻲﻓ ﺍﺭﺮﺿ 99,999 ﻖﺤﻟﺃ
+merit_lockedin_name	تركيز تام	ﻡﺎﺗ ﺰﻴﻛﺮﺗ
+merit_lockedin_desc	نفّذ سلسلة إجراءات تبدأ بالتركيز يتبعه 9 أوامر هجوم.	.ﻡﻮﺠﻫ ﺮﻣﺍﻭﺃ 9 ﻪﻌﺒﺘﻳ ﺰﻴﻛﺮﺘﻟﺎﺑ ﺃﺪﺒﺗ ﺕﺍءﺍﺮﺟﺇ ﺔﻠﺴﻠﺳ ﺬﻔﻧ
+merit_masterforager_name	محترف جمع المؤن	ﻥﺆﻤﻟﺍ ﻊﻤﺟ ﻑﺮﺘﺤﻣ
+merit_masterforager_desc	اعثر على كل شجيرات التوت الأزرق الست في جولة لعب واحدة.	.ﺓﺪﺣﺍﻭ ﺐﻌﻟ ﺔﻟﻮﺟ ﻲﻓ ﺖﺴﻟﺍ ﻕﺭﺯﻷﺍ ﺕﻮﺘﻟﺍ ﺕﺍﺮﻴﺠﺷ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_masterofunlocking_name	سيد الأقفال	ﻝﺎﻔﻗﻷﺍ ﺪﻴﺳ
+merit_masterofunlocking_desc	اعثر على كل مفاتيح فتح الأقفال واستخدمها في جولة لعب واحدة.	.ﺓﺪﺣﺍﻭ ﺐﻌﻟ ﺔﻟﻮﺟ ﻲﻓ ﺎﻬﻣﺪﺨﺘﺳﺍﻭ ﻝﺎﻔﻗﻷﺍ ﺢﺘﻓ ﺢﻴﺗﺎﻔﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_investigationmisc_name	تحقيق: متنوعات	ﺕﺎﻋﻮﻨﺘﻣ :ﻖﻴﻘﺤﺗ
+merit_investigationmisc_desc	اعثر على كل الملاحظات المتنوعة.	.ﺔﻋﻮﻨﺘﻤﻟﺍ ﺕﺎﻈﺣﻼﻤﻟﺍ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_truesurvivor_name	الناجي الحقيقي	ﻲﻘﻴﻘﺤﻟﺍ ﻲﺟﺎﻨﻟﺍ
+merit_truesurvivor_desc	أكمل اللعبة على صعوبة اليأس مع تفعيل الناجي الحقيقي. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﻲﻘﻴﻘﺤﻟﺍ ﻲﺟﺎﻨﻟﺍ ﻞﻴﻌﻔﺗ ﻊﻣ ﺱﺄﻴﻟﺍ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_truesurvivor_unlock	(زي) القرمزي	ﻱﺰﻣﺮﻘﻟﺍ (ﻱﺯ)
+merit_movingforwardi_name	المضي قدمًا I	I ﺎﻣﺪﻗ ﻲﻀﻤﻟﺍ
+merit_movingforwardi_desc	أكمل الفصل 1.	.1 ﻞﺼﻔﻟﺍ ﻞﻤﻛﺃ
+merit_movingforwardii_name	المضي قدمًا II	II ﺎﻣﺪﻗ ﻲﻀﻤﻟﺍ
+merit_movingforwardii_desc	أكمل الفصل 2.	.2 ﻞﺼﻔﻟﺍ ﻞﻤﻛﺃ
+merit_movingforwardiii_name	المضي قدمًا III	III ﺎﻣﺪﻗ ﻲﻀﻤﻟﺍ
+merit_movingforwardiii_desc	أكمل الفصل 3.	.3 ﻞﺼﻔﻟﺍ ﻞﻤﻛﺃ
+merit_movingforwardiv_name	المضي قدمًا IV	IV ﺎﻣﺪﻗ ﻲﻀﻤﻟﺍ
+merit_movingforwardiv_desc	أكمل الفصل 4.	.4 ﻞﺼﻔﻟﺍ ﻞﻤﻛﺃ
+merit_movingforwardv_name	المضي قدمًا V	V ﺎﻣﺪﻗ ﻲﻀﻤﻟﺍ
+merit_movingforwardv_desc	أكمل الفصل 5.	.5 ﻞﺼﻔﻟﺍ ﻞﻤﻛﺃ
+merit_movingforwardvi_name	المضي قدمًا VI	VI ﺎﻣﺪﻗ ﻲﻀﻤﻟﺍ
+merit_movingforwardvi_desc	أكمل الفصل 6.	.6 ﻞﺼﻔﻟﺍ ﻞﻤﻛﺃ
+merit_there,muchbetter_name	هكذا أفضل بكثير	ﺮﻴﺜﻜﺑ ﻞﻀﻓﺃ ﺍﺬﻜﻫ
+merit_theremuchbetter_desc	نفّذ إعادة تلقيم غير ضرورية.	.ﺔﻳﺭﻭﺮﺿ ﺮﻴﻏ ﻢﻴﻘﻠﺗ ﺓﺩﺎﻋﺇ ﺬﻔﻧ
+merit_investigationnewspaper_name	تحقيق: الصحف	ﻒﺤﺼﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationnewspaper_desc	اعثر على كل ملاحظات قصاصات الصحف القديمة.	.ﺔﻤﻳﺪﻘﻟﺍ ﻒﺤﺼﻟﺍ ﺕﺎﺻﺎﺼﻗ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_round2_name	الجولة الثانية	ﺔﻴﻧﺎﺜﻟﺍ ﺔﻟﻮﺠﻟﺍ
+merit_round2_desc	أكمل اللعبة في لعبة جديدة+.	.+ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ ﻲﻓ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_round2_unlock	(زي) الشفاف	ﻑﺎﻔﺸﻟﺍ (ﻱﺯ)
+merit_nothanks_name	لا، شكرًا	ﺍﺮﻜﺷ ،ﻻ
+merit_nothanks_desc	من قد يفعل شيئًا كهذا؟	؟ﺍﺬﻬﻛ ﺎﺌﻴﺷ ﻞﻌﻔﻳ ﺪﻗ ﻦﻣ
+merit_usewhatyougot_name	استخدم ما لديك	ﻚﻳﺪﻟ ﺎﻣ ﻡﺪﺨﺘﺳﺍ
+merit_usewhatyougot_desc	أكمل اللعبة دون تغيير سلاحك أو درعك أو إكسسوارك. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﻙﺭﺍﻮﺴﺴﻛﺇ ﻭﺃ ﻚﻋﺭﺩ ﻭﺃ ﻚﺣﻼﺳ ﺮﻴﻴﻐﺗ ﻥﻭﺩ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_usewhatyougot_unlock	(زي) السوكوبوس	ﺱﻮﺑﻮﻛﻮﺴﻟﺍ (ﻱﺯ)
+merit_nohealsneeded_name	لا حاجة للعلاج	ﺝﻼﻌﻠﻟ ﺔﺟﺎﺣ ﻻ
+merit_nohealsneeded_desc	أكمل اللعبة دون العلاج (العناصر والمهارات والقهوة والاستراحة والتنقل السريع) أكثر من 3 مرات. لعبة جديدة فقط.	ﻦﻣ ﺮﺜﻛﺃ (ﻊﻳﺮﺴﻟﺍ ﻞﻘﻨﺘﻟﺍﻭ ﺔﺣﺍﺮﺘﺳﻻﺍﻭ ﺓﻮﻬﻘﻟﺍﻭ ﺕﺍﺭﺎﻬﻤﻟﺍﻭ ﺮﺻﺎﻨﻌﻟﺍ) ﺝﻼﻌﻟﺍ ﻥﻭﺩ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ<br>.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﺕﺍﺮﻣ 3
+merit_normalknocker_name	قاهر العادي	ﻱﺩﺎﻌﻟﺍ ﺮﻫﺎﻗ
+merit_normalknocker_desc	أكمل اللعبة على الصعوبة العادية على الأقل.	.ﻞﻗﻷﺍ ﻰﻠﻋ ﺔﻳﺩﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_normalknocker_unlock	(زي) ملابس النوم	ﻡﻮﻨﻟﺍ ﺲﺑﻼﻣ (ﻱﺯ)
+merit_sovereigness_name	الملكة	ﺔﻜﻠﻤﻟﺍ
+merit_sovereigness_desc	أكمل اللعبة على الصعوبة العادية على الأقل بتقييم S+. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .S+ ﻢﻴﻴﻘﺘﺑ ﻞﻗﻷﺍ ﻰﻠﻋ ﺔﻳﺩﺎﻌﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_sovereigness_unlock	(زي) فينوس	ﺱﻮﻨﻴﻓ (ﻱﺯ)
+merit_nosavesneeded_name	لا حاجة للحفظ	ﻆﻔﺤﻠﻟ ﺔﺟﺎﺣ ﻻ
+merit_nosavesneeded_desc	أكمل اللعبة دون حفظ. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﻆﻔﺣ ﻥﻭﺩ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_nostashneeded_name	لا حاجة للمستودع	ﻉﺩﻮﺘﺴﻤﻠﻟ ﺔﺟﺎﺣ ﻻ
+merit_nostashneeded_desc	أكمل اللعبة دون نقل أي عناصر إلى مستودعك. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﻚﻋﺩﻮﺘﺴﻣ ﻰﻟﺇ ﺮﺻﺎﻨﻋ ﻱﺃ ﻞﻘﻧ ﻥﻭﺩ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_deflectori_name	المتصدّي I	I ﻱﺪﺼﺘﻤﻟﺍ
+merit_deflectori_desc	تصدَّ 10 مرات.	.ﺕﺍﺮﻣ 10 ﺪﺼﺗ
+merit_deflectorii_name	المتصدّي II	II ﻱﺪﺼﺘﻤﻟﺍ
+merit_deflectorii_desc	تصدَّ 50 مرة.	.ﺓﺮﻣ 50 ﺪﺼﺗ
+merit_selfdefense_name	دفاع عن النفس	ﺲﻔﻨﻟﺍ ﻦﻋ ﻉﺎﻓﺩ
+merit_selfdefense_desc	أكمل مواجهة دون الهجوم أو استخدام المهارات أو العناصر.	.ﺮﺻﺎﻨﻌﻟﺍ ﻭﺃ ﺕﺍﺭﺎﻬﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻭﺃ ﻡﻮﺠﻬﻟﺍ ﻥﻭﺩ ﺔﻬﺟﺍﻮﻣ ﻞﻤﻛﺃ
+merit_pinpointi_name	الدقة المتناهية I	I ﺔﻴﻫﺎﻨﺘﻤﻟﺍ ﺔﻗﺪﻟﺍ
+merit_pinpointi_desc	ألحق 25 ضربة جانبية.	.ﺔﻴﺒﻧﺎﺟ ﺔﺑﺮﺿ 25 ﻖﺤﻟﺃ
+merit_pinpointii_name	الدقة المتناهية II	II ﺔﻴﻫﺎﻨﺘﻤﻟﺍ ﺔﻗﺪﻟﺍ
+merit_pinpointii_desc	ألحق 100 ضربة جانبية.	.ﺔﻴﺒﻧﺎﺟ ﺔﺑﺮﺿ 100 ﻖﺤﻟﺃ
+merit_pinpointiii_name	الدقة المتناهية III	III ﺔﻴﻫﺎﻨﺘﻤﻟﺍ ﺔﻗﺪﻟﺍ
+merit_pinpointiii_desc	ألحق 250 ضربة جانبية.	.ﺔﻴﺒﻧﺎﺟ ﺔﺑﺮﺿ 250 ﻖﺤﻟﺃ
+merit_pitcollector_name	جامع الحفرة	ﺓﺮﻔﺤﻟﺍ ﻊﻣﺎﺟ
+merit_pitcollector_desc	اجمع إجمالي 200 عنصر من الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻦﻣ ﺮﺼﻨﻋ 200 ﻲﻟﺎﻤﺟﺇ ﻊﻤﺟﺍ
+merit_pointandshoot_name	صوّب وأطلق	ﻖﻠﻃﺃﻭ ﺏﻮﺻ
+merit_pointandshoot_desc	أكمل ميدان الرماية بما لا يقل عن 50,000 نقطة.	.ﺔﻄﻘﻧ 50,000 ﻦﻋ ﻞﻘﻳ ﻻ ﺎﻤﺑ ﺔﻳﺎﻣﺮﻟﺍ ﻥﺍﺪﻴﻣ ﻞﻤﻛﺃ
+merit_investigationpolice_name	تحقيق: الشرطة	ﺔﻃﺮﺸﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationpolice_desc	اعثر على كل ملاحظات مركز الشرطة.	.ﺔﻃﺮﺸﻟﺍ ﺰﻛﺮﻣ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_popsiclei_name	المثلجات I	I ﺕﺎﺠﻠﺜﻤﻟﺍ
+merit_popsiclei_desc	جمّد 10 أعداء.	.ءﺍﺪﻋﺃ 10 ﺪﻤﺟ
+merit_popsicleii_name	المثلجات II	II ﺕﺎﺠﻠﺜﻤﻟﺍ
+merit_popsicleii_desc	جمّد 50 عدوًا.	.ﺍﻭﺪﻋ 50 ﺪﻤﺟ
+merit_powerproprietori_name	خبير القوة I	I ﺓﻮﻘﻟﺍ ﺮﻴﺒﺧ
+merit_powerproprietori_desc	ارفع مستوى قوة سلاح إلى 3.	.3 ﻰﻟﺇ ﺡﻼﺳ ﺓﻮﻗ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_powerproprietorii_name	خبير القوة II	II ﺓﻮﻘﻟﺍ ﺮﻴﺒﺧ
+merit_powerproprietorii_desc	ارفع مستوى قوة سلاح إلى 5.	.5 ﻰﻟﺇ ﺡﻼﺳ ﺓﻮﻗ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_powerproprietoriii_name	خبير القوة III	III ﺓﻮﻘﻟﺍ ﺮﻴﺒﺧ
+merit_powerproprietoriii_desc	ارفع مستوى قوة سلاح إلى 10.	.10 ﻰﻟﺇ ﺡﻼﺳ ﺓﻮﻗ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_powerproprietoriv_name	خبير القوة IV	IV ﺓﻮﻘﻟﺍ ﺮﻴﺒﺧ
+merit_powerproprietoriv_desc	ارفع مستوى قوة سلاح إلى 15.	.15 ﻰﻟﺇ ﺡﻼﺳ ﺓﻮﻗ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_precisionpossessori_name	خبير الدقة I	I ﺔﻗﺪﻟﺍ ﺮﻴﺒﺧ
+merit_precisionpossessori_desc	ارفع مستوى دقة سلاح إلى 3.	.3 ﻰﻟﺇ ﺡﻼﺳ ﺔﻗﺩ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_precisionposessorii_name	خبير الدقة II	II ﺔﻗﺪﻟﺍ ﺮﻴﺒﺧ
+merit_precisionposessorii_desc	ارفع مستوى دقة سلاح إلى 5.	.5 ﻰﻟﺇ ﺡﻼﺳ ﺔﻗﺩ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_precisionposessoriii_name	خبير الدقة III	III ﺔﻗﺪﻟﺍ ﺮﻴﺒﺧ
+merit_precisionposessoriii_desc	ارفع مستوى دقة سلاح إلى 10.	.10 ﻰﻟﺇ ﺡﻼﺳ ﺔﻗﺩ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_precisionposessoriv_name	خبير الدقة IV	IV ﺔﻗﺪﻟﺍ ﺮﻴﺒﺧ
+merit_precisionposessoriv_desc	ارفع مستوى دقة سلاح إلى 15.	.15 ﻰﻟﺇ ﺡﻼﺳ ﺔﻗﺩ ﻯﻮﺘﺴﻣ ﻊﻓﺭﺍ
+merit_allmixedup_name	اختلاط تام	ﻡﺎﺗ ﻁﻼﺘﺧﺍ
+merit_allmixedup_desc	أكمل اللعبة على أي صعوبة مع تفعيل معدّل العشوائية.	.ﺔﻴﺋﺍﻮﺸﻌﻟﺍ ﻝﺪﻌﻣ ﻞﻴﻌﻔﺗ ﻊﻣ ﺔﺑﻮﻌﺻ ﻱﺃ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_allmixedup_unlock	(زي) ثوب النوم	ﻡﻮﻨﻟﺍ ﺏﻮﺛ (ﻱﺯ)
+merit_reapermastery_name	إتقان ريبر	ﺮﺒﻳﺭ ﻥﺎﻘﺗﺇ
+merit_reapermastery_desc	اقضِ على 75 عدوًا باستخدام ريبر.	.ﺮﺒﻳﺭ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_reduce,reusei_name	قلّل وأعد الاستخدام I	I ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻋﺃﻭ ﻞﻠﻗ
+merit_reduce,reusei_desc	أعد تدوير عنصر.	.ﺮﺼﻨﻋ ﺮﻳﻭﺪﺗ ﺪﻋﺃ
+merit_reduce,reuseii_name	قلّل وأعد الاستخدام II	II ﻡﺍﺪﺨﺘﺳﻻﺍ ﺪﻋﺃﻭ ﻞﻠﻗ
+merit_reduce,reuseii_desc	أعد تدوير 20 عنصرًا.	.ﺍﺮﺼﻨﻋ 20 ﺮﻳﻭﺪﺗ ﺪﻋﺃ
+merit_revelationmastery_name	إتقان ريفيليشن	ﻦﺸﻴﻠﻴﻔﻳﺭ ﻥﺎﻘﺗﺇ
+merit_revelationmastery_desc	اقضِ على 75 عدوًا باستخدام ريفيليشن.	.ﻦﺸﻴﻠﻴﻔﻳﺭ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_saycheese_name	ابتسم للكاميرا!	!ﺍﺮﻴﻣﺎﻜﻠﻟ ﻢﺴﺘﺑﺍ
+merit_saycheese_desc	ادخل وضع التصوير.	.ﺮﻳﻮﺼﺘﻟﺍ ﻊﺿﻭ ﻞﺧﺩﺍ
+merit_investigationseaside_name	تحقيق: الساحل	ﻞﺣﺎﺴﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationseaside_desc	اعثر على كل ملاحظات سي سايد سيكس.	.ﺲﻜﻴﺳ ﺪﻳﺎﺳ ﻲﺳ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_skillfuli_name	الماهر I	I ﺮﻫﺎﻤﻟﺍ
+merit_skillfuli_desc	استخدم المهارات 10 مرات إجمالًا.	.ﻻﺎﻤﺟﺇ ﺕﺍﺮﻣ 10 ﺕﺍﺭﺎﻬﻤﻟﺍ ﻡﺪﺨﺘﺳﺍ
+merit_skillfulii_name	الماهر II	II ﺮﻫﺎﻤﻟﺍ
+merit_skillfulii_desc	استخدم المهارات 50 مرة إجمالًا.	.ﻻﺎﻤﺟﺇ ﺓﺮﻣ 50 ﺕﺍﺭﺎﻬﻤﻟﺍ ﻡﺪﺨﺘﺳﺍ
+merit_speedrunnernormal_name	عدّاء السرعة (عادي)	(ﻱﺩﺎﻋ) ﺔﻋﺮﺴﻟﺍ ءﺍﺪﻋ
+merit_speedrunnernormal_desc	أكمل اللعبة في أقل من 3 ساعات على أي صعوبة. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﺔﺑﻮﻌﺻ ﻱﺃ ﻰﻠﻋ ﺕﺎﻋﺎﺳ 3 ﻦﻣ ﻞﻗﺃ ﻲﻓ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_speedrunnernormal_unlock	(زي) غايا	ﺎﻳﺎﻏ (ﻱﺯ)
+merit_speedrunnerhard_name	عدّاء السرعة (صعب)	(ﺐﻌﺻ) ﺔﻋﺮﺴﻟﺍ ءﺍﺪﻋ
+merit_speedrunnerhard_desc	أكمل اللعبة في أقل من 3 ساعات و30 دقيقة على الصعوبة الصعبة على الأقل. لعبة جديدة فقط.	ﺔﺒﻌﻟ .ﻞﻗﻷﺍ ﻰﻠﻋ ﺔﺒﻌﺼﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻰﻠﻋ ﺔﻘﻴﻗﺩ 30ﻭ ﺕﺎﻋﺎﺳ 3 ﻦﻣ ﻞﻗﺃ ﻲﻓ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ<br>.ﻂﻘﻓ ﺓﺪﻳﺪﺟ
+merit_speedrunnerhard_unlock	(زي) فتحة المفتاح	ﺡﺎﺘﻔﻤﻟﺍ ﺔﺤﺘﻓ (ﻱﺯ)
+merit_speedrunnerdespair_name	عدّاء السرعة (اليأس)	(ﺱﺄﻴﻟﺍ) ﺔﻋﺮﺴﻟﺍ ءﺍﺪﻋ
+merit_speedrunnerdespair_desc	أكمل اللعبة في أقل من 4 ساعات على صعوبة اليأس. لعبة جديدة فقط.	.ﻂﻘﻓ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ .ﺱﺄﻴﻟﺍ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﺕﺎﻋﺎﺳ 4 ﻦﻣ ﻞﻗﺃ ﻲﻓ ﺔﺒﻌﻠﻟﺍ ﻞﻤﻛﺃ
+merit_speedrunnerdespair_unlock	(زي) القاتلة	ﺔﻠﺗﺎﻘﻟﺍ (ﻱﺯ)
+merit_investigationsquad_name	تحقيق: الفرقة	ﺔﻗﺮﻔﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationsquad_desc	اعثر على كل ملاحظات فرقة الألغاز.	.ﺯﺎﻐﻟﻷﺍ ﺔﻗﺮﻓ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_staggereri_name	مسبب الترنّح I	I ﺢﻧﺮﺘﻟﺍ ﺐﺒﺴﻣ
+merit_staggereri_desc	تسبّب في ترنّح الأعداء 10 مرات.	.ﺕﺍﺮﻣ 10 ءﺍﺪﻋﻷﺍ ﺢﻧﺮﺗ ﻲﻓ ﺐﺒﺴﺗ
+merit_staggererii_name	مسبب الترنّح II	II ﺢﻧﺮﺘﻟﺍ ﺐﺒﺴﻣ
+merit_staggererii_desc	تسبّب في ترنّح الأعداء 50 مرة.	.ﺓﺮﻣ 50 ءﺍﺪﻋﻷﺍ ﺢﻧﺮﺗ ﻲﻓ ﺐﺒﺴﺗ
+merit_staggereriii_name	مسبب الترنّح III	III ﺢﻧﺮﺘﻟﺍ ﺐﺒﺴﻣ
+merit_staggereriii_desc	تسبّب في ترنّح الأعداء 200 مرة.	.ﺓﺮﻣ 200 ءﺍﺪﻋﻷﺍ ﺢﻧﺮﺗ ﻲﻓ ﺐﺒﺴﺗ
+merit_investigationthepit_name	تحقيق: الحفرة	ﺓﺮﻔﺤﻟﺍ :ﻖﻴﻘﺤﺗ
+merit_investigationthepit_desc	اعثر على كل ملاحظات الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﺕﺎﻈﺣﻼﻣ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_topsecret_name	سري للغاية	ﺔﻳﺎﻐﻠﻟ ﻱﺮﺳ
+merit_topsecret_desc	احصل على سلاح سري للغاية.	.ﺔﻳﺎﻐﻠﻟ ﻱﺮﺳ ﺡﻼﺳ ﻰﻠﻋ ﻞﺼﺣﺍ
+merit_treasuretrove_name	كنز دفين	ﻦﻴﻓﺩ ﺰﻨﻛ
+merit_treasuretrove_desc	اكتشف غرفة مليئة بالغنائم في الحفرة.	.ﺓﺮﻔﺤﻟﺍ ﻲﻓ ﻢﺋﺎﻨﻐﻟﺎﺑ ﺔﺌﻴﻠﻣ ﺔﻓﺮﻏ ﻒﺸﺘﻛﺍ
+merit_ultimaniacmastery_name	إتقان ألتيمانياك	ﻙﺎﻴﻧﺎﻤﻴﺘﻟﺃ ﻥﺎﻘﺗﺇ
+merit_ultimaniacmastery_desc	اقضِ على 75 عدوًا باستخدام ألتيمانياك.	.ﻙﺎﻴﻧﺎﻤﻴﺘﻟﺃ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_ultimatearmor_name	الدرع المطلق	ﻖﻠﻄﻤﻟﺍ ﻉﺭﺪﻟﺍ
+merit_ultimatearmor_desc	احصل على الدرع المطلق.	.ﻖﻠﻄﻤﻟﺍ ﻉﺭﺪﻟﺍ ﻰﻠﻋ ﻞﺼﺣﺍ
+merit_valkyriemastery_name	إتقان فالكيري	ﻱﺮﻴﻜﻟﺎﻓ ﻥﺎﻘﺗﺇ
+merit_valkyriemastery_desc	اقضِ على 75 عدوًا باستخدام فالكيري.	.ﻱﺮﻴﻜﻟﺎﻓ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_propuzzler_name	محترف الألغاز	ﺯﺎﻐﻟﻷﺍ ﻑﺮﺘﺤﻣ
+merit_propuzzler_desc	حل اللغز المرتبط بالملاحظة الغامضة في الكوخ رقم 6.	.6 ﻢﻗﺭ ﺥﻮﻜﻟﺍ ﻲﻓ ﺔﻀﻣﺎﻐﻟﺍ ﺔﻈﺣﻼﻤﻟﺎﺑ ﻂﺒﺗﺮﻤﻟﺍ ﺰﻐﻠﻟﺍ ﻞﺣ
+merit_weaponworkeri_name	خبير الأسلحة I	I ﺔﺤﻠﺳﻷﺍ ﺮﻴﺒﺧ
+merit_weaponworkeri_desc	ركّب قطعة في سلاح.	.ﺡﻼﺳ ﻲﻓ ﺔﻌﻄﻗ ﺐﻛﺭ
+merit_weaponworkerii_name	خبير الأسلحة II	II ﺔﺤﻠﺳﻷﺍ ﺮﻴﺒﺧ
+merit_weaponworkerii_desc	ركّب 3 قطع في سلاح واحد.	.ﺪﺣﺍﻭ ﺡﻼﺳ ﻲﻓ ﻊﻄﻗ 3 ﺐﻛﺭ
+merit_wingmanmastery_name	إتقان وينغمان	ﻥﺎﻤﻐﻨﻳﻭ ﻥﺎﻘﺗﺇ
+merit_wingmanmastery_desc	اقضِ على 75 عدوًا باستخدام وينغمان.	.ﻥﺎﻤﻐﻨﻳﻭ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_daywalker_name	السائر نهارًا	ﺍﺭﺎﻬﻧ ﺮﺋﺎﺴﻟﺍ
+merit_daywalker_desc	زُر الساحل خلال النهار.	.ﺭﺎﻬﻨﻟﺍ ﻝﻼﺧ ﻞﺣﺎﺴﻟﺍ ﺭﺯ
+merit_vagabondmastery_name	إتقان فاغابوند	ﺪﻧﻮﺑﺎﻏﺎﻓ ﻥﺎﻘﺗﺇ
+merit_vagabondmastery_desc	اقضِ على 75 عدوًا باستخدام فاغابوند.	.ﺪﻧﻮﺑﺎﻏﺎﻓ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_lastwordmastery_name	إتقان لاست وورد	ﺩﺭﻭﻭ ﺖﺳﻻ ﻥﺎﻘﺗﺇ
+merit_lastwordmastery_desc	اقضِ على 75 عدوًا باستخدام لاست وورد.	.ﺩﺭﻭﻭ ﺖﺳﻻ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_soldiermastery_name	إتقان سولجر	ﺮﺠﻟﻮﺳ ﻥﺎﻘﺗﺇ
+merit_soldiermastery_desc	اقضِ على 75 عدوًا باستخدام سولجر.	.ﺮﺠﻟﻮﺳ ﻡﺍﺪﺨﺘﺳﺎﺑ ﺍﻭﺪﻋ 75 ﻰﻠﻋ ﺾﻗﺍ
+merit_movingforwardvii_name	الناجية الأخيرة	ﺓﺮﻴﺧﻷﺍ ﺔﻴﺟﺎﻨﻟﺍ
+merit_movingforwardvii_desc	أكمل الخاتمة: بزوغ الفجر.	.ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ ﻞﻤﻛﺃ
+merit_toycollectorv_name	جامع الألعاب V	V ﺏﺎﻌﻟﻷﺍ ﻊﻣﺎﺟ
+merit_toycollectorv_desc	اعثر على كل تماثيل الفرسان في بزوغ الفجر.	.ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ ﻲﻓ ﻥﺎﺳﺮﻔﻟﺍ ﻞﻴﺛﺎﻤﺗ ﻞﻛ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_toycollectorv_unlock	(زي) عاشقة الأزياء	ءﺎﻳﺯﻷﺍ ﺔﻘﺷﺎﻋ (ﻱﺯ)
+merit_dismantleri_name	المفكّك I	I ﻚﻜﻔﻤﻟﺍ
+merit_dismantleri_desc	دمّر 25 جسمًا.	.ﺎﻤﺴﺟ 25 ﺮﻣﺩ
+merit_dismantlerii_name	المفكّك II	II ﻚﻜﻔﻤﻟﺍ
+merit_dismantlerii_desc	دمّر 150 جسمًا.	.ﺎﻤﺴﺟ 150 ﺮﻣﺩ
+merit_speedrunnerdaybreak_name	الناجية السريعة	ﺔﻌﻳﺮﺴﻟﺍ ﺔﻴﺟﺎﻨﻟﺍ
+merit_speedrunnerdaybreak_desc	أكمل الخاتمة: بزوغ الفجر قبل اليوم 4.	.4 ﻡﻮﻴﻟﺍ ﻞﺒﻗ ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ ﻞﻤﻛﺃ
+merit_daybreakhardcompletion_name	ملكة الصراخ	ﺥﺍﺮﺼﻟﺍ ﺔﻜﻠﻣ
+merit_daybreakhardcompletion_desc	أكمل الخاتمة: بزوغ الفجر على الصعوبة الصعبة.	.ﺔﺒﻌﺼﻟﺍ ﺔﺑﻮﻌﺼﻟﺍ ﻰﻠﻋ ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ ﻞﻤﻛﺃ
+merit_daybreakhardcompletion_unlock	(زي) الخزامى	ﻰﻣﺍﺰﺨﻟﺍ (ﻱﺯ)
+merit_cleanup_name	التنظيف	ﻒﻴﻈﻨﺘﻟﺍ
+merit_cleanup_desc	اعثر على مكان لتتنظف فيه في الخاتمة: بزوغ الفجر.	.ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ ﻲﻓ ﻪﻴﻓ ﻒﻈﻨﺘﺘﻟ ﻥﺎﻜﻣ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_findvagabond_name	كثيرة الترحال	ﻝﺎﺣﺮﺘﻟﺍ ﺓﺮﻴﺜﻛ
+merit_findvagabond_desc	اعثر على فاغابوند.	.ﺪﻧﻮﺑﺎﻏﺎﻓ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_findlastword_name	قاطع الحديث	ﺚﻳﺪﺤﻟﺍ ﻊﻃﺎﻗ
+merit_findlastword_desc	اعثر على لاست وورد.	.ﺩﺭﻭﻭ ﺖﺳﻻ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_findsoldier_name	اصمد	ﺪﻤﺻﺍ
+merit_findsoldier_desc	اعثر على سولجر.	.ﺮﺠﻟﻮﺳ ﻰﻠﻋ ﺮﺜﻋﺍ
+merit_fixerupperi_name	المصلح I	I ﺢﻠﺼﻤﻟﺍ
+merit_fixerupperi_desc	طوّر أحد جوانب البلدة.	.ﺓﺪﻠﺒﻟﺍ ﺐﻧﺍﻮﺟ ﺪﺣﺃ ﺭﻮﻃ
+merit_fixerupperii_name	المصلح II	II ﺢﻠﺼﻤﻟﺍ
+merit_fixerupperii_desc	نفّذ كل تطويرات البلدة مرة واحدة على الأقل.	.ﻞﻗﻷﺍ ﻰﻠﻋ ﺓﺪﺣﺍﻭ ﺓﺮﻣ ﺓﺪﻠﺒﻟﺍ ﺕﺍﺮﻳﻮﻄﺗ ﻞﻛ ﺬﻔﻧ
+merit_resourcefuli_name	التدبير I	I ﺮﻴﺑﺪﺘﻟﺍ
+merit_resourcefuli_desc	اصنع عنصرًا.	.ﺍﺮﺼﻨﻋ ﻊﻨﺻﺍ
+merit_resourcefulii_name	التدبير II	II ﺮﻴﺑﺪﺘﻟﺍ
+merit_resourcefulii_desc	اصنع كل العناصر الممكنة.	.ﺔﻨﻜﻤﻤﻟﺍ ﺮﺻﺎﻨﻌﻟﺍ ﻞﻛ ﻊﻨﺻﺍ
+merit_longnight_name	ليلة طويلة	ﺔﻠﻳﻮﻃ ﺔﻠﻴﻟ
+merit_longnight_desc	انجُ من ليلة في الخاتمة: بزوغ الفجر.	.ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ ﻲﻓ ﺔﻠﻴﻟ ﻦﻣ ﺞﻧﺍ
+merit_lakemonster_name	وحش البحيرة	ﺓﺮﻴﺤﺒﻟﺍ ﺶﺣﻭ
+merit_lakemonster_desc	اقضِ على وحش البحيرة.	.ﺓﺮﻴﺤﺒﻟﺍ ﺶﺣﻭ ﻰﻠﻋ ﺾﻗﺍ

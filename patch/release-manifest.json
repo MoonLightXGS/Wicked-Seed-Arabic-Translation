@@ -1,0 +1,116 @@
+{
+  "release": "1.1",
+  "installerFilename": "Wicked_Seed_Arabic_Setup_v1.1.exe",
+  "installerSha256": "0c79d23333390fc2d6672cd2bf420b8622d82df3101a9332f9de3df90ed664d7",
+  "installerSize": 1277952,
+  "releaseCoffTimestamp": 1797250567,
+  "releasePeChecksum": 1331293,
+  "deltaSha256": "1dcdb84daf3025781febac6b190f9dbd34dc8a357b5f9c41eac7c00b010b7eb6",
+  "deltaSize": 1245316,
+  "fontSha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+  "files": [
+    {
+      "file": "resources.assets",
+      "originalSize": 181282600,
+      "originalSha256": "D56E041DF1F1D97006CA2CA18FBB3AFAF98698D0D413C896BA3DD6C326251E6B",
+      "patchedSize": 181452776,
+      "patchedSha256": "22E8DECD0C08C5A8830506F31F163E14964EA90B3DD825A35915598451C421E9",
+      "operations": [
+        {
+          "offset": 0,
+          "oldLength": 50160,
+          "newLength": 50160,
+          "blob": "resources.assets.metadata.bin",
+          "sha256": "7B9A7B96A162CF34EEB2DE49BEE83FD0EFD094B1C3C6988E971B0EA51F8E3042"
+        },
+        {
+          "offset": 104196480,
+          "oldLength": 92632,
+          "newLength": 106248,
+          "blob": "resources.assets.139.bin",
+          "sha256": "2DF7F6530F7BEE2921B4E794B668B26B8732A85CA099C261167144A1908F31C7"
+        },
+        {
+          "offset": 104292408,
+          "oldLength": 176120,
+          "newLength": 204128,
+          "blob": "resources.assets.141.bin",
+          "sha256": "AE959269F7EFAF4C3CD144E0247F65EDDCE0D620210C0D91E686792311610AFE"
+        },
+        {
+          "offset": 104468528,
+          "oldLength": 110624,
+          "newLength": 127328,
+          "blob": "resources.assets.142.bin",
+          "sha256": "B1839AD8B3FE4D16DF74DE68BD0B4E45372695A7E3C3C464BDA05B8690772987"
+        },
+        {
+          "offset": 104579152,
+          "oldLength": 204184,
+          "newLength": 236216,
+          "blob": "resources.assets.143.bin",
+          "sha256": "5D7CB4548FEABE5CA13110AB1C72BF469A9FC83FC2210CD987A94CD92C6D1E11"
+        },
+        {
+          "offset": 104788568,
+          "oldLength": 87976,
+          "newLength": 100448,
+          "blob": "resources.assets.147.bin",
+          "sha256": "E2195092CDD3A29CE039FED1A681001615A3EEB7660E580C61C929D3A73676F7"
+        },
+        {
+          "offset": 104876544,
+          "oldLength": 468144,
+          "newLength": 535472,
+          "blob": "resources.assets.148.bin",
+          "sha256": "937FCE337EA821DAB99961EB2E340EF534BB031DC18370B327010281F9D5571E"
+        },
+        {
+          "offset": 108913904,
+          "oldLength": 272,
+          "newLength": 288,
+          "blob": "resources.assets.1447.bin",
+          "sha256": "37293452939D80A53E791ADE90BDB85745416E1DD43015AF44FFE21726855B11"
+        }
+      ],
+      "testSize": 181310624,
+      "testSha256": "BAD1BE25E29C1E39EEB4779B2E3D336DC99488F2F566281F6766222143BEA752",
+      "deltaOffset": 0,
+      "deltaLength": 423537
+    },
+    {
+      "file": "sharedassets0.assets",
+      "originalSize": 370899160,
+      "originalSha256": "25146EE1C787C3EE7A6A42AF178E8E9AA5FE7C8A1BD04E64D8F6D38390E38BBE",
+      "patchedSize": 371308680,
+      "patchedSha256": "40BA34A979015266D2293AFE207787431E70AB3FB65D381AB17A6E4A9D33294B",
+      "operations": [
+        {
+          "offset": 0,
+          "oldLength": 140912,
+          "newLength": 140912,
+          "blob": "sharedassets0.assets.metadata.bin",
+          "sha256": "31B664BDF99254DA6509A368AB59ADC7218DBB04EA89DCAEA8F6DBDC3A6876CF"
+        },
+        {
+          "offset": 367218312,
+          "oldLength": 352464,
+          "newLength": 761984,
+          "blob": "sharedassets0.assets.2154.bin",
+          "sha256": "88BB7B97DB248D65A51EE11A9CC31DC12239D6C6BFE50DC3589FF339C0C87C57"
+        },
+        {
+          "offset": 370834560,
+          "oldLength": 1160,
+          "newLength": 1160,
+          "blob": "sharedassets0.assets.5469.bin",
+          "sha256": "1EE2E4E0F6AB48C5AC7EBFAD94FEDBAB65B6ECC33490D3CFB26101E9F9ED08B3"
+        }
+      ],
+      "testSize": 371308680,
+      "testSha256": "40BA34A979015266D2293AFE207787431E70AB3FB65D381AB17A6E4A9D33294B",
+      "deltaOffset": 423537,
+      "deltaLength": 821779
+    }
+  ]
+}

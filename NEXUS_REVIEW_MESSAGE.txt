@@ -1,0 +1,25 @@
+Hello Nexus Mods team,
+
+Thank you for reviewing my Wicked Seed Arabic translation mod.
+
+I have published the complete source and reproducible build instructions for
+the actual v1.1 Windows installer here:
+[INSERT YOUR PUBLIC GITHUB REPOSITORY URL]
+
+The repository includes the installer C source, the exact embedded
+differential patch, the Arabic localization source, file and release hashes,
+the deterministic build script, and a SECURITY_REVIEW.md entry point for
+reviewers.
+
+The v1.1 release SHA-256 is:
+0c79d23333390fc2d6672cd2bf420b8622d82df3101a9332f9de3df90ed664d7
+
+The installer can be rebuilt byte-for-byte from the repository using the
+documented toolchain. It is unsigned, operates offline, checks the original
+files before patching, and keeps verified backups. No complete original game
+assets are included.
+
+Could you please review the source and the quarantined upload, and let me know
+if anything else is required?
+
+Thank you.

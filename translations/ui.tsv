@@ -1,0 +1,871 @@
+string_key_id	Arabic	Arabic_TMP_visual
+main_menu_continue_game	متابعة	ﺔﻌﺑﺎﺘﻣ
+main_menu_new_game	لعبة جديدة	ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ
+main_menu_load_game	تحميل اللعبة	ﺔﺒﻌﻠﻟﺍ ﻞﻴﻤﺤﺗ
+main_menu_settings	الخيارات	ﺕﺍﺭﺎﻴﺨﻟﺍ
+main_menu_extras	الإضافات	ﺕﺎﻓﺎﺿﻹﺍ
+main_menu_results	النتائج	ﺞﺋﺎﺘﻨﻟﺍ
+main_menu_exit	خروج	ﺝﻭﺮﺧ
+settings_language	اللغة	ﺔﻐﻠﻟﺍ
+language_english	العربية	ﺔﻴﺑﺮﻌﻟﺍ
+language_japanese	اليابانية	ﺔﻴﻧﺎﺑﺎﻴﻟﺍ
+language_simplified_chinese	الصينية المبسطة	ﺔﻄﺴﺒﻤﻟﺍ ﺔﻴﻨﻴﺼﻟﺍ
+language_russian	الروسية	ﺔﻴﺳﻭﺮﻟﺍ
+language_brazilian_portuguese	البرتغالية البرازيلية	ﺔﻴﻠﻳﺯﺍﺮﺒﻟﺍ ﺔﻴﻟﺎﻐﺗﺮﺒﻟﺍ
+ui_gamemodifiers_label	معدّلات اللعبة	ﺔﺒﻌﻠﻟﺍ ﺕﻻﺪﻌﻣ
+ui_choosedifficulty_label	اختر مستوى الصعوبة	ﺔﺑﻮﻌﺼﻟﺍ ﻯﻮﺘﺴﻣ ﺮﺘﺧﺍ
+ui_activemodifiers_label	المعدّلات النشطة	ﺔﻄﺸﻨﻟﺍ ﺕﻻﺪﻌﻤﻟﺍ
+ui_chapter_label	الفصل	ﻞﺼﻔﻟﺍ
+ui_objective_label	الهدف	ﻑﺪﻬﻟﺍ
+ui_norandomizations_label	لم يُفعّل أي نظام عشوائي.	.ﻲﺋﺍﻮﺸﻋ ﻡﺎﻈﻧ ﻱﺃ ﻞﻌﻔﻳ ﻢﻟ
+ui_randomizershuffle_label	ستظل جميع العناصر موجودة، لكن ستتبدل أماكنها.<br><br>ستبقى مواقع المواجهات كما هي، لكن الأعداء في كل مواجهة سيكونون عشوائيين.<br><br>ستتناسب قوة الأعداء مع المنطقة التي يظهرون فيها.	.ﺎﻬﻨﻛﺎﻣﺃ ﻝﺪﺒﺘﺘﺳ ﻦﻜﻟ ،ﺓﺩﻮﺟﻮﻣ ﺮﺻﺎﻨﻌﻟﺍ ﻊﻴﻤﺟ ﻞﻈﺘﺳ<br><br>.ﻦﻴﻴﺋﺍﻮﺸﻋ ﻥﻮﻧﻮﻜﻴﺳ ﺔﻬﺟﺍﻮﻣ ﻞﻛ ﻲﻓ ءﺍﺪﻋﻷﺍ ﻦﻜﻟ ،ﻲﻫ ﺎﻤﻛ ﺕﺎﻬﺟﺍﻮﻤﻟﺍ ﻊﻗﺍﻮﻣ ﻰﻘﺒﺘﺳ<br><br>.ﺎﻬﻴﻓ ﻥﻭﺮﻬﻈﻳ ﻲﺘﻟﺍ ﺔﻘﻄﻨﻤﻟﺍ ﻊﻣ ءﺍﺪﻋﻷﺍ ﺓﻮﻗ ﺐﺳﺎﻨﺘﺘﺳ
+ui_randomizeruwyf_label	ستظل العناصر الأساسية والفريدة موجودة، أما العناصر الأخرى فستُختار عشوائيًا ولن تُعرف حتى التقاطها. سيُجهّز العتاد الجديد تلقائيًا ويعاد تدوير العتاد الذي استبدله. تُنقل الترقيات والقطع تلقائيًا.	.ﺎﻴﺋﺎﻘﻠﺗ ﻊﻄﻘﻟﺍﻭ ﺕﺎﻴﻗﺮﺘﻟﺍ ﻞﻘﻨﺗ .ﻪﻟﺪﺒﺘﺳﺍ ﻱﺬﻟﺍ ﺩﺎﺘﻌﻟﺍ ﺮﻳﻭﺪﺗ ﺩﺎﻌﻳﻭ ﺎﻴﺋﺎﻘﻠﺗ ﺪﻳﺪﺠﻟﺍ ﺩﺎﺘﻌﻟﺍ ﺰﻬﺠﻴﺳ .ﺎﻬﻃﺎﻘﺘﻟﺍ ﻰﺘﺣ ﻑﺮﻌﺗ ﻦﻟﻭ ﺎﻴﺋﺍﻮﺸﻋ ﺭﺎﺘﺨﺘﺴﻓ ﻯﺮﺧﻷﺍ ﺮﺻﺎﻨﻌﻟﺍ ﺎﻣﺃ ،ﺓﺩﻮﺟﻮﻣ ﺓﺪﻳﺮﻔﻟﺍﻭ ﺔﻴﺳﺎﺳﻷﺍ ﺮﺻﺎﻨﻌﻟﺍ ﻞﻈﺘﺳ
+ui_on_label	مفعّل	ﻞﻌﻔﻣ
+ui_off_label	غير مفعّل	ﻞﻌﻔﻣ ﺮﻴﻏ
+ui_randomizer_label	العشوائية (تبديل المواقع)	(ﻊﻗﺍﻮﻤﻟﺍ ﻞﻳﺪﺒﺗ) ﺔﻴﺋﺍﻮﺸﻌﻟﺍ
+ui_randomizer2_label	العشوائية (الفوضى)	(ﻰﺿﻮﻔﻟﺍ) ﺔﻴﺋﺍﻮﺸﻌﻟﺍ
+ui_truedespairoption_label	الناجي الحقيقي (اليأس فقط)	(ﻂﻘﻓ ﺱﺄﻴﻟﺍ) ﻲﻘﻴﻘﺤﻟﺍ ﻲﺟﺎﻨﻟﺍ
+ui_noshopitemsoption_label	بدون عناصر المتجر	ﺮﺠﺘﻤﻟﺍ ﺮﺻﺎﻨﻋ ﻥﻭﺪﺑ
+ui_newgameoption_desc	ابدأ لعبة جديدة.	.ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ ﺃﺪﺑﺍ
+ui_loadgameoption_desc	حمّل لعبة محفوظة.	.ﺔﻇﻮﻔﺤﻣ ﺔﺒﻌﻟ ﻞﻤﺣ
+ui_settingsoption_desc	اضبط مختلف خيارات اللعبة.	.ﺔﺒﻌﻠﻟﺍ ﺕﺍﺭﺎﻴﺧ ﻒﻠﺘﺨﻣ ﻂﺒﺿﺍ
+ui_extrasoption_desc	تابع تقدمك في التحديات واشترِ مكافآت فريدة وتصفح مجموعة الأزياء.	.ءﺎﻳﺯﻷﺍ ﺔﻋﻮﻤﺠﻣ ﺢﻔﺼﺗﻭ ﺓﺪﻳﺮﻓ ﺕﺂﻓﺎﻜﻣ ﺮﺘﺷﺍﻭ ﺕﺎﻳﺪﺤﺘﻟﺍ ﻲﻓ ﻚﻣﺪﻘﺗ ﻊﺑﺎﺗ
+ui_resultsoption_desc	استعرض أفضل نتائجك بعد إنهاء اللعبة.	.ﺔﺒﻌﻠﻟﺍ ءﺎﻬﻧﺇ ﺪﻌﺑ ﻚﺠﺋﺎﺘﻧ ﻞﻀﻓﺃ ﺽﺮﻌﺘﺳﺍ
+ui_exitoption_desc	أغلق اللعبة.	.ﺔﺒﻌﻠﻟﺍ ﻖﻠﻏﺃ
+ui_continueoption_desc	تابع من آخر حفظ للعبة.	.ﺔﺒﻌﻠﻟ ﻆﻔﺣ ﺮﺧﺁ ﻦﻣ ﻊﺑﺎﺗ
+ui_randomizer3_label	العشوائية	ﺔﻴﺋﺍﻮﺸﻌﻟﺍ
+ui_truesurvivor_desc	لا يتوفر وضع الناجي الحقيقي إلا على صعوبة اليأس.<br><br>يقل عدد نقاط الحفظ، وتُستهلك محبرة عند كل مرة تحفظ فيها تقدمك.<br><br>إذا مت في القتال فلن تتمكن من اختيار إعادة المحاولة، وعليك تحميل حفظ سابق أو العودة إلى الشاشة الرئيسية.	.ﺱﺄﻴﻟﺍ ﺔﺑﻮﻌﺻ ﻰﻠﻋ ﻻﺇ ﻲﻘﻴﻘﺤﻟﺍ ﻲﺟﺎﻨﻟﺍ ﻊﺿﻭ ﺮﻓﻮﺘﻳ ﻻ<br><br>.ﻚﻣﺪﻘﺗ ﺎﻬﻴﻓ ﻆﻔﺤﺗ ﺓﺮﻣ ﻞﻛ ﺪﻨﻋ ﺓﺮﺒﺤﻣ ﻚﻠﻬﺘﺴﺗﻭ ،ﻆﻔﺤﻟﺍ ﻁﺎﻘﻧ ﺩﺪﻋ ﻞﻘﻳ<br><br>.ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﺷﺎﺸﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ ﻭﺃ ﻖﺑﺎﺳ ﻆﻔﺣ ﻞﻴﻤﺤﺗ ﻚﻴﻠﻋﻭ ،ﺔﻟﻭﺎﺤﻤﻟﺍ ﺓﺩﺎﻋﺇ ﺭﺎﻴﺘﺧﺍ ﻦﻣ ﻦﻜﻤﺘﺗ ﻦﻠﻓ ﻝﺎﺘﻘﻟﺍ ﻲﻓ ﺖﻣ ﺍﺫﺇ
+ui_shopitems_label	عناصر المتجر	ﺮﺠﺘﻤﻟﺍ ﺮﺻﺎﻨﻋ
+ui_noshopitems_desc	تشمل كل لعبة جديدة افتراضيًا العناصر الإضافية المشتراة من متجر التحديات.<br><br>عطّل هذا الخيار إن أردت بدء لعبة جديدة من دون أي عناصر إضافية اشتريتها.	.ﺕﺎﻳﺪﺤﺘﻟﺍ ﺮﺠﺘﻣ ﻦﻣ ﺓﺍﺮﺘﺸﻤﻟﺍ ﺔﻴﻓﺎﺿﻹﺍ ﺮﺻﺎﻨﻌﻟﺍ ﺎﻴﺿﺍﺮﺘﻓﺍ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ ﻞﻛ ﻞﻤﺸﺗ<br><br>.ﺎﻬﺘﻳﺮﺘﺷﺍ ﺔﻴﻓﺎﺿﺇ ﺮﺻﺎﻨﻋ ﻱﺃ ﻥﻭﺩ ﻦﻣ ﺓﺪﻳﺪﺟ ﺔﺒﻌﻟ ءﺪﺑ ﺕﺩﺭﺃ ﻥﺇ ﺭﺎﻴﺨﻟﺍ ﺍﺬﻫ ﻞﻄﻋ
+ui_back_label	رجوع	ﻉﻮﺟﺭ
+ui_saves_label	مرات الحفظ	ﻆﻔﺤﻟﺍ ﺕﺍﺮﻣ
+ui_round_label	الجولة	ﺔﻟﻮﺠﻟﺍ
+ui_clear_label	إتمام	ﻡﺎﻤﺗﺇ
+ui_health_label	الصحة	ﺔﺤﺼﻟﺍ
+ui_energy_label	الطاقة	ﺔﻗﺎﻄﻟﺍ
+ui_stamina_label	التحمّل	ﻞﻤﺤﺘﻟﺍ
+ui_reload_label	إعادة التلقيم	ﻢﻴﻘﻠﺘﻟﺍ ﺓﺩﺎﻋﺇ
+ui_hpa_label	ذخيرة عالية القوة	ﺓﻮﻘﻟﺍ ﺔﻴﻟﺎﻋ ﺓﺮﻴﺧﺫ
+ui_depth_label	العمق	ﻖﻤﻌﻟﺍ
+ui_expeditionlevel_label	مستوى الرحلة	ﺔﻠﺣﺮﻟﺍ ﻯﻮﺘﺴﻣ
+ui_offense_label	الهجوم	ﻡﻮﺠﻬﻟﺍ
+ui_defense_label	الدفاع	ﻉﺎﻓﺪﻟﺍ
+ui_resistance_label	المقاومة	ﺔﻣﻭﺎﻘﻤﻟﺍ
+ui_luck_label	الحظ	ﻆﺤﻟﺍ
+ui_level_label	المستوى	ﻯﻮﺘﺴﻤﻟﺍ
+ui_feelstronger_label	تشعر بأنك أقوى.	.ﻯﻮﻗﺃ ﻚﻧﺄﺑ ﺮﻌﺸﺗ
+ui_learned_skill	تعلّمت {0} مهارة '{1}'	'{1}' ﺓﺭﺎﻬﻣ {0} ﺖﻤﻠﻌﺗ
+ui_weapon_label	سلاح	ﺡﻼﺳ
+ui_armor_label	درع	ﻉﺭﺩ
+ui_accessory_label	إكسسوار	ﺭﺍﻮﺴﺴﻛﺇ
+ui_statuecollected_label	تم العثور على تمثال الفارس	ﺱﺭﺎﻔﻟﺍ ﻝﺎﺜﻤﺗ ﻰﻠﻋ ﺭﻮﺜﻌﻟﺍ ﻢﺗ
+ui_useditem_label	تم استخدام {0}	{0} ﻡﺍﺪﺨﺘﺳﺍ ﻢﺗ
+ui_quickactions_label	إجراءات سريعة	ﺔﻌﻳﺮﺳ ﺕﺍءﺍﺮﺟﺇ
+ui_skills_label	المهارات	ﺕﺍﺭﺎﻬﻤﻟﺍ
+ui_items_label	العناصر	ﺮﺻﺎﻨﻌﻟﺍ
+ui_changeweapon_label	تبديل السلاح	ﺡﻼﺴﻟﺍ ﻞﻳﺪﺒﺗ
+ui_cancel_label	إلغاء	ءﺎﻐﻟﺇ
+ui_commands_label	الأوامر	ﺮﻣﺍﻭﻷﺍ
+ui_block_label	صدّ	ﺪﺻ
+ui_parry_label	تصدٍّ	ﺪﺼﺗ
+ui_actions_label	الإجراءات	ﺕﺍءﺍﺮﺟﻹﺍ
+ui_attack_label	هجوم	ﻡﻮﺠﻫ
+ui_confirm_label	تأكيد	ﺪﻴﻛﺄﺗ
+ui_changetarget_label	تغيير الهدف	ﻑﺪﻬﻟﺍ ﺮﻴﻴﻐﺗ
+ui_left_label	يسار	ﺭﺎﺴﻳ
+ui_right_label	يمين	ﻦﻴﻤﻳ
+ui_up_label	أعلى	ﻰﻠﻋﺃ
+ui_down_label	أسفل	ﻞﻔﺳﺃ
+ui_lmb_label	LMB	LMB
+ui_space_label	المسافة	ﺔﻓﺎﺴﻤﻟﺍ
+ui_a_button_label	A	A
+ui_f_button_label	F	F
+ui_b_button_label	B	B
+ui_y_button_label	Y	Y
+ui_x_button_label	X	X
+ui_squarebutton_label	مربع	ﻊﺑﺮﻣ
+ui_trianglebutton_label	مثلث	ﺚﻠﺜﻣ
+ui_circlebutton_label	دائرة	ﺓﺮﺋﺍﺩ
+ui_crossbutton_label	إكس	ﺲﻛﺇ
+ui_toggleattackall_label	تبديل هجوم الكل	ﻞﻜﻟﺍ ﻡﻮﺠﻫ ﻞﻳﺪﺒﺗ
+ui_staggerbonus_label	مكافأة الترنّح:	:ﺢﻧﺮﺘﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_staggered_label	ترنّح!	!ﺢﻧﺮﺗ
+ui_stagger_label	الترنّح	ﺢﻧﺮﺘﻟﺍ
+ui_aimblocked_label	التصويب محجوب	ﺏﻮﺠﺤﻣ ﺐﻳﻮﺼﺘﻟﺍ
+ui_outofrange_label	الهدف خارج النطاق	ﻕﺎﻄﻨﻟﺍ ﺝﺭﺎﺧ ﻑﺪﻬﻟﺍ
+ui_inrange_label	الهدف ضمن النطاق	ﻕﺎﻄﻨﻟﺍ ﻦﻤﺿ ﻑﺪﻬﻟﺍ
+ui_dps_label	الضرر/ث: {0}	{0} :ﺙ/ﺭﺮﻀﻟﺍ
+ui_xpgained_label	الخبرة: {0}	{0} :ﺓﺮﺒﺨﻟﺍ
+ui_scrapgained_label	الخردة: {0}	{0} :ﺓﺩﺮﺨﻟﺍ
+ui_firstclear_label	أول إتمام	ﻡﺎﻤﺗﺇ ﻝﻭﺃ
+ui_gearxp_label	العتاد (خبرة): {0}	{0} :(ﺓﺮﺒﺧ) ﺩﺎﺘﻌﻟﺍ
+ui_gearscrap_label	العتاد (خردة): {0}	{0} :(ﺓﺩﺮﺧ) ﺩﺎﺘﻌﻟﺍ
+ui_power_label	القوة	ﺓﻮﻘﻟﺍ
+ui_precision_label	الدقة	ﺔﻗﺪﻟﺍ
+ui_capacity_label	السعة	ﺔﻌﺴﻟﺍ
+ui_handling_label	التحكم	ﻢﻜﺤﺘﻟﺍ
+ui_disassembleprompt_label	هل تريد إلغاء ترقيات السلاح؟<br>(ستسترد 100% من الخردة التي أنفقتها)	؟ﺡﻼﺴﻟﺍ ﺕﺎﻴﻗﺮﺗ ءﺎﻐﻟﺇ ﺪﻳﺮﺗ ﻞﻫ<br>(ﺎﻬﺘﻘﻔﻧﺃ ﻲﺘﻟﺍ ﺓﺩﺮﺨﻟﺍ ﻦﻣ 100% ﺩﺮﺘﺴﺘﺳ)
+ui_yes_label	نعم	ﻢﻌﻧ
+ui_no_label	لا	ﻻ
+ui_firepower_label	القوة النارية	ﺔﻳﺭﺎﻨﻟﺍ ﺓﻮﻘﻟﺍ
+ui_rateoffire_label	معدل الإطلاق	ﻕﻼﻃﻹﺍ ﻝﺪﻌﻣ
+ui_attackrange_label	مدى الهجوم	ﻡﻮﺠﻬﻟﺍ ﻯﺪﻣ
+ui_magazinecapacity_label	سعة المخزن	ﻥﺰﺨﻤﻟﺍ ﺔﻌﺳ
+ui_staminacost_label	تكلفة التحمّل	ﻞﻤﺤﺘﻟﺍ ﺔﻔﻠﻜﺗ
+ui_timetoaim_label	زمن التصويب	ﺐﻳﻮﺼﺘﻟﺍ ﻦﻣﺯ
+ui_weaponlevel_label	مستوى السلاح:	:ﺡﻼﺴﻟﺍ ﻯﻮﺘﺴﻣ
+ui_maxweaponlevel_label	الحد الأقصى للترقية:	:ﺔﻴﻗﺮﺘﻠﻟ ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ
+ui_masterytraitnotice_label	تُفتح سمة الإتقان عند بلوغ السلاح المستوى 60	60 ﻯﻮﺘﺴﻤﻟﺍ ﺡﻼﺴﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ ﻥﺎﻘﺗﻹﺍ ﺔﻤﺳ ﺢﺘﻔﺗ
+ui_partsinventory_label	مخزون القطع	ﻊﻄﻘﻟﺍ ﻥﻭﺰﺨﻣ
+ui_installedparts_label	القطع المركّبة	ﺔﺒﻛﺮﻤﻟﺍ ﻊﻄﻘﻟﺍ
+ui_equipmenttraits_label	سمات العتاد	ﺩﺎﺘﻌﻟﺍ ﺕﺎﻤﺳ
+ui_inventory_label	المخزون	ﻥﻭﺰﺨﻤﻟﺍ
+ui_stash_label	مستودع التخزين	ﻦﻳﺰﺨﺘﻟﺍ ﻉﺩﻮﺘﺴﻣ
+ui_drinkcoffee_label	اشرب بعض القهوة (الحصص: {0})	({0} :ﺺﺼﺤﻟﺍ) ﺓﻮﻬﻘﻟﺍ ﺾﻌﺑ ﺏﺮﺷﺍ
+ui_filltogocup_label	املأ كوبًا سفريًا (الأكواب: {0})	({0} :ﺏﺍﻮﻛﻷﺍ) ﺎﻳﺮﻔﺳ ﺎﺑﻮﻛ ﻸﻣﺍ
+ui_brewcoffee_label	حضّر حصة قهوة (القهوة: {0})	({0} :ﺓﻮﻬﻘﻟﺍ) ﺓﻮﻬﻗ ﺔﺼﺣ ﺮﻀﺣ
+ui_takeabreak_label	خذ قسطًا من الراحة	ﺔﺣﺍﺮﻟﺍ ﻦﻣ ﺎﻄﺴﻗ ﺬﺧ
+ui_return_label	عودة	ﺓﺩﻮﻋ
+ui_restarea_label	منطقة استراحة	ﺔﺣﺍﺮﺘﺳﺍ ﺔﻘﻄﻨﻣ
+ui_fasttravel_label	التنقل السريع	ﻊﻳﺮﺴﻟﺍ ﻞﻘﻨﺘﻟﺍ
+ui_drinkcoffee_desc	استعد الصحة والطاقة بالكامل.	.ﻞﻣﺎﻜﻟﺎﺑ ﺔﻗﺎﻄﻟﺍﻭ ﺔﺤﺼﻟﺍ ﺪﻌﺘﺳﺍ
+ui_filltogocup_desc	املأ كوبًا سفريًا بحصة قهوة لتشربها في الطريق.	.ﻖﻳﺮﻄﻟﺍ ﻲﻓ ﺎﻬﺑﺮﺸﺘﻟ ﺓﻮﻬﻗ ﺔﺼﺤﺑ ﺎﻳﺮﻔﺳ ﺎﺑﻮﻛ ﻸﻣﺍ
+ui_brewcoffee_desc	استخدم عبوة قهوة لإضافة حصة إلى منطقة الاستراحة هذه.	.ﻩﺬﻫ ﺔﺣﺍﺮﺘﺳﻻﺍ ﺔﻘﻄﻨﻣ ﻰﻟﺇ ﺔﺼﺣ ﺔﻓﺎﺿﻹ ﺓﻮﻬﻗ ﺓﻮﺒﻋ ﻡﺪﺨﺘﺳﺍ
+ui_takeabreak_desc	تستعيد صحتك بالكامل، لكن الأعداء سيظهرون مجددًا.	.ﺍﺩﺪﺠﻣ ﻥﻭﺮﻬﻈﻴﺳ ءﺍﺪﻋﻷﺍ ﻦﻜﻟ ،ﻞﻣﺎﻜﻟﺎﺑ ﻚﺘﺤﺻ ﺪﻴﻌﺘﺴﺗ
+ui_return_desc	غادر منطقة الاستراحة.	.ﺔﺣﺍﺮﺘﺳﻻﺍ ﺔﻘﻄﻨﻣ ﺭﺩﺎﻏ
+location_roadblock_name	الحاجز الطرقي	ﻲﻗﺮﻄﻟﺍ ﺰﺟﺎﺤﻟﺍ
+location_vacantcabin_name	الكوخ الخالي	ﻲﻟﺎﺨﻟﺍ ﺥﻮﻜﻟﺍ
+location_seaspraytrail_name	ممر رذاذ البحر	ﺮﺤﺒﻟﺍ ﺫﺍﺫﺭ ﺮﻤﻣ
+location_northbrecktrail_name	ممر بريك الشمالي	ﻲﻟﺎﻤﺸﻟﺍ ﻚﻳﺮﺑ ﺮﻤﻣ
+location_seasidesix_name	نزل سي سايد سيكس	ﺲﻜﻴﺳ ﺪﻳﺎﺳ ﻲﺳ ﻝﺰﻧ
+location_wyattpark_name	متنزه وايات	ﺕﺎﻳﺍﻭ ﻩﺰﻨﺘﻣ
+location_farmhouse_name	منزل المزرعة	ﺔﻋﺭﺰﻤﻟﺍ ﻝﺰﻨﻣ
+location_thecrawl_name	الممر الزاحف	ﻒﺣﺍﺰﻟﺍ ﺮﻤﻤﻟﺍ
+location_sewers_name	المجاري	ﻱﺭﺎﺠﻤﻟﺍ
+location_wyattparkday_name	متنزه وايات (نهارًا)	(ﺍﺭﺎﻬﻧ) ﺕﺎﻳﺍﻭ ﻩﺰﻨﺘﻣ
+location_policedept_name	مركز الشرطة	ﺔﻃﺮﺸﻟﺍ ﺰﻛﺮﻣ
+location_candlerockcoast_name	كاندل روك - الساحل	ﻞﺣﺎﺴﻟﺍ - ﻙﻭﺭ ﻝﺪﻧﺎﻛ
+location_candlerockcliff_name	كاندل روك - الجرف	ﻑﺮﺠﻟﺍ - ﻙﻭﺭ ﻝﺪﻧﺎﻛ
+location_manor_name	قصر وايات	ﺕﺎﻳﺍﻭ ﺮﺼﻗ
+location_lab_name	مركز أبحاث نابلس	ﺲﻠﺑﺎﻧ ﺙﺎﺤﺑﺃ ﺰﻛﺮﻣ
+location_cave1_name	حلق الريبة	ﺔﺒﻳﺮﻟﺍ ﻖﻠﺣ
+location_cave2_name	الفتحة المتوسعة	ﺔﻌﺳﻮﺘﻤﻟﺍ ﺔﺤﺘﻔﻟﺍ
+location_cave3_name	مطالب البذرة	ﺓﺭﺬﺒﻟﺍ ﺐﻟﺎﻄﻣ
+location_thepitcamp_name	الحفرة - المخيم	ﻢﻴﺨﻤﻟﺍ - ﺓﺮﻔﺤﻟﺍ
+location_thepit_name	الحفرة	ﺓﺮﻔﺤﻟﺍ
+location_seasidenight_name	الساحل (ليلًا)	(ﻼﻴﻟ) ﻞﺣﺎﺴﻟﺍ
+ui_retry_name	إعادة المحاولة	ﺔﻟﻭﺎﺤﻤﻟﺍ ﺓﺩﺎﻋﺇ
+ui_returntocamp_name	العودة إلى المخيم	ﻢﻴﺨﻤﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ
+ui_returntogame_name	العودة إلى اللعبة	ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ
+ui_photomode_name	وضع التصوير	ﺮﻳﻮﺼﺘﻟﺍ ﻊﺿﻭ
+ui_tutorials_name	الشروحات	ﺕﺎﺣﻭﺮﺸﻟﺍ
+ui_unstuck_name	فكّ العلوق	ﻕﻮﻠﻌﻟﺍ ﻚﻓ
+ui_quittotitle_name	العودة إلى الشاشة الرئيسية	ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﺷﺎﺸﻟﺍ ﻰﻟﺇ ﺓﺩﻮﻌﻟﺍ
+ui_exitoption_name	الخروج إلى سطح المكتب	ﺐﺘﻜﻤﻟﺍ ﺢﻄﺳ ﻰﻟﺇ ﺝﻭﺮﺨﻟﺍ
+ui_youdied_name	لقد متّ	ﺖﻣ ﺪﻘﻟ
+ui_retry_desc	عُد إلى مكان خارج منطقة المواجهة مباشرة.	.ﺓﺮﺷﺎﺒﻣ ﺔﻬﺟﺍﻮﻤﻟﺍ ﺔﻘﻄﻨﻣ ﺝﺭﺎﺧ ﻥﺎﻜﻣ ﻰﻟﺇ ﺪﻋ
+ui_returntocamp_desc	عُد إلى المخيم.	.ﻢﻴﺨﻤﻟﺍ ﻰﻟﺇ ﺪﻋ
+ui_loadgameunsaved_desc	حمّل لعبة محفوظة. ستفقد أي تقدم غير محفوظ.	.ﻅﻮﻔﺤﻣ ﺮﻴﻏ ﻡﺪﻘﺗ ﻱﺃ ﺪﻘﻔﺘﺳ .ﺔﻇﻮﻔﺤﻣ ﺔﺒﻌﻟ ﻞﻤﺣ
+ui_returntotitleunsaved_desc	عُد إلى الشاشة الرئيسية. ستفقد أي تقدم غير محفوظ.	.ﻅﻮﻔﺤﻣ ﺮﻴﻏ ﻡﺪﻘﺗ ﻱﺃ ﺪﻘﻔﺘﺳ .ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﺷﺎﺸﻟﺍ ﻰﻟﺇ ﺪﻋ
+ui_battlelog_name	سجل المعركة	ﺔﻛﺮﻌﻤﻟﺍ ﻞﺠﺳ
+ui_score_label	النقاط	ﻁﺎﻘﻨﻟﺍ
+ui_difficulty_label	الصعوبة	ﺔﺑﻮﻌﺼﻟﺍ
+ui_totalplaytime_label	إجمالي وقت اللعب	ﺐﻌﻠﻟﺍ ﺖﻗﻭ ﻲﻟﺎﻤﺟﺇ
+ui_deaths_label	عدد الوفيات	ﺕﺎﻴﻓﻮﻟﺍ ﺩﺪﻋ
+ui_hitstaken_label	الإصابات المتلقاة	ﺓﺎﻘﻠﺘﻤﻟﺍ ﺕﺎﺑﺎﺻﻹﺍ
+ui_timeshealed_label	مرات العلاج	ﺝﻼﻌﻟﺍ ﺕﺍﺮﻣ
+ui_encounterscleared_label	المواجهات المنجزة	ﺓﺰﺠﻨﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻤﻟﺍ
+ui_statuesfound_label	التماثيل المكتشفة	ﺔﻔﺸﺘﻜﻤﻟﺍ ﻞﻴﺛﺎﻤﺘﻟﺍ
+ui_choosesaveslot_label	اختر خانة الحفظ	ﻆﻔﺤﻟﺍ ﺔﻧﺎﺧ ﺮﺘﺧﺍ
+ui_truesurvivor_label	الناجي الحقيقي	ﻲﻘﻴﻘﺤﻟﺍ ﻲﺟﺎﻨﻟﺍ
+ui_gamepaused_label	اللعبة متوقفة مؤقتًا	ﺎﺘﻗﺆﻣ ﺔﻔﻗﻮﺘﻣ ﺔﺒﻌﻠﻟﺍ
+ui_returntogame_desc	عُد إلى اللعبة.	.ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ ﺪﻋ
+ui_photomode_desc	افتح وضع التصوير.	.ﺮﻳﻮﺼﺘﻟﺍ ﻊﺿﻭ ﺢﺘﻓﺍ
+ui_tutorials_desc	استعرض الشروحات التي حصلت عليها سابقًا.	.ﺎﻘﺑﺎﺳ ﺎﻬﻴﻠﻋ ﺖﻠﺼﺣ ﻲﺘﻟﺍ ﺕﺎﺣﻭﺮﺸﻟﺍ ﺽﺮﻌﺘﺳﺍ
+ui_closegame_desc	أغلق اللعبة. ستفقد أي تقدم غير محفوظ.	.ﻅﻮﻔﺤﻣ ﺮﻴﻏ ﻡﺪﻘﺗ ﻱﺃ ﺪﻘﻔﺘﺳ .ﺔﺒﻌﻠﻟﺍ ﻖﻠﻏﺃ
+ui_unstuck_desc	انتقل إلى موقع آمن قريب. استخدم هذا الخيار إذا علقت في أحد عناصر البيئة.	.ﺔﺌﻴﺒﻟﺍ ﺮﺻﺎﻨﻋ ﺪﺣﺃ ﻲﻓ ﺖﻘﻠﻋ ﺍﺫﺇ ﺭﺎﻴﺨﻟﺍ ﺍﺬﻫ ﻡﺪﺨﺘﺳﺍ .ﺐﻳﺮﻗ ﻦﻣﺁ ﻊﻗﻮﻣ ﻰﻟﺇ ﻞﻘﺘﻧﺍ
+ui_tutorials_notice	يمكنك الوصول إلى الشروحات التي عرضتها من القائمة.<br>يمكن تفعيل الشروحات أو تعطيلها من الخيارات.	.ﺔﻤﺋﺎﻘﻟﺍ ﻦﻣ ﺎﻬﺘﺿﺮﻋ ﻲﺘﻟﺍ ﺕﺎﺣﻭﺮﺸﻟﺍ ﻰﻟﺇ ﻝﻮﺻﻮﻟﺍ ﻚﻨﻜﻤﻳ<br>.ﺕﺍﺭﺎﻴﺨﻟﺍ ﻦﻣ ﺎﻬﻠﻴﻄﻌﺗ ﻭﺃ ﺕﺎﺣﻭﺮﺸﻟﺍ ﻞﻴﻌﻔﺗ ﻦﻜﻤﻳ
+ui_equipment_label	العتاد	ﺩﺎﺘﻌﻟﺍ
+ui_status_label	الحالة	ﺔﻟﺎﺤﻟﺍ
+ui_agility_label	الرشاقة	ﺔﻗﺎﺷﺮﻟﺍ
+ui_missingcampers_label	مخيمون مفقودون	ﻥﻭﺩﻮﻘﻔﻣ ﻥﻮﻤﻴﺨﻣ
+ui_uncannyanimals_label	حيوانات غريبة	ﺔﺒﻳﺮﻏ ﺕﺎﻧﺍﻮﻴﺣ
+ui_seasidesix_label	سي سايد سيكس	ﺲﻜﻴﺳ ﺪﻳﺎﺳ ﻲﺳ
+ui_mysterysquad_label	فرقة الألغاز	ﺯﺎﻐﻟﻷﺍ ﺔﻗﺮﻓ
+ui_oldnewspaperclippings_label	قصاصات صحف قديمة	ﺔﻤﻳﺪﻗ ﻒﺤﺻ ﺕﺎﺻﺎﺼﻗ
+ui_notesfromjacob_label	ملاحظات من جاكوب	ﺏﻮﻛﺎﺟ ﻦﻣ ﺕﺎﻈﺣﻼﻣ
+ui_misc_label	متنوعات	ﺕﺎﻋﻮﻨﺘﻣ
+ui_discovery_label	الاكتشاف	ﻑﺎﺸﺘﻛﻻﺍ
+ui_manor_label	القصر	ﺮﺼﻘﻟﺍ
+ui_entries_label	السجلات: {0}/{1}	{0}/{1} :ﺕﻼﺠﺴﻟﺍ
+ui_complete_label	المكتمل: {0}/{1}	{0}/{1} :ﻞﻤﺘﻜﻤﻟﺍ
+ui_weaknesshintunlock_desc	سيُكشف تلميح الضعف بعد {0} {1} أخرى.	.ﻯﺮﺧﺃ {0} {1} ﺪﻌﺑ ﻒﻌﻀﻟﺍ ﺢﻴﻤﻠﺗ ﻒﺸﻜﻴﺳ
+ui_kill_label	عملية قتل	ﻞﺘﻗ ﺔﻴﻠﻤﻋ
+ui_kills_label	عمليات قتل	ﻞﺘﻗ ﺕﺎﻴﻠﻤﻋ
+ui_weaknessexploited_desc	نقاط الضعف المستغلة: {0}/{1}	{0}/{1} :ﺔﻠﻐﺘﺴﻤﻟﺍ ﻒﻌﻀﻟﺍ ﻁﺎﻘﻧ
+ui_weaknesshint_desc	استغل نقاط الضعف لفتح المكافأة.	.ﺓﺄﻓﺎﻜﻤﻟﺍ ﺢﺘﻔﻟ ﻒﻌﻀﻟﺍ ﻁﺎﻘﻧ ﻞﻐﺘﺳﺍ
+ui_costumesowned_label	الأزياء المملوكة: {0} من {1}	{1} ﻦﻣ {0} :ﺔﻛﻮﻠﻤﻤﻟﺍ ءﺎﻳﺯﻷﺍ
+ui_viewmode_label	وضع العرض	ﺽﺮﻌﻟﺍ ﻊﺿﻭ
+ui_changemode_label	تغيير الوضع	ﻊﺿﻮﻟﺍ ﺮﻴﻴﻐﺗ
+ui_rotate_label	تدوير	ﺮﻳﻭﺪﺗ
+ui_zoom_label	تقريب	ﺐﻳﺮﻘﺗ
+ui_pan_label	تحريك	ﻚﻳﺮﺤﺗ
+ui_pauseanimation_label	إيقاف الحركة	ﺔﻛﺮﺤﻟﺍ ﻑﺎﻘﻳﺇ
+ui_cycleanimation_label	التبديل بين الحركات	ﺕﺎﻛﺮﺤﻟﺍ ﻦﻴﺑ ﻞﻳﺪﺒﺘﻟﺍ
+ui_notes_label	الملاحظات	ﺕﺎﻈﺣﻼﻤﻟﺍ
+ui_bestiary_label	موسوعة الوحوش	ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ
+ui_costumes_label	الأزياء	ءﺎﻳﺯﻷﺍ
+ui_health_desc	تنخفض الصحة عند تلقي الضرر، وستموت إن بلغت صفرًا.	.ﺍﺮﻔﺻ ﺖﻐﻠﺑ ﻥﺇ ﺕﻮﻤﺘﺳﻭ ،ﺭﺮﻀﻟﺍ ﻲﻘﻠﺗ ﺪﻨﻋ ﺔﺤﺼﻟﺍ ﺾﻔﺨﻨﺗ
+ui_energy_desc	تُستهلك الطاقة عند استخدام المهارات، وتستعيد قدرًا قليلًا منها بعد انتهاء القتال.	.ﻝﺎﺘﻘﻟﺍ ءﺎﻬﺘﻧﺍ ﺪﻌﺑ ﺎﻬﻨﻣ ﻼﻴﻠﻗ ﺍﺭﺪﻗ ﺪﻴﻌﺘﺴﺗﻭ ،ﺕﺍﺭﺎﻬﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﺔﻗﺎﻄﻟﺍ ﻚﻠﻬﺘﺴﺗ
+ui_stamina_desc	يُستهلك التحمّل لتنفيذ الإجراءات في القتال. تمثل القيمة المعروضة هنا التحمّل عند بدء المعركة.	.ﺔﻛﺮﻌﻤﻟﺍ ءﺪﺑ ﺪﻨﻋ ﻞﻤﺤﺘﻟﺍ ﺎﻨﻫ ﺔﺿﻭﺮﻌﻤﻟﺍ ﺔﻤﻴﻘﻟﺍ ﻞﺜﻤﺗ .ﻝﺎﺘﻘﻟﺍ ﻲﻓ ﺕﺍءﺍﺮﺟﻹﺍ ﺬﻴﻔﻨﺘﻟ ﻞﻤﺤﺘﻟﺍ ﻚﻠﻬﺘﺴﻳ
+ui_nexttnl_label	التالي: {0}	{0} :ﻲﻟﺎﺘﻟﺍ
+ui_level_desc	يعكس مستواك مدى قوتك. تزداد السمات وتتعلم مهارات جديدة كلما ارتفع مستواك.	.ﻙﺍﻮﺘﺴﻣ ﻊﻔﺗﺭﺍ ﺎﻤﻠﻛ ﺓﺪﻳﺪﺟ ﺕﺍﺭﺎﻬﻣ ﻢﻠﻌﺘﺗﻭ ﺕﺎﻤﺴﻟﺍ ﺩﺍﺩﺰﺗ .ﻚﺗﻮﻗ ﻯﺪﻣ ﻙﺍﻮﺘﺴﻣ ﺲﻜﻌﻳ
+ui_offense_desc	يزيد ضرر الأسلحة والهجمات الساحقة والمهارات والعناصر الهجومية.	.ﺔﻴﻣﻮﺠﻬﻟﺍ ﺮﺻﺎﻨﻌﻟﺍﻭ ﺕﺍﺭﺎﻬﻤﻟﺍﻭ ﺔﻘﺣﺎﺴﻟﺍ ﺕﺎﻤﺠﻬﻟﺍﻭ ﺔﺤﻠﺳﻷﺍ ﺭﺮﺿ ﺪﻳﺰﻳ
+ui_defense_desc	يقلل الضرر الذي تتلقاه من الهجمات الجسدية.	.ﺔﻳﺪﺴﺠﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ ﻦﻣ ﻩﺎﻘﻠﺘﺗ ﻱﺬﻟﺍ ﺭﺮﻀﻟﺍ ﻞﻠﻘﻳ
+ui_resistance_desc	يقلل الضرر الذي تتلقاه من هجمات العناصر.	.ﺮﺻﺎﻨﻌﻟﺍ ﺕﺎﻤﺠﻫ ﻦﻣ ﻩﺎﻘﻠﺘﺗ ﻱﺬﻟﺍ ﺭﺮﻀﻟﺍ ﻞﻠﻘﻳ
+ui_agility_desc	يزيد سرعة تجدد التحمّل.	.ﻞﻤﺤﺘﻟﺍ ﺩﺪﺠﺗ ﺔﻋﺮﺳ ﺪﻳﺰﻳ
+ui_luck_desc	يزيد احتمال الضربة الحرجة وضررها، ومزايا أخرى.	.ﻯﺮﺧﺃ ﺎﻳﺍﺰﻣﻭ ،ﺎﻫﺭﺮﺿﻭ ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﻝﺎﻤﺘﺣﺍ ﺪﻳﺰﻳ
+ui_critchance_label	احتمال الضربة الحرجة	ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﻝﺎﻤﺘﺣﺍ
+ui_critichanceflank_label	احتمال الضربة الحرجة (الجانب)	(ﺐﻧﺎﺠﻟﺍ) ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﻝﺎﻤﺘﺣﺍ
+ui_critdamage_label	ضرر الضربة الحرجة	ﺔﺟﺮﺤﻟﺍ ﺔﺑﺮﻀﻟﺍ ﺭﺮﺿ
+ui_staggerdamage_label	ضرر الترنّح	ﺢﻧﺮﺘﻟﺍ ﺭﺮﺿ
+ui_parrywindow_label	فترة التصدّي	ﻱﺪﺼﺘﻟﺍ ﺓﺮﺘﻓ
+ui_parrydamage_label	ضرر التصدّي	ﻱﺪﺼﺘﻟﺍ ﺭﺮﺿ
+ui_brutalattackdamage_label	ضرر الهجوم الساحق	ﻖﺣﺎﺴﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺭﺮﺿ
+ui_aoedamage_label	ضرر نطاق التأثير	ﺮﻴﺛﺄﺘﻟﺍ ﻕﺎﻄﻧ ﺭﺮﺿ
+ui_staminareduction_label	تقليل التحمّل (الإجراء)	(ءﺍﺮﺟﻹﺍ) ﻞﻤﺤﺘﻟﺍ ﻞﻴﻠﻘﺗ
+ui_energyreduction_label	تقليل الطاقة (المهارة)	(ﺓﺭﺎﻬﻤﻟﺍ) ﺔﻗﺎﻄﻟﺍ ﻞﻴﻠﻘﺗ
+ui_scrapreduction_label	تقليل الخردة (المهارة)	(ﺓﺭﺎﻬﻤﻟﺍ) ﺓﺩﺮﺨﻟﺍ ﻞﻴﻠﻘﺗ
+ui_xpbonus_label	مكافأة الخبرة	ﺓﺮﺒﺨﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_scrapbonus_label	مكافأة الخردة	ﺓﺩﺮﺨﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_counterhitdamage_label	ضرر الهجوم المضاد	ﺩﺎﻀﻤﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺭﺮﺿ
+ui_doubleattackchance_label	احتمال الهجوم المزدوج	ﺝﻭﺩﺰﻤﻟﺍ ﻡﻮﺠﻬﻟﺍ ﻝﺎﻤﺘﺣﺍ
+ui_flankdamage_label	ضرر الهجوم الجانبي	ﻲﺒﻧﺎﺠﻟﺍ ﻡﻮﺠﻬﻟﺍ ﺭﺮﺿ
+ui_damagevsfront_label	الضرر من الأمام	ﻡﺎﻣﻷﺍ ﻦﻣ ﺭﺮﻀﻟﺍ
+ui_damagevsside_label	الضرر من الجانب	ﺐﻧﺎﺠﻟﺍ ﻦﻣ ﺭﺮﻀﻟﺍ
+ui_damagevsrear_label	الضرر من الخلف	ﻒﻠﺨﻟﺍ ﻦﻣ ﺭﺮﻀﻟﺍ
+ui_damagevsstaggered_label	الضرر ضد المترنّحين	ﻦﻴﺤﻧﺮﺘﻤﻟﺍ ﺪﺿ ﺭﺮﻀﻟﺍ
+ui_damagebonusmaxstam_label	مكافأة الضرر (أقصى تحمّل)	(ﻞﻤﺤﺗ ﻰﺼﻗﺃ) ﺭﺮﻀﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_damagebonusmaxhealth_label	مكافأة الضرر (أقصى صحة)	(ﺔﺤﺻ ﻰﺼﻗﺃ) ﺭﺮﻀﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_maxammo_label	أقصى ذخيرة	ﺓﺮﻴﺧﺫ ﻰﺼﻗﺃ
+ui_reloadspeed_label	سرعة إعادة التلقيم	ﻢﻴﻘﻠﺘﻟﺍ ﺓﺩﺎﻋﺇ ﺔﻋﺮﺳ
+ui_boatftheader_label	إلى أين تريد الذهاب؟	؟ﺏﺎﻫﺬﻟﺍ ﺪﻳﺮﺗ ﻦﻳﺃ ﻰﻟﺇ
+ui_combatintrotutorial1_label	لقد واجهت عدوًا!<br><br>أُغلقت منطقة المواجهة ولن تُفتح حتى تقضي على جميع الأعداء.	!ﺍﻭﺪﻋ ﺖﻬﺟﺍﻭ ﺪﻘﻟ<br><br>.ءﺍﺪﻋﻷﺍ ﻊﻴﻤﺟ ﻰﻠﻋ ﻲﻀﻘﺗ ﻰﺘﺣ ﺢﺘﻔﺗ ﻦﻟﻭ ﺔﻬﺟﺍﻮﻤﻟﺍ ﺔﻘﻄﻨﻣ ﺖﻘﻠﻏﺃ
+ui_combat_label	القتال	ﻝﺎﺘﻘﻟﺍ
+ui_combatintrotutorial2_label	أنت خارج المدى الأمثل لسلاحك، لذا ستسبب هجماتك ضررًا أقل.	.ﻞﻗﺃ ﺍﺭﺮﺿ ﻚﺗﺎﻤﺠﻫ ﺐﺒﺴﺘﺳ ﺍﺬﻟ ،ﻚﺣﻼﺴﻟ ﻞﺜﻣﻷﺍ ﻯﺪﻤﻟﺍ ﺝﺭﺎﺧ ﺖﻧﺃ
+ui_combatintrotutorial3_label	اقترب من العدو وأضف أمر هجوم إلى قائمة الإجراءات بالضغط على الزر الموضح أسفل يسار الشاشة، ثم اختر 'هجوم' يليه 'تأكيد'.	.'ﺪﻴﻛﺄﺗ' ﻪﻴﻠﻳ 'ﻡﻮﺠﻫ' ﺮﺘﺧﺍ ﻢﺛ ،ﺔﺷﺎﺸﻟﺍ ﺭﺎﺴﻳ ﻞﻔﺳﺃ ﺢﺿﻮﻤﻟﺍ ﺭﺰﻟﺍ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ ﺕﺍءﺍﺮﺟﻹﺍ ﺔﻤﺋﺎﻗ ﻰﻟﺇ ﻡﻮﺠﻫ ﺮﻣﺃ ﻒﺿﺃﻭ ﻭﺪﻌﻟﺍ ﻦﻣ ﺏﺮﺘﻗﺍ
+ui_combatintrotutorial4_label	سيطاردك الأعداء ويبدأون الهجوم حين تدخل نطاقهم.<br><br>يمكنك تفادي هجمات الأعداء بالابتعاد عن مسارها.	.ﻢﻬﻗﺎﻄﻧ ﻞﺧﺪﺗ ﻦﻴﺣ ﻡﻮﺠﻬﻟﺍ ﻥﻭﺃﺪﺒﻳﻭ ءﺍﺪﻋﻷﺍ ﻙﺩﺭﺎﻄﻴﺳ<br><br>.ﺎﻫﺭﺎﺴﻣ ﻦﻋ ﺩﺎﻌﺘﺑﻻﺎﺑ ءﺍﺪﻋﻷﺍ ﺕﺎﻤﺠﻫ ﻱﺩﺎﻔﺗ ﻚﻨﻜﻤﻳ
+ui_combatintrotutorial5_label	أصيب العدو بالترنّح وأصبح أكثر عرضة للهجمات.<br><br>اقترب منه وأضف 3 أوامر هجوم متتالية.<br><br>تزداد قوة الإجراءات كلما كانت في ترتيب لاحق ضمن قائمة الإجراءات.	.ﺕﺎﻤﺠﻬﻠﻟ ﺔﺿﺮﻋ ﺮﺜﻛﺃ ﺢﺒﺻﺃﻭ ﺢﻧﺮﺘﻟﺎﺑ ﻭﺪﻌﻟﺍ ﺐﻴﺻﺃ<br><br>.ﺔﻴﻟﺎﺘﺘﻣ ﻡﻮﺠﻫ ﺮﻣﺍﻭﺃ 3 ﻒﺿﺃﻭ ﻪﻨﻣ ﺏﺮﺘﻗﺍ<br><br>.ﺕﺍءﺍﺮﺟﻹﺍ ﺔﻤﺋﺎﻗ ﻦﻤﺿ ﻖﺣﻻ ﺐﻴﺗﺮﺗ ﻲﻓ ﺖﻧﺎﻛ ﺎﻤﻠﻛ ﺕﺍءﺍﺮﺟﻹﺍ ﺓﻮﻗ ﺩﺍﺩﺰﺗ
+ui_next_label	التالي	ﻲﻟﺎﺘﻟﺍ
+ui_combatutorial_label	شرح القتال	ﻝﺎﺘﻘﻟﺍ ﺡﺮﺷ
+ui_featcomplete_label	تم إنجاز المهمة	ﺔﻤﻬﻤﻟﺍ ﺯﺎﺠﻧﺇ ﻢﺗ
+ui_featactive_label	المهمة نشطة	ﺔﻄﺸﻧ ﺔﻤﻬﻤﻟﺍ
+ui_optionalchallenge_label	تحدٍّ اختياري	ﻱﺭﺎﻴﺘﺧﺍ ﺪﺤﺗ
+ui_coinprompt_label	هل تريد إدخال {0} في آلة البيع؟	؟ﻊﻴﺒﻟﺍ ﺔﻟﺁ ﻲﻓ {0} ﻝﺎﺧﺩﺇ ﺪﻳﺮﺗ ﻞﻫ
+ui_coinsheld_label	(المتوفر: {0})	({0} :ﺮﻓﻮﺘﻤﻟﺍ)
+ui_coinsinserted_label	العملات المُدخلة: {0}	{0} :ﺔﻠﺧﺪﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ
+ui_reward_label	المكافأة	ﺓﺄﻓﺎﻜﻤﻟﺍ
+ui_vendingrewardpopup_label	خرج {0} [{1}] من آلة البيع!	!ﻊﻴﺒﻟﺍ ﺔﻟﺁ ﻦﻣ {0} [{1}] ﺝﺮﺧ
+ui_keypadintructions_label	أدخل الرمز متبوعًا بـ #.	.# ـﺑ ﺎﻋﻮﺒﺘﻣ ﺰﻣﺮﻟﺍ ﻞﺧﺩﺃ
+ui_skip_label	تخطٍّ	ﻂﺨﺗ
+ui_ellafinal1_label	استعادت إيلا ذكرياتها وتحررت من عبء ماضيها.	.ﺎﻬﻴﺿﺎﻣ ءﺐﻋ ﻦﻣ ﺕﺭﺮﺤﺗﻭ ﺎﻬﺗﺎﻳﺮﻛﺫ ﻼﻳﺇ ﺕﺩﺎﻌﺘﺳﺍ
+ui_ellafinal2_label	تعلّمت إيلا مهارة [الحسم]	[ﻢﺴﺤﻟﺍ] ﺓﺭﺎﻬﻣ ﻼﻳﺇ ﺖﻤﻠﻌﺗ
+ui_ellafinal2b_label	اسحق هدفك بوابل متواصل من الهجمات المدمرة.	.ﺓﺮﻣﺪﻤﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ ﻦﻣ ﻞﺻﺍﻮﺘﻣ ﻞﺑﺍﻮﺑ ﻚﻓﺪﻫ ﻖﺤﺳﺍ
+ui_ellafinal3_label	أدركت إيلا قدراتها القتالية الكامنة.	.ﺔﻨﻣﺎﻜﻟﺍ ﺔﻴﻟﺎﺘﻘﻟﺍ ﺎﻬﺗﺍﺭﺪﻗ ﻼﻳﺇ ﺖﻛﺭﺩﺃ
+ui_ellafinal4_label	يمكن أن يتجاوز كل الضرر الذي تسبّبه الآن 9,999.	.9,999 ﻥﻵﺍ ﻪﺒﺒﺴﺗ ﻱﺬﻟﺍ ﺭﺮﻀﻟﺍ ﻞﻛ ﺯﻭﺎﺠﺘﻳ ﻥﺃ ﻦﻜﻤﻳ
+ui_ellafinal5_label	يمكن لإيلا الآن التنقل السريع إلى مناطق استراحة محددة.	.ﺓﺩﺪﺤﻣ ﺔﺣﺍﺮﺘﺳﺍ ﻖﻃﺎﻨﻣ ﻰﻟﺇ ﻊﻳﺮﺴﻟﺍ ﻞﻘﻨﺘﻟﺍ ﻥﻵﺍ ﻼﻳﻹ ﻦﻜﻤﻳ
+ui_ellafinal5b_label	يستعيد التنقل السريع صحتك بالكامل، لكن الأعداء سيظهرون مجددًا.<br><br>يمكن لإيلا التنقل من أي منطقة استراحة إلى إحدى الوجهات الأربع:<br><br>قصر وايات<br>مركز الشرطة<br>ساحل كاندل روك<br>الساحل (ليلًا)<br><br>استفد من التنقل السريع لإكمال ما فاتك قبل النزول الأخير.	.ﺍﺩﺪﺠﻣ ﻥﻭﺮﻬﻈﻴﺳ ءﺍﺪﻋﻷﺍ ﻦﻜﻟ ،ﻞﻣﺎﻜﻟﺎﺑ ﻚﺘﺤﺻ ﻊﻳﺮﺴﻟﺍ ﻞﻘﻨﺘﻟﺍ ﺪﻴﻌﺘﺴﻳ<br><br>:ﻊﺑﺭﻷﺍ ﺕﺎﻬﺟﻮﻟﺍ ﻯﺪﺣﺇ ﻰﻟﺇ ﺔﺣﺍﺮﺘﺳﺍ ﺔﻘﻄﻨﻣ ﻱﺃ ﻦﻣ ﻞﻘﻨﺘﻟﺍ ﻼﻳﻹ ﻦﻜﻤﻳ<br><br>ﺕﺎﻳﺍﻭ ﺮﺼﻗ<br>ﺔﻃﺮﺸﻟﺍ ﺰﻛﺮﻣ<br>ﻙﻭﺭ ﻝﺪﻧﺎﻛ ﻞﺣﺎﺳ<br>(ﻼﻴﻟ) ﻞﺣﺎﺴﻟﺍ<br><br>.ﺮﻴﺧﻷﺍ ﻝﻭﺰﻨﻟﺍ ﻞﺒﻗ ﻚﺗﺎﻓ ﺎﻣ ﻝﺎﻤﻛﻹ ﻊﻳﺮﺴﻟﺍ ﻞﻘﻨﺘﻟﺍ ﻦﻣ ﺪﻔﺘﺳﺍ
+ui_scrap_label	الخردة	ﺓﺩﺮﺨﻟﺍ
+ui_xp_label	الخبرة	ﺓﺮﺒﺨﻟﺍ
+ui_arenaheader_label	إبادة العينات في حالات الطوارئ	ﺉﺭﺍﻮﻄﻟﺍ ﺕﻻﺎﺣ ﻲﻓ ﺕﺎﻨﻴﻌﻟﺍ ﺓﺩﺎﺑﺇ
+ui_arenanotice_label	باب مخزن العينات مقفل.<br>توقفت إجراءات إبادة العينات.<br>افتح باب المخزن لبدء إجراءات الإبادة.	.ﻞﻔﻘﻣ ﺕﺎﻨﻴﻌﻟﺍ ﻥﺰﺨﻣ ﺏﺎﺑ<br>.ﺕﺎﻨﻴﻌﻟﺍ ﺓﺩﺎﺑﺇ ﺕﺍءﺍﺮﺟﺇ ﺖﻔﻗﻮﺗ<br>.ﺓﺩﺎﺑﻹﺍ ﺕﺍءﺍﺮﺟﺇ ءﺪﺒﻟ ﻥﺰﺨﻤﻟﺍ ﺏﺎﺑ ﺢﺘﻓﺍ
+ui_arenaactive_label	جارٍ الإخلاء الطارئ.<br>إجراءات إبادة العينات: نشطة<br>المكافآت متاحة لجميع المشاركين.	.ﺉﺭﺎﻄﻟﺍ ءﻼﺧﻹﺍ ﺭﺎﺟ<br>ﺔﻄﺸﻧ :ﺕﺎﻨﻴﻌﻟﺍ ﺓﺩﺎﺑﺇ ﺕﺍءﺍﺮﺟﺇ<br>.ﻦﻴﻛﺭﺎﺸﻤﻟﺍ ﻊﻴﻤﺠﻟ ﺔﺣﺎﺘﻣ ﺕﺂﻓﺎﻜﻤﻟﺍ
+ui_arenacleared_label	إجراءات إبادة العينات: مكتملة<br>شكرًا لمشاركتكم.	ﺔﻠﻤﺘﻜﻣ :ﺕﺎﻨﻴﻌﻟﺍ ﺓﺩﺎﺑﺇ ﺕﺍءﺍﺮﺟﺇ<br>.ﻢﻜﺘﻛﺭﺎﺸﻤﻟ ﺍﺮﻜﺷ
+ui_arenaremaining_label	مجموعات العينات المتبقية: {0}	{0} :ﺔﻴﻘﺒﺘﻤﻟﺍ ﺕﺎﻨﻴﻌﻟﺍ ﺕﺎﻋﻮﻤﺠﻣ
+ui_createdby_label	إعداد	ﺩﺍﺪﻋﺇ
+ui_2dart_label	الرسوم ثنائية الأبعاد	ﺩﺎﻌﺑﻷﺍ ﺔﻴﺋﺎﻨﺛ ﻡﻮﺳﺮﻟﺍ
+ui_ellayoungella_label	إيلا / إيلا الصغيرة	ﺓﺮﻴﻐﺼﻟﺍ ﻼﻳﺇ / ﻼﻳﺇ
+ui_jacobyoungjacob_label	جاكوب / جاكوب الصغير	ﺮﻴﻐﺼﻟﺍ ﺏﻮﻛﺎﺟ / ﺏﻮﻛﺎﺟ
+ui_specialthanks1_label	شكر خاص	ﺹﺎﺧ ﺮﻜﺷ
+ui_specialthanks2_label	زوجتي المحبة والداعمة	ﺔﻤﻋﺍﺪﻟﺍﻭ ﺔﺒﺤﻤﻟﺍ ﻲﺘﺟﻭﺯ
+ui_specialthanks3_label	شكرًا لك على اللعب!	!ﺐﻌﻠﻟﺍ ﻰﻠﻋ ﻚﻟ ﺍﺮﻜﺷ
+ui_theend_label	النهاية	ﺔﻳﺎﻬﻨﻟﺍ
+ui_maxhealthincrease_label	أقصى صحة +{0}	+{0} ﺔﺤﺻ ﻰﺼﻗﺃ
+ui_maxenergyincrease_label	أقصى طاقة +{0}	+{0} ﺔﻗﺎﻃ ﻰﺼﻗﺃ
+ui_offenseincrease_label	الهجوم +{0}	+{0} ﻡﻮﺠﻬﻟﺍ
+ui_defenseincrease_label	الدفاع +{0}	+{0} ﻉﺎﻓﺪﻟﺍ
+ui_resistanceincrease_label	المقاومة +{0}	+{0} ﺔﻣﻭﺎﻘﻤﻟﺍ
+ui_agilityincrease_label	الرشاقة +{0}	+{0} ﺔﻗﺎﺷﺮﻟﺍ
+ui_luckincrease_label	الحظ +{0}	+{0} ﻆﺤﻟﺍ
+ui_dreamchapter1_label	كل شيء رائع بحق اللعنة	ﺔﻨﻌﻠﻟﺍ ﻖﺤﺑ ﻊﺋﺍﺭ ءﻲﺷ ﻞﻛ
+ui_dreamtutorial1_label	عادت إيلا إلى منزلها من المدرسة وهي مستعدة لبدء عطلة نهاية الأسبوع!<br><br>لنرَ كيف نعتني بها من خلال متابعة مؤشرات رضاها.	!ﻉﻮﺒﺳﻷﺍ ﺔﻳﺎﻬﻧ ﺔﻠﻄﻋ ءﺪﺒﻟ ﺓﺪﻌﺘﺴﻣ ﻲﻫﻭ ﺔﺳﺭﺪﻤﻟﺍ ﻦﻣ ﺎﻬﻟﺰﻨﻣ ﻰﻟﺇ ﻼﻳﺇ ﺕﺩﺎﻋ<br><br>.ﺎﻫﺎﺿﺭ ﺕﺍﺮﺷﺆﻣ ﺔﻌﺑﺎﺘﻣ ﻝﻼﺧ ﻦﻣ ﺎﻬﺑ ﻲﻨﺘﻌﻧ ﻒﻴﻛ ﺮﻨﻟ
+ui_dreamtutorial2_label	يساعد التفاعل مع الأشياء في منزل إيلا على رفع مؤشرات رضاها. لنحاول رفعها إلى أقصى حد!	!ﺪﺣ ﻰﺼﻗﺃ ﻰﻟﺇ ﺎﻬﻌﻓﺭ ﻝﻭﺎﺤﻨﻟ .ﺎﻫﺎﺿﺭ ﺕﺍﺮﺷﺆﻣ ﻊﻓﺭ ﻰﻠﻋ ﻼﻳﺇ ﻝﺰﻨﻣ ﻲﻓ ءﺎﻴﺷﻷﺍ ﻊﻣ ﻞﻋﺎﻔﺘﻟﺍ ﺪﻋﺎﺴﻳ
+ui_dreamtutorial3_label	صدر اليوم جزء جديد من سلسلة الألعاب المفضلة لدى إيلا، قصر الموتى، وهي متحمسة جدًا لتجربته.<br><br>حين تستعد لإنهاء يومك، اصعد إلى غرفتها وجرب اللعبة!	.ﻪﺘﺑﺮﺠﺘﻟ ﺍﺪﺟ ﺔﺴﻤﺤﺘﻣ ﻲﻫﻭ ،ﻰﺗﻮﻤﻟﺍ ﺮﺼﻗ ،ﻼﻳﺇ ﻯﺪﻟ ﺔﻠﻀﻔﻤﻟﺍ ﺏﺎﻌﻟﻷﺍ ﺔﻠﺴﻠﺳ ﻦﻣ ﺪﻳﺪﺟ ءﺰﺟ ﻡﻮﻴﻟﺍ ﺭﺪﺻ<br><br>!ﺔﺒﻌﻠﻟﺍ ﺏﺮﺟﻭ ﺎﻬﺘﻓﺮﻏ ﻰﻟﺇ ﺪﻌﺻﺍ ،ﻚﻣﻮﻳ ءﺎﻬﻧﻹ ﺪﻌﺘﺴﺗ ﻦﻴﺣ
+ui_happiness_label	السعادة	ﺓﺩﺎﻌﺴﻟﺍ
+ui_entertainment_label	الترفيه	ﻪﻴﻓﺮﺘﻟﺍ
+ui_hunger_label	الجوع	ﻉﻮﺠﻟﺍ
+ui_dream1optional_label	(اختياري) ارفع مؤشرات رضا إيلا<br>إلى أقصى حد	ﻼﻳﺇ ﺎﺿﺭ ﺕﺍﺮﺷﺆﻣ ﻊﻓﺭﺍ (ﻱﺭﺎﻴﺘﺧﺍ)<br>ﺪﺣ ﻰﺼﻗﺃ ﻰﻟﺇ
+ui_dream1objective_label	العب قصر الموتى 6<br>في غرفة إيلا	6 ﻰﺗﻮﻤﻟﺍ ﺮﺼﻗ ﺐﻌﻟﺍ<br>ﻼﻳﺇ ﺔﻓﺮﻏ ﻲﻓ
+ui_dream2objective_label	({0} من {1}) أزل الفؤوس العالقة<br>في جدران المنزل	ﺔﻘﻟﺎﻌﻟﺍ ﺱﻭﺆﻔﻟﺍ ﻝﺯﺃ ({1} ﻦﻣ {0})<br>ﻝﺰﻨﻤﻟﺍ ﻥﺍﺭﺪﺟ ﻲﻓ
+ui_howtoplay_label	طريقة اللعب	ﺐﻌﻠﻟﺍ ﺔﻘﻳﺮﻃ
+ui_shootingrangerules_label	أطلق النار على الأهداف التي تظهر لتكسب نقاطًا.<br><br>كلما طال بقاء الهدف، قلّت النقاط التي يمنحها.<br><br>انتبه للأهداف الذهبية الصغيرة! <br>يمنحك إصابتها نقاطًا كثيرة ومضاعف نقاط مؤقتًا.	.ﺎﻃﺎﻘﻧ ﺐﺴﻜﺘﻟ ﺮﻬﻈﺗ ﻲﺘﻟﺍ ﻑﺍﺪﻫﻷﺍ ﻰﻠﻋ ﺭﺎﻨﻟﺍ ﻖﻠﻃﺃ<br><br>.ﺎﻬﺤﻨﻤﻳ ﻲﺘﻟﺍ ﻁﺎﻘﻨﻟﺍ ﺖﻠﻗ ،ﻑﺪﻬﻟﺍ ءﺎﻘﺑ ﻝﺎﻃ ﺎﻤﻠﻛ<br><br> !ﺓﺮﻴﻐﺼﻟﺍ ﺔﻴﺒﻫﺬﻟﺍ ﻑﺍﺪﻫﻸﻟ ﻪﺒﺘﻧﺍ<br>.ﺎﺘﻗﺆﻣ ﻁﺎﻘﻧ ﻒﻋﺎﻀﻣﻭ ﺓﺮﻴﺜﻛ ﺎﻃﺎﻘﻧ ﺎﻬﺘﺑﺎﺻﺇ ﻚﺤﻨﻤﻳ
+ui_highscore_label	أعلى نتيجة	ﺔﺠﻴﺘﻧ ﻰﻠﻋﺃ
+ui_rewardsintruction_label	يمكنك استلام المكافآت من الخزانة القريبة.	.ﺔﺒﻳﺮﻘﻟﺍ ﺔﻧﺍﺰﺨﻟﺍ ﻦﻣ ﺕﺂﻓﺎﻜﻤﻟﺍ ﻡﻼﺘﺳﺍ ﻚﻨﻜﻤﻳ
+ui_play_label	العب	ﺐﻌﻟﺍ
+ui_quit_label	خروج	ﺝﻭﺮﺧ
+ui_accuracybonus_label	مكافأة الدقة	ﺔﻗﺪﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_timelybonus_label	مكافأة السرعة	ﺔﻋﺮﺴﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_destructionbonus_label	مكافأة التدمير	ﺮﻴﻣﺪﺘﻟﺍ ﺓﺄﻓﺎﻜﻣ
+ui_finalscore_label	النتيجة النهائية	ﺔﻴﺋﺎﻬﻨﻟﺍ ﺔﺠﻴﺘﻨﻟﺍ
+ui_ok_label	موافق	ﻖﻓﺍﻮﻣ
+ui_rankrequirements_label	متطلبات الرتبة	ﺔﺒﺗﺮﻟﺍ ﺕﺎﺒﻠﻄﺘﻣ
+ui_rank_label	الرتبة	ﺔﺒﺗﺮﻟﺍ
+ui_cleartime_label	وقت الإنهاء	ءﺎﻬﻧﻹﺍ ﺖﻗﻭ
+ui_scorehelper_label	تتأثر النتيجة بوقت الإنهاء والوفيات والإصابات المتلقاة ومرات العلاج والمواجهات المنجزة.	.ﺓﺰﺠﻨﻤﻟﺍ ﺕﺎﻬﺟﺍﻮﻤﻟﺍﻭ ﺝﻼﻌﻟﺍ ﺕﺍﺮﻣﻭ ﺓﺎﻘﻠﺘﻤﻟﺍ ﺕﺎﺑﺎﺻﻹﺍﻭ ﺕﺎﻴﻓﻮﻟﺍﻭ ءﺎﻬﻧﻹﺍ ﺖﻗﻮﺑ ﺔﺠﻴﺘﻨﻟﺍ ﺮﺛﺄﺘﺗ
+ui_tutoriallist_label	قائمة الشروحات	ﺕﺎﺣﻭﺮﺸﻟﺍ ﺔﻤﺋﺎﻗ
+ui_controls_label	التحكم	ﻢﻜﺤﺘﻟﺍ
+ui_camera_label	الكاميرا	ﺍﺮﻴﻣﺎﻜﻟﺍ
+ui_display_label	العرض	ﺽﺮﻌﻟﺍ
+ui_audio_label	الصوت	ﺕﻮﺼﻟﺍ
+ui_gameplay_label	أسلوب اللعب	ﺐﻌﻠﻟﺍ ﺏﻮﻠﺳﺃ
+ui_accessibility_label	تسهيلات الاستخدام	ﻡﺍﺪﺨﺘﺳﻻﺍ ﺕﻼﻴﻬﺴﺗ
+ui_brightness_label	السطوع	ﻉﻮﻄﺴﻟﺍ
+ui_resolution_label	الدقة	ﺔﻗﺪﻟﺍ
+ui_displaymode_label	وضع العرض	ﺽﺮﻌﻟﺍ ﻊﺿﻭ
+ui_targetframerate_label	معدل الإطارات المستهدف	ﻑﺪﻬﺘﺴﻤﻟﺍ ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻣ
+ui_vsync_label	المزامنة العمودية	ﺔﻳﺩﻮﻤﻌﻟﺍ ﺔﻨﻣﺍﺰﻤﻟﺍ
+ui_resolutionscaling_label	مقياس الدقة	ﺔﻗﺪﻟﺍ ﺱﺎﻴﻘﻣ
+ui_antialiasing_label	تنعيم الحواف	ﻑﺍﻮﺤﻟﺍ ﻢﻴﻌﻨﺗ
+ui_texturequality_label	جودة الخامات	ﺕﺎﻣﺎﺨﻟﺍ ﺓﺩﻮﺟ
+ui_shadowdistance_label	مسافة الظلال	ﻝﻼﻈﻟﺍ ﺔﻓﺎﺴﻣ
+ui_bloom_label	توهج الإضاءة	ﺓءﺎﺿﻹﺍ ﺞﻫﻮﺗ
+ui_chromatic_label	الانحراف اللوني	ﻲﻧﻮﻠﻟﺍ ﻑﺍﺮﺤﻧﻻﺍ
+ui_depthoffield_label	عمق المجال	ﻝﺎﺠﻤﻟﺍ ﻖﻤﻋ
+ui_characterillumination_label	إضاءة الشخصية	ﺔﻴﺼﺨﺸﻟﺍ ﺓءﺎﺿﺇ
+ui_ultra_label	فائقة	ﺔﻘﺋﺎﻓ
+ui_high_label	عالية	ﺔﻴﻟﺎﻋ
+ui_medium_label	متوسطة	ﺔﻄﺳﻮﺘﻣ
+ui_low_label	منخفضة	ﺔﻀﻔﺨﻨﻣ
+ui_reset_label	استعادة الإعدادات الافتراضية	ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ ﺓﺩﺎﻌﺘﺳﺍ
+ui_brightness_desc	اضبط سطوع البيئات.	.ﺕﺎﺌﻴﺒﻟﺍ ﻉﻮﻄﺳ ﻂﺒﺿﺍ
+ui_resolution_desc	غيّر دقة عرض اللعبة.	.ﺔﺒﻌﻠﻟﺍ ﺽﺮﻋ ﺔﻗﺩ ﺮﻴﻏ
+ui_displaymode_desc	بدّل بين أوضاع عرض نافذة اللعبة.	.ﺔﺒﻌﻠﻟﺍ ﺓﺬﻓﺎﻧ ﺽﺮﻋ ﻉﺎﺿﻭﺃ ﻦﻴﺑ ﻝﺪﺑ
+ui_targetframerate_desc	حدد الحد الأقصى لمعدل الإطارات الذي تسعى اللعبة إلى بلوغه.	.ﻪﻏﻮﻠﺑ ﻰﻟﺇ ﺔﺒﻌﻠﻟﺍ ﻰﻌﺴﺗ ﻱﺬﻟﺍ ﺕﺍﺭﺎﻃﻹﺍ ﻝﺪﻌﻤﻟ ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ ﺩﺪﺣ
+ui_vsync_desc	فعّل هذا الخيار إذا لاحظت تمزق الصورة، لكنه قد يسبب تأخيرًا بسيطًا في الاستجابة.	.ﺔﺑﺎﺠﺘﺳﻻﺍ ﻲﻓ ﺎﻄﻴﺴﺑ ﺍﺮﻴﺧﺄﺗ ﺐﺒﺴﻳ ﺪﻗ ﻪﻨﻜﻟ ،ﺓﺭﻮﺼﻟﺍ ﻕﺰﻤﺗ ﺖﻈﺣﻻ ﺍﺫﺇ ﺭﺎﻴﺨﻟﺍ ﺍﺬﻫ ﻞﻌﻓ
+ui_resolutionscaling_desc	قد يؤدي رفع هذه القيمة فوق 100% إلى انخفاض الأداء، لكنه يمنحك صورة أكثر وضوحًا.	.ﺎﺣﻮﺿﻭ ﺮﺜﻛﺃ ﺓﺭﻮﺻ ﻚﺤﻨﻤﻳ ﻪﻨﻜﻟ ،ءﺍﺩﻷﺍ ﺽﺎﻔﺨﻧﺍ ﻰﻟﺇ 100% ﻕﻮﻓ ﺔﻤﻴﻘﻟﺍ ﻩﺬﻫ ﻊﻓﺭ ﻱﺩﺆﻳ ﺪﻗ
+ui_antialiasing_desc	يقلل التعرج حول الأجسام. قد تؤدي زيادته إلى انخفاض الأداء.	.ءﺍﺩﻷﺍ ﺽﺎﻔﺨﻧﺍ ﻰﻟﺇ ﻪﺗﺩﺎﻳﺯ ﻱﺩﺆﺗ ﺪﻗ .ﻡﺎﺴﺟﻷﺍ ﻝﻮﺣ ﺝﺮﻌﺘﻟﺍ ﻞﻠﻘﻳ
+ui_texturequality_desc	اضبط جودة خامات الشخصيات والأجسام.<br>قد يؤدي اختيار الجودة العالية إلى تعطل اللعبة على الأجهزة ذات الذاكرة غير الكافية. لا يُنصح به على جهاز Steam Deck.	.ﻡﺎﺴﺟﻷﺍﻭ ﺕﺎﻴﺼﺨﺸﻟﺍ ﺕﺎﻣﺎﺧ ﺓﺩﻮﺟ ﻂﺒﺿﺍ<br>.Steam Deck ﺯﺎﻬﺟ ﻰﻠﻋ ﻪﺑ ﺢﺼﻨﻳ ﻻ .ﺔﻴﻓﺎﻜﻟﺍ ﺮﻴﻏ ﺓﺮﻛﺍﺬﻟﺍ ﺕﺍﺫ ﺓﺰﻬﺟﻷﺍ ﻰﻠﻋ ﺔﺒﻌﻠﻟﺍ ﻞﻄﻌﺗ ﻰﻟﺇ ﺔﻴﻟﺎﻌﻟﺍ ﺓﺩﻮﺠﻟﺍ ﺭﺎﻴﺘﺧﺍ ﻱﺩﺆﻳ ﺪﻗ
+ui_shadowdistance_desc	يتحكم في المسافة التي تُعرض عندها الظلال، وله تأثير كبير على الأداء.	.ءﺍﺩﻷﺍ ﻰﻠﻋ ﺮﻴﺒﻛ ﺮﻴﺛﺄﺗ ﻪﻟﻭ ،ﻝﻼﻈﻟﺍ ﺎﻫﺪﻨﻋ ﺽﺮﻌﺗ ﻲﺘﻟﺍ ﺔﻓﺎﺴﻤﻟﺍ ﻲﻓ ﻢﻜﺤﺘﻳ
+ui_bloom_desc	يجعل الأضواء الساطعة أشد لمعانًا وأكثر امتزاجًا بمحيطها. تأثيره على الأداء طفيف.	.ﻒﻴﻔﻃ ءﺍﺩﻷﺍ ﻰﻠﻋ ﻩﺮﻴﺛﺄﺗ .ﺎﻬﻄﻴﺤﻤﺑ ﺎﺟﺍﺰﺘﻣﺍ ﺮﺜﻛﺃﻭ ﺎﻧﺎﻌﻤﻟ ﺪﺷﺃ ﺔﻌﻃﺎﺴﻟﺍ ءﺍﻮﺿﻷﺍ ﻞﻌﺠﻳ
+ui_chromatic_desc	يحاكي تشوه الضوء في عدسات الكاميرات الحقيقية. تأثيره على الأداء ضئيل للغاية.	.ﺔﻳﺎﻐﻠﻟ ﻞﻴﺌﺿ ءﺍﺩﻷﺍ ﻰﻠﻋ ﻩﺮﻴﺛﺄﺗ .ﺔﻴﻘﻴﻘﺤﻟﺍ ﺕﺍﺮﻴﻣﺎﻜﻟﺍ ﺕﺎﺳﺪﻋ ﻲﻓ ءﻮﻀﻟﺍ ﻩﻮﺸﺗ ﻲﻛﺎﺤﻳ
+ui_depthoffield_desc	يموّه عمق المجال الأجسام البعيدة ويجعلها أكثر نعومة.	.ﺔﻣﻮﻌﻧ ﺮﺜﻛﺃ ﺎﻬﻠﻌﺠﻳﻭ ﺓﺪﻴﻌﺒﻟﺍ ﻡﺎﺴﺟﻷﺍ ﻝﺎﺠﻤﻟﺍ ﻖﻤﻋ ﻩﻮﻤﻳ
+ui_characterillumination_desc	اضبط سطوع إيلا لتبرز أكثر من البيئة المحيطة.<br>مفيد لرؤية الشخصية بتفاصيل أوضح. القيمة الافتراضية 0.2.	.ﺔﻄﻴﺤﻤﻟﺍ ﺔﺌﻴﺒﻟﺍ ﻦﻣ ﺮﺜﻛﺃ ﺯﺮﺒﺘﻟ ﻼﻳﺇ ﻉﻮﻄﺳ ﻂﺒﺿﺍ<br>.0.2 ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﺔﻤﻴﻘﻟﺍ .ﺢﺿﻭﺃ ﻞﻴﺻﺎﻔﺘﺑ ﺔﻴﺼﺨﺸﻟﺍ ﺔﻳﺅﺮﻟ ﺪﻴﻔﻣ
+ui_ultra_desc	يرفع كل الإعدادات إلى أقصى حد.	.ﺪﺣ ﻰﺼﻗﺃ ﻰﻟﺇ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻞﻛ ﻊﻓﺮﻳ
+ui_high_desc	يعطي الأولوية لجودة الخامات والظلال ومسافة عرضها. قد يؤثر على الأداء في بعض الأجهزة.	.ﺓﺰﻬﺟﻷﺍ ﺾﻌﺑ ﻲﻓ ءﺍﺩﻷﺍ ﻰﻠﻋ ﺮﺛﺆﻳ ﺪﻗ .ﺎﻬﺿﺮﻋ ﺔﻓﺎﺴﻣﻭ ﻝﻼﻈﻟﺍﻭ ﺕﺎﻣﺎﺨﻟﺍ ﺓﺩﻮﺠﻟ ﺔﻳﻮﻟﻭﻷﺍ ﻲﻄﻌﻳ
+ui_medium_desc	يوازن بين الأداء وجودة الرسوم.	.ﻡﻮﺳﺮﻟﺍ ﺓﺩﻮﺟﻭ ءﺍﺩﻷﺍ ﻦﻴﺑ ﻥﺯﺍﻮﻳ
+ui_low_desc	يخفض معظم خيارات الرسوم إلى إعداداتها الدنيا.<br>مناسب لجهاز Steam Deck.	.ﺎﻴﻧﺪﻟﺍ ﺎﻬﺗﺍﺩﺍﺪﻋﺇ ﻰﻟﺇ ﻡﻮﺳﺮﻟﺍ ﺕﺍﺭﺎﻴﺧ ﻢﻈﻌﻣ ﺾﻔﺨﻳ<br>.Steam Deck ﺯﺎﻬﺠﻟ ﺐﺳﺎﻨﻣ
+ui_reset_desc		
+ui_invertvertical_name	عكس الكاميرا (عموديًا)	(ﺎﻳﺩﻮﻤﻋ) ﺍﺮﻴﻣﺎﻜﻟﺍ ﺲﻜﻋ
+ui_invertvertical_desc	يحدد ما إذا كانت حركة النظر لأعلى وأسفل معكوسة.	.ﺔﺳﻮﻜﻌﻣ ﻞﻔﺳﺃﻭ ﻰﻠﻋﻷ ﺮﻈﻨﻟﺍ ﺔﻛﺮﺣ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺤﻳ
+ui_inverthorizontal_name	عكس الكاميرا (أفقيًا)	(ﺎﻴﻘﻓﺃ) ﺍﺮﻴﻣﺎﻜﻟﺍ ﺲﻜﻋ
+ui_inverthorizontal_desc	يحدد ما إذا كانت حركة النظر لليسار واليمين معكوسة.	.ﺔﺳﻮﻜﻌﻣ ﻦﻴﻤﻴﻟﺍﻭ ﺭﺎﺴﻴﻠﻟ ﺮﻈﻨﻟﺍ ﺔﻛﺮﺣ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺤﻳ
+ui_horizontalsensitivity_name	حساسية النظر الأفقية	ﺔﻴﻘﻓﻷﺍ ﺮﻈﻨﻟﺍ ﺔﻴﺳﺎﺴﺣ
+ui_horizontalsensitivity_desc	اضبط سرعة حركة الكاميرا أفقيًا.	.ﺎﻴﻘﻓﺃ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺔﻛﺮﺣ ﺔﻋﺮﺳ ﻂﺒﺿﺍ
+ui_verticalsensitivity_name	حساسية النظر العمودية	ﺔﻳﺩﻮﻤﻌﻟﺍ ﺮﻈﻨﻟﺍ ﺔﻴﺳﺎﺴﺣ
+ui_verticalsensitivity_desc	اضبط سرعة حركة الكاميرا عموديًا.	.ﺎﻳﺩﻮﻤﻋ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺔﻛﺮﺣ ﺔﻋﺮﺳ ﻂﺒﺿﺍ
+ui_camerashake_name	اهتزاز الكاميرا	ﺍﺮﻴﻣﺎﻜﻟﺍ ﺯﺍﺰﺘﻫﺍ
+ui_camerashake_desc	اضبط شدة اهتزاز الكاميرا.	.ﺍﺮﻴﻣﺎﻜﻟﺍ ﺯﺍﺰﺘﻫﺍ ﺓﺪﺷ ﻂﺒﺿﺍ
+ui_dynamiczoom_name	التقريب الديناميكي	ﻲﻜﻴﻣﺎﻨﻳﺪﻟﺍ ﺐﻳﺮﻘﺘﻟﺍ
+ui_dynamiczoom_desc	عند التفعيل تبتعد الكاميرا في الأماكن الخارجية وتقترب في الأماكن الداخلية.<br>عند التعطيل تبقى الكاميرا خلف الكتف.	.ﺔﻴﻠﺧﺍﺪﻟﺍ ﻦﻛﺎﻣﻷﺍ ﻲﻓ ﺏﺮﺘﻘﺗﻭ ﺔﻴﺟﺭﺎﺨﻟﺍ ﻦﻛﺎﻣﻷﺍ ﻲﻓ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺪﻌﺘﺒﺗ ﻞﻴﻌﻔﺘﻟﺍ ﺪﻨﻋ<br>.ﻒﺘﻜﻟﺍ ﻒﻠﺧ ﺍﺮﻴﻣﺎﻜﻟﺍ ﻰﻘﺒﺗ ﻞﻴﻄﻌﺘﻟﺍ ﺪﻨﻋ
+ui_fov_name	مجال الرؤية	ﺔﻳﺅﺮﻟﺍ ﻝﺎﺠﻣ
+ui_fov_desc	اضبط مجال رؤية الكاميرا. القيمة الافتراضية 40.	.40 ﺔﻴﺿﺍﺮﺘﻓﻻﺍ ﺔﻤﻴﻘﻟﺍ .ﺍﺮﻴﻣﺎﻜﻟﺍ ﺔﻳﺅﺭ ﻝﺎﺠﻣ ﻂﺒﺿﺍ
+ui_kbm_label	لوحة المفاتيح والفأرة	ﺓﺭﺄﻔﻟﺍﻭ ﺢﻴﺗﺎﻔﻤﻟﺍ ﺔﺣﻮﻟ
+ui_controller_label	وحدة التحكم	ﻢﻜﺤﺘﻟﺍ ﺓﺪﺣﻭ
+ui_moveup_label	تحرك لأعلى	ﻰﻠﻋﻷ ﻙﺮﺤﺗ
+ui_moveleft_label	تحرك لليسار	ﺭﺎﺴﻴﻠﻟ ﻙﺮﺤﺗ
+ui_movedown_label	تحرك لأسفل	ﻞﻔﺳﻷ ﻙﺮﺤﺗ
+ui_moveright_label	تحرك لليمين	ﻦﻴﻤﻴﻠﻟ ﻙﺮﺤﺗ
+ui_interact_label	تفاعل	ﻞﻋﺎﻔﺗ
+ui_combatinteraction_label	تفاعل قتالي	ﻲﻟﺎﺘﻗ ﻞﻋﺎﻔﺗ
+ui_pause_label	إيقاف مؤقت	ﺖﻗﺆﻣ ﻑﺎﻘﻳﺇ
+ui_openactionmenu_label	فتح قائمة الإجراءات	ﺕﺍءﺍﺮﺟﻹﺍ ﺔﻤﺋﺎﻗ ﺢﺘﻓ
+ui_toggleammo_label	تبديل الذخيرة	ﺓﺮﻴﺧﺬﻟﺍ ﻞﻳﺪﺒﺗ
+ui_changetargetleft_label	تغيير العدو المستهدف (يسار)	(ﺭﺎﺴﻳ) ﻑﺪﻬﺘﺴﻤﻟﺍ ﻭﺪﻌﻟﺍ ﺮﻴﻴﻐﺗ
+ui_changetargetright_label	تغيير العدو المستهدف (يمين)	(ﻦﻴﻤﻳ) ﻑﺪﻬﺘﺴﻤﻟﺍ ﻭﺪﻌﻟﺍ ﺮﻴﻴﻐﺗ
+ui_flashlight_label	المصباح	ﺡﺎﺒﺼﻤﻟﺍ
+ui_walkrun_label	المشي/الجري	ﻱﺮﺠﻟﺍ/ﻲﺸﻤﻟﺍ
+ui_uiconfirm_label	تأكيد الواجهة	ﺔﻬﺟﺍﻮﻟﺍ ﺪﻴﻛﺄﺗ
+ui_uidismiss_label	إغلاق الواجهة	ﺔﻬﺟﺍﻮﻟﺍ ﻕﻼﻏﺇ
+ui_uinavigateleft_label	التنقل يسارًا	ﺍﺭﺎﺴﻳ ﻞﻘﻨﺘﻟﺍ
+ui_navigateleftalt_label	التنقل يسارًا (بديل)	(ﻞﻳﺪﺑ) ﺍﺭﺎﺴﻳ ﻞﻘﻨﺘﻟﺍ
+ui_navigateright_label	التنقل يمينًا	ﺎﻨﻴﻤﻳ ﻞﻘﻨﺘﻟﺍ
+ui_navigaterightalt_label	التنقل يمينًا (بديل)	(ﻞﻳﺪﺑ) ﺎﻨﻴﻤﻳ ﻞﻘﻨﺘﻟﺍ
+ui_menuup_label	القائمة لأعلى	ﻰﻠﻋﻷ ﺔﻤﺋﺎﻘﻟﺍ
+ui_menuleft_label	القائمة لليسار	ﺭﺎﺴﻴﻠﻟ ﺔﻤﺋﺎﻘﻟﺍ
+ui_menudown_label	القائمة لأسفل	ﻞﻔﺳﻷ ﺔﻤﺋﺎﻘﻟﺍ
+ui_menuright_label	القائمة لليمين	ﻦﻴﻤﻴﻠﻟ ﺔﻤﺋﺎﻘﻟﺍ
+ui_tableft_label	التبويب الأيسر	ﺮﺴﻳﻷﺍ ﺐﻳﻮﺒﺘﻟﺍ
+ui_tabright_label	التبويب الأيمن	ﻦﻤﻳﻷﺍ ﺐﻳﻮﺒﺘﻟﺍ
+ui_backgroundmusic_label	موسيقى الخلفية	ﺔﻴﻔﻠﺨﻟﺍ ﻰﻘﻴﺳﻮﻣ
+ui_soundeffect_label	المؤثرات الصوتية	ﺔﻴﺗﻮﺼﻟﺍ ﺕﺍﺮﺛﺆﻤﻟﺍ
+ui_voice_label	الأصوات	ﺕﺍﻮﺻﻷﺍ
+ui_menu_label	القائمة	ﺔﻤﺋﺎﻘﻟﺍ
+ui_ambiencevolume_label	مستوى أصوات البيئة	ﺔﺌﻴﺒﻟﺍ ﺕﺍﻮﺻﺃ ﻯﻮﺘﺴﻣ
+ui_footstepvolume_label	مستوى أصوات الخطوات	ﺕﺍﻮﻄﺨﻟﺍ ﺕﺍﻮﺻﺃ ﻯﻮﺘﺴﻣ
+ui_barefootsounds_label	أصوات الأقدام الحافية	ﺔﻴﻓﺎﺤﻟﺍ ﻡﺍﺪﻗﻷﺍ ﺕﺍﻮﺻﺃ
+ui_showtutorials_label	إظهار الشروحات	ﺕﺎﺣﻭﺮﺸﻟﺍ ﺭﺎﻬﻇﺇ
+ui_huddisplay_label	نوع عرض واجهة اللعب	ﺐﻌﻠﻟﺍ ﺔﻬﺟﺍﻭ ﺽﺮﻋ ﻉﻮﻧ
+ui_skipcutscenes_label	تخطي المشاهد تلقائيًا	ﺎﻴﺋﺎﻘﻠﺗ ﺪﻫﺎﺸﻤﻟﺍ ﻲﻄﺨﺗ
+ui_autoreload_label	إعادة التلقيم تلقائيًا بعد القتال	ﻝﺎﺘﻘﻟﺍ ﺪﻌﺑ ﺎﻴﺋﺎﻘﻠﺗ ﻢﻴﻘﻠﺘﻟﺍ ﺓﺩﺎﻋﺇ
+ui_foundnewitem_label	إظهار نافذة العنصر الجديد	ﺪﻳﺪﺠﻟﺍ ﺮﺼﻨﻌﻟﺍ ﺓﺬﻓﺎﻧ ﺭﺎﻬﻇﺇ
+ui_autoread_label	قراءة الملاحظات تلقائيًا	ﺎﻴﺋﺎﻘﻠﺗ ﺕﺎﻈﺣﻼﻤﻟﺍ ﺓءﺍﺮﻗ
+ui_hideaxe_label	إخفاء الفأس	ﺱﺄﻔﻟﺍ ءﺎﻔﺧﺇ
+ui_immersiveflashlight_label	مصباح يدوي واقعي	ﻲﻌﻗﺍﻭ ﻱﻭﺪﻳ ﺡﺎﺒﺼﻣ
+ui_allowattackall_label	السماح بتبديل هجوم الكل	ﻞﻜﻟﺍ ﻡﻮﺠﻫ ﻞﻳﺪﺒﺘﺑ ﺡﺎﻤﺴﻟﺍ
+ui_language_label	اللغة	ﺔﻐﻠﻟﺍ
+ui_damagevisibility_label	تخصيص مظهر الإصابات	ﺕﺎﺑﺎﺻﻹﺍ ﺮﻬﻈﻣ ﺺﻴﺼﺨﺗ
+ui_controllerglyphs_label	رموز وحدة التحكم	ﻢﻜﺤﺘﻟﺍ ﺓﺪﺣﻭ ﺯﻮﻣﺭ
+ui_showreticle_label	إظهار مؤشر التصويب	ﺐﻳﻮﺼﺘﻟﺍ ﺮﺷﺆﻣ ﺭﺎﻬﻇﺇ
+ui_reticlecolor_label	لون مؤشر التصويب	ﺐﻳﻮﺼﺘﻟﺍ ﺮﺷﺆﻣ ﻥﻮﻟ
+ui_subtitlesize_label	حجم الترجمة النصية	ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﻢﺠﺣ
+ui_subtitlecolor_label	لون الترجمة النصية	ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﻥﻮﻟ
+ui_subtitlebackground_label	إظهار خلفية الترجمة النصية	ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﺔﻴﻔﻠﺧ ﺭﺎﻬﻇﺇ
+ui_showsubtitles_label	إظهار الترجمة النصية	ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﺭﺎﻬﻇﺇ
+ui_waitingforinput_label	في انتظار الإدخال...	...ﻝﺎﺧﺩﻹﺍ ﺭﺎﻈﺘﻧﺍ ﻲﻓ
+ui_loading_label	جارٍ التحميل	ﻞﻴﻤﺤﺘﻟﺍ ﺭﺎﺟ
+ui_loadingtip1_label	يتلقى الأعداء ضررًا أكبر أثناء مطاردتك أو مهاجمتك.	.ﻚﺘﻤﺟﺎﻬﻣ ﻭﺃ ﻚﺗﺩﺭﺎﻄﻣ ءﺎﻨﺛﺃ ﺮﺒﻛﺃ ﺍﺭﺮﺿ ءﺍﺪﻋﻷﺍ ﻰﻘﻠﺘﻳ
+ui_loadingtip2_label	يمكنك مواجهة الأعداء مجددًا بعد أخذ استراحة في منطقة استراحة.	.ﺔﺣﺍﺮﺘﺳﺍ ﺔﻘﻄﻨﻣ ﻲﻓ ﺔﺣﺍﺮﺘﺳﺍ ﺬﺧﺃ ﺪﻌﺑ ﺍﺩﺪﺠﻣ ءﺍﺪﻋﻷﺍ ﺔﻬﺟﺍﻮﻣ ﻚﻨﻜﻤﻳ
+ui_loadingtip3_label	استخدم عناصر العلاج بحكمة، فالمهارات التي تستعيد الصحة تستهلك الخردة أيضًا.	.ﺎﻀﻳﺃ ﺓﺩﺮﺨﻟﺍ ﻚﻠﻬﺘﺴﺗ ﺔﺤﺼﻟﺍ ﺪﻴﻌﺘﺴﺗ ﻲﺘﻟﺍ ﺕﺍﺭﺎﻬﻤﻟﺎﻓ ،ﺔﻤﻜﺤﺑ ﺝﻼﻌﻟﺍ ﺮﺻﺎﻨﻋ ﻡﺪﺨﺘﺳﺍ
+ui_loadingtip4_label	ينخفض دفاع العدو كثيرًا أثناء ترنّحه.	.ﻪﺤﻧﺮﺗ ءﺎﻨﺛﺃ ﺍﺮﻴﺜﻛ ﻭﺪﻌﻟﺍ ﻉﺎﻓﺩ ﺾﻔﺨﻨﻳ
+ui_loadingtip5_label	يمكنك تخصيص تجربتك عبر مجموعة متنوعة من الخيارات المتعلقة بأسلوب اللعب.	.ﺐﻌﻠﻟﺍ ﺏﻮﻠﺳﺄﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺕﺍﺭﺎﻴﺨﻟﺍ ﻦﻣ ﺔﻋﻮﻨﺘﻣ ﺔﻋﻮﻤﺠﻣ ﺮﺒﻋ ﻚﺘﺑﺮﺠﺗ ﺺﻴﺼﺨﺗ ﻚﻨﻜﻤﻳ
+ui_loadingtip6_label	لا تنس تركيب قطع الأسلحة والدروع التي تعثر عليها. تركيب القطع وإزالتها مجانيان.	.ﻥﺎﻴﻧﺎﺠﻣ ﺎﻬﺘﻟﺍﺯﺇﻭ ﻊﻄﻘﻟﺍ ﺐﻴﻛﺮﺗ .ﺎﻬﻴﻠﻋ ﺮﺜﻌﺗ ﻲﺘﻟﺍ ﻉﻭﺭﺪﻟﺍﻭ ﺔﺤﻠﺳﻷﺍ ﻊﻄﻗ ﺐﻴﻛﺮﺗ ﺲﻨﺗ ﻻ
+ui_loadingtip7_label	يستمر تقدمك في التحديات عبر جميع الألعاب المحفوظة الحالية والمستقبلية.	.ﺔﻴﻠﺒﻘﺘﺴﻤﻟﺍﻭ ﺔﻴﻟﺎﺤﻟﺍ ﺔﻇﻮﻔﺤﻤﻟﺍ ﺏﺎﻌﻟﻷﺍ ﻊﻴﻤﺟ ﺮﺒﻋ ﺕﺎﻳﺪﺤﺘﻟﺍ ﻲﻓ ﻚﻣﺪﻘﺗ ﺮﻤﺘﺴﻳ
+ui_loadingtip8_label	تصفح متجر الإضافات لاستخدام نقاط التحديات وشراء مكافآت فريدة.	.ﺓﺪﻳﺮﻓ ﺕﺂﻓﺎﻜﻣ ءﺍﺮﺷﻭ ﺕﺎﻳﺪﺤﺘﻟﺍ ﻁﺎﻘﻧ ﻡﺍﺪﺨﺘﺳﻻ ﺕﺎﻓﺎﺿﻹﺍ ﺮﺠﺘﻣ ﺢﻔﺼﺗ
+ui_loadingtip9_label	تحتوي معظم مناطق الاستراحة على مستودع يمكنك حفظ العناصر فيه.	.ﻪﻴﻓ ﺮﺻﺎﻨﻌﻟﺍ ﻆﻔﺣ ﻚﻨﻜﻤﻳ ﻉﺩﻮﺘﺴﻣ ﻰﻠﻋ ﺔﺣﺍﺮﺘﺳﻻﺍ ﻖﻃﺎﻨﻣ ﻢﻈﻌﻣ ﻱﻮﺘﺤﺗ
+ui_loadingtip10_label	تزيد الضربات الحرجة الضرر وضرر الترنّح ومعدل تطبيق تأثيرات الحالة.	.ﺔﻟﺎﺤﻟﺍ ﺕﺍﺮﻴﺛﺄﺗ ﻖﻴﺒﻄﺗ ﻝﺪﻌﻣﻭ ﺢﻧﺮﺘﻟﺍ ﺭﺮﺿﻭ ﺭﺮﻀﻟﺍ ﺔﺟﺮﺤﻟﺍ ﺕﺎﺑﺮﻀﻟﺍ ﺪﻳﺰﺗ
+ui_loadingtip11_label	يمكنك إعادة تلقيم سلاحك يدويًا أثناء القتال لتجنب إعادة تلقيمه في منتصف هجوم.	.ﻡﻮﺠﻫ ﻒﺼﺘﻨﻣ ﻲﻓ ﻪﻤﻴﻘﻠﺗ ﺓﺩﺎﻋﺇ ﺐﻨﺠﺘﻟ ﻝﺎﺘﻘﻟﺍ ءﺎﻨﺛﺃ ﺎﻳﻭﺪﻳ ﻚﺣﻼﺳ ﻢﻴﻘﻠﺗ ﺓﺩﺎﻋﺇ ﻚﻨﻜﻤﻳ
+ui_loadingtip12_label	يمكن للهجمات الجانبية على بعض الأعداء أن تشل حركتهم أو تلحق بهم ضررًا حرجًا.	.ﺎﺟﺮﺣ ﺍﺭﺮﺿ ﻢﻬﺑ ﻖﺤﻠﺗ ﻭﺃ ﻢﻬﺘﻛﺮﺣ ﻞﺸﺗ ﻥﺃ ءﺍﺪﻋﻷﺍ ﺾﻌﺑ ﻰﻠﻋ ﺔﻴﺒﻧﺎﺠﻟﺍ ﺕﺎﻤﺠﻬﻠﻟ ﻦﻜﻤﻳ
+ui_loadingtip13_label	ضاعف ضررك بإطلاق النار على الأعداء المترنّحين قبل تنفيذ هجوم ساحق.	.ﻖﺣﺎﺳ ﻡﻮﺠﻫ ﺬﻴﻔﻨﺗ ﻞﺒﻗ ﻦﻴﺤﻧﺮﺘﻤﻟﺍ ءﺍﺪﻋﻷﺍ ﻰﻠﻋ ﺭﺎﻨﻟﺍ ﻕﻼﻃﺈﺑ ﻙﺭﺮﺿ ﻒﻋﺎﺿ
+ui_loadingtip14_label	لا تنس مراجعة موسوعة الوحوش لمعرفة نقاط ضعف الأعداء.	.ءﺍﺪﻋﻷﺍ ﻒﻌﺿ ﻁﺎﻘﻧ ﺔﻓﺮﻌﻤﻟ ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﺔﻌﺟﺍﺮﻣ ﺲﻨﺗ ﻻ
+ui_loadingtip15_label	سينفذ الأعداء هجمات فورية إذا اقتربت منهم أكثر مما ينبغي. انتبه لخطواتك.	.ﻚﺗﺍﻮﻄﺨﻟ ﻪﺒﺘﻧﺍ .ﻲﻐﺒﻨﻳ ﺎﻤﻣ ﺮﺜﻛﺃ ﻢﻬﻨﻣ ﺖﺑﺮﺘﻗﺍ ﺍﺫﺇ ﺔﻳﺭﻮﻓ ﺕﺎﻤﺠﻫ ءﺍﺪﻋﻷﺍ ﺬﻔﻨﻴﺳ
+ui_loadingtip16_label	هل تلعب للمرة الثانية؟ فعّل تخطي المشاهد تلقائيًا وغيره من الاختصارات في خيارات اللعبة.	.ﺔﺒﻌﻠﻟﺍ ﺕﺍﺭﺎﻴﺧ ﻲﻓ ﺕﺍﺭﺎﺼﺘﺧﻻﺍ ﻦﻣ ﻩﺮﻴﻏﻭ ﺎﻴﺋﺎﻘﻠﺗ ﺪﻫﺎﺸﻤﻟﺍ ﻲﻄﺨﺗ ﻞﻌﻓ ؟ﺔﻴﻧﺎﺜﻟﺍ ﺓﺮﻤﻠﻟ ﺐﻌﻠﺗ ﻞﻫ
+location_backalleys_name	الأزقة الخلفية	ﺔﻴﻔﻠﺨﻟﺍ ﺔﻗﺯﻷﺍ
+ui_challengescompleted_label	التحديات المنجزة: ( {0} / {1} )	( {0} / {1} ) :ﺓﺰﺠﻨﻤﻟﺍ ﺕﺎﻳﺪﺤﺘﻟﺍ
+ui_obtained_label	المكتسب: {0}	{0} :ﺐﺴﺘﻜﻤﻟﺍ
+ui_remaining_label	المتبقي: {0}	{0} :ﻲﻘﺒﺘﻤﻟﺍ
+ui_costumecollection_label	مجموعة الأزياء: ( {0} / {1} )	( {0} / {1} ) :ءﺎﻳﺯﻷﺍ ﺔﻋﻮﻤﺠﻣ
+ui_challenges_label	التحديات	ﺕﺎﻳﺪﺤﺘﻟﺍ
+ui_shop_label	المتجر	ﺮﺠﺘﻤﻟﺍ
+location_abandonedstore_name	المتجر المهجور	ﺭﻮﺠﻬﻤﻟﺍ ﺮﺠﺘﻤﻟﺍ
+location_breakwatertrail_name	ممر حاجز الأمواج	ﺝﺍﻮﻣﻷﺍ ﺰﺟﺎﺣ ﺮﻤﻣ
+location_cabin1_name	الكوخ رقم 1	1 ﻢﻗﺭ ﺥﻮﻜﻟﺍ
+location_cabin2_name	الكوخ رقم 2	2 ﻢﻗﺭ ﺥﻮﻜﻟﺍ
+location_cabin3_name	الكوخ رقم 3	3 ﻢﻗﺭ ﺥﻮﻜﻟﺍ
+location_cabin4_name	الكوخ رقم 4	4 ﻢﻗﺭ ﺥﻮﻜﻟﺍ
+location_cabin5_name	الكوخ رقم 5	5 ﻢﻗﺭ ﺥﻮﻜﻟﺍ
+location_cabin6_name	الكوخ رقم 6	6 ﻢﻗﺭ ﺥﻮﻜﻟﺍ
+location_jacobscabin_name	كوخ جاكوب	ﺏﻮﻛﺎﺟ ﺥﻮﻛ
+location_derelictcabin_name	الكوخ المتهالك	ﻚﻟﺎﻬﺘﻤﻟﺍ ﺥﻮﻜﻟﺍ
+location_seasidelaundry_name	مغسلة الساحل	ﻞﺣﺎﺴﻟﺍ ﺔﻠﺴﻐﻣ
+location_seasidesixoffice_name	مكتب سي سايد سيكس	ﺲﻜﻴﺳ ﺪﻳﺎﺳ ﻲﺳ ﺐﺘﻜﻣ
+location_parkmaintenance_name	صيانة المتنزه	ﻩﺰﻨﺘﻤﻟﺍ ﺔﻧﺎﻴﺻ
+location_rangersoffice_name	مكتب حارس المتنزه	ﻩﺰﻨﺘﻤﻟﺍ ﺱﺭﺎﺣ ﺐﺘﻜﻣ
+location_ruggedtrail_name	الممر الوعر	ﺮﻋﻮﻟﺍ ﺮﻤﻤﻟﺍ
+location_shaleview_name	شيل فيو	ﻮﻴﻓ ﻞﻴﺷ
+location_thesplit_name	المفترق	ﻕﺮﺘﻔﻤﻟﺍ
+location_contrabandhollow_name	مخبأ المهربات	ﺕﺎﺑﺮﻬﻤﻟﺍ ﺄﺒﺨﻣ
+location_lastlightcellar_name	قبو الضوء الأخير	ﺮﻴﺧﻷﺍ ءﻮﻀﻟﺍ ﻮﺒﻗ
+location_southbrecktrail_name	ممر بريك الجنوبي	ﻲﺑﻮﻨﺠﻟﺍ ﻚﻳﺮﺑ ﺮﻤﻣ
+location_wyattsvillesewers_name	مجاري واياتسفيل	ﻞﻴﻔﺴﺗﺎﻳﺍﻭ ﻱﺭﺎﺠﻣ
+location_breakroom_name	غرفة الاستراحة	ﺔﺣﺍﺮﺘﺳﻻﺍ ﺔﻓﺮﻏ
+location_pdtunnelentrance_name	مدخل نفق مركز الشرطة	ﺔﻃﺮﺸﻟﺍ ﺰﻛﺮﻣ ﻖﻔﻧ ﻞﺧﺪﻣ
+location_thespew_name	المصب	ﺐﺼﻤﻟﺍ
+location_utilitytunnels_name	أنفاق الخدمات	ﺕﺎﻣﺪﺨﻟﺍ ﻕﺎﻔﻧﺃ
+location_accesstunnels_name	أنفاق الوصول	ﻝﻮﺻﻮﻟﺍ ﻕﺎﻔﻧﺃ
+location_backtrot_name	الممر الخلفي	ﻲﻔﻠﺨﻟﺍ ﺮﻤﻤﻟﺍ
+location_scarletgutter_name	المزراب القرمزي	ﻱﺰﻣﺮﻘﻟﺍ ﺏﺍﺭﺰﻤﻟﺍ
+location_seedyalley_name	الزقاق المشبوه	ﻩﻮﺒﺸﻤﻟﺍ ﻕﺎﻗﺰﻟﺍ
+location_thearmory_name	مستودع الأسلحة	ﺔﺤﻠﺳﻷﺍ ﻉﺩﻮﺘﺴﻣ
+location_detectivesoffice_name	مكتب المحققين	ﻦﻴﻘﻘﺤﻤﻟﺍ ﺐﺘﻜﻣ
+location_junctionaccess_name	مدخل التقاطع	ﻊﻃﺎﻘﺘﻟﺍ ﻞﺧﺪﻣ
+location_lockerroom_name	غرفة الخزائن	ﻦﺋﺍﺰﺨﻟﺍ ﺔﻓﺮﻏ
+location_bullpen_name	مكتب الشرطة المفتوح	ﺡﻮﺘﻔﻤﻟﺍ ﺔﻃﺮﺸﻟﺍ ﺐﺘﻜﻣ
+location_recordsroom_name	غرفة السجلات	ﺕﻼﺠﺴﻟﺍ ﺔﻓﺮﻏ
+location_shootingrange_name	ميدان الرماية	ﺔﻳﺎﻣﺮﻟﺍ ﻥﺍﺪﻴﻣ
+location_storagetunnels_name	أنفاق التخزين	ﻦﻳﺰﺨﺘﻟﺍ ﻕﺎﻔﻧﺃ
+location_streetaccess_name	المدخل إلى الشارع	ﻉﺭﺎﺸﻟﺍ ﻰﻟﺇ ﻞﺧﺪﻤﻟﺍ
+location_workshop_name	الورشة	ﺔﺷﺭﻮﻟﺍ
+location_kitchen_name	المطبخ	ﺦﺒﻄﻤﻟﺍ
+location_officeroffice_name	مكتب الضابط	ﻂﺑﺎﻀﻟﺍ ﺐﺘﻜﻣ
+location_sergeantoffice_name	مكتب الرقيب	ﺐﻴﻗﺮﻟﺍ ﺐﺘﻜﻣ
+location_echocavern_name	كهف الصدى	ﻯﺪﺼﻟﺍ ﻒﻬﻛ
+location_excavationsite_name	موقع الحفريات	ﺕﺎﻳﺮﻔﺤﻟﺍ ﻊﻗﻮﻣ
+location_blackladder_name	السلم الأسود	ﺩﻮﺳﻷﺍ ﻢﻠﺴﻟﺍ
+location_onyxmanor_name	قصر أونيكس	ﺲﻜﻴﻧﻭﺃ ﺮﺼﻗ
+location_hollowpointheights_name	مرتفعات هولوبوينت	ﺖﻨﻳﻮﺑﻮﻟﻮﻫ ﺕﺎﻌﻔﺗﺮﻣ
+location_windcutbluffs_name	جروف الرياح	ﺡﺎﻳﺮﻟﺍ ﻑﻭﺮﺟ
+location_sunkenwharf_name	الرصيف الغارق	ﻕﺭﺎﻐﻟﺍ ﻒﻴﺻﺮﻟﺍ
+location_candlerock_name	كاندل روك	ﻙﻭﺭ ﻝﺪﻧﺎﻛ
+location_driftwoodshore_name	شاطئ الأخشاب الطافية	ﺔﻴﻓﺎﻄﻟﺍ ﺏﺎﺸﺧﻷﺍ ﺊﻃﺎﺷ
+location_rustshoreruins_name	أطلال الساحل الصدئ	ﺉﺪﺼﻟﺍ ﻞﺣﺎﺴﻟﺍ ﻝﻼﻃﺃ
+location_saltwaterrefuge_name	ملاذ المياه المالحة	ﺔﺤﻟﺎﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﺫﻼﻣ
+location_saltwindstrand_name	شاطئ الرياح المالحة	ﺔﺤﻟﺎﻤﻟﺍ ﺡﺎﻳﺮﻟﺍ ﺊﻃﺎﺷ
+location_tidesend_name	نهاية المدّ	ﺪﻤﻟﺍ ﺔﻳﺎﻬﻧ
+location_windshearbluffs_name	جروف الرياح العاتية	ﺔﻴﺗﺎﻌﻟﺍ ﺡﺎﻳﺮﻟﺍ ﻑﻭﺮﺟ
+location_ballroom_name	قاعة الرقص	ﺺﻗﺮﻟﺍ ﺔﻋﺎﻗ
+location_diningroom_name	غرفة الطعام	ﻡﺎﻌﻄﻟﺍ ﺔﻓﺮﻏ
+location_drawingroom_name	غرفة الاستقبال	ﻝﺎﺒﻘﺘﺳﻻﺍ ﺔﻓﺮﻏ
+location_foyer_name	البهو	ﻮﻬﺒﻟﺍ
+location_guestroom_name	غرفة نوم الضيوف	ﻑﻮﻴﻀﻟﺍ ﻡﻮﻧ ﺔﻓﺮﻏ
+location_library_name	المكتبة	ﺔﺒﺘﻜﻤﻟﺍ
+location_lounge_name	غرفة الجلوس	ﺱﻮﻠﺠﻟﺍ ﺔﻓﺮﻏ
+location_masterbedroom_name	غرفة النوم الرئيسية	ﺔﻴﺴﻴﺋﺮﻟﺍ ﻡﻮﻨﻟﺍ ﺔﻓﺮﻏ
+location_musicroom_name	غرفة الموسيقى	ﻰﻘﻴﺳﻮﻤﻟﺍ ﺔﻓﺮﻏ
+location_hollownursery_name	حضانة الفراغ	ﻍﺍﺮﻔﻟﺍ ﺔﻧﺎﻀﺣ
+location_servantquarters_name	مساكن الخدم	ﻡﺪﺨﻟﺍ ﻦﻛﺎﺴﻣ
+location_checkpoint_name	مركز أبحاث نابلس - نقطة التفتيش	ﺶﻴﺘﻔﺘﻟﺍ ﺔﻄﻘﻧ - ﺲﻠﺑﺎﻧ ﺙﺎﺤﺑﺃ ﺰﻛﺮﻣ
+location_commonarea_name	المنطقة المشتركة	ﺔﻛﺮﺘﺸﻤﻟﺍ ﺔﻘﻄﻨﻤﻟﺍ
+location_geologywing_name	جناح الجيولوجيا	ﺎﻴﺟﻮﻟﻮﻴﺠﻟﺍ ﺡﺎﻨﺟ
+location_biologywing_name	جناح الأحياء	ءﺎﻴﺣﻷﺍ ﺡﺎﻨﺟ
+location_botanywing_name	جناح علم النبات	ﺕﺎﺒﻨﻟﺍ ﻢﻠﻋ ﺡﺎﻨﺟ
+location_specimenstorage_name	مخزن العينات	ﺕﺎﻨﻴﻌﻟﺍ ﻥﺰﺨﻣ
+location_a07basecamp_name	الموقع A07 - المخيم الرئيسي	ﻲﺴﻴﺋﺮﻟﺍ ﻢﻴﺨﻤﻟﺍ - A07 ﻊﻗﻮﻤﻟﺍ
+location_festeringsinus_name	الجيب المتقيّح	ﺢﻴﻘﺘﻤﻟﺍ ﺐﻴﺠﻟﺍ
+location_palate_name	الحنك المرتجف	ﻒﺠﺗﺮﻤﻟﺍ ﻚﻨﺤﻟﺍ
+location_waningatrium_name	الأذين الآفل	ﻞﻓﻵﺍ ﻦﻳﺫﻷﺍ
+location_clottedcolon_name	القولون المتخثّر	ﺮﺜﺨﺘﻤﻟﺍ ﻥﻮﻟﻮﻘﻟﺍ
+location_sappuratingcavity_name	التجويف المتقيّح	ﺢﻴﻘﺘﻤﻟﺍ ﻒﻳﻮﺠﺘﻟﺍ
+location_fibrillatingcore_name	اللبّ المرتعش	ﺶﻌﺗﺮﻤﻟﺍ ﺐﻠﻟﺍ
+ui_costume_label	زي	ﻱﺯ
+ui_option_label	خيار	ﺭﺎﻴﺧ
+ui_weaponpart_label	قطعة سلاح	ﺡﻼﺳ ﺔﻌﻄﻗ
+ui_armorpart_label	قطعة درع	ﻉﺭﺩ ﺔﻌﻄﻗ
+ui_item_label	عنصر	ﺮﺼﻨﻋ
+ui_additionalreward_label	مكافأة إضافية	ﺔﻴﻓﺎﺿﺇ ﺓﺄﻓﺎﻜﻣ
+ui_dismiss_label	إغلاق	ﻕﻼﻏﺇ
+ui_navigateleft_label	التنقل يسارًا	ﺍﺭﺎﺴﻳ ﻞﻘﻨﺘﻟﺍ
+ui_navigateright_label	التنقل يمينًا	ﺎﻨﻴﻤﻳ ﻞﻘﻨﺘﻟﺍ
+ui_navigatedown_label	التنقل لأسفل	ﻞﻔﺳﻷ ﻞﻘﻨﺘﻟﺍ
+ui_navigateup_label	التنقل لأعلى	ﻰﻠﻋﻷ ﻞﻘﻨﺘﻟﺍ
+ui_navigateleftalt_label	التنقل يسارًا (بديل)	(ﻞﻳﺪﺑ) ﺍﺭﺎﺴﻳ ﻞﻘﻨﺘﻟﺍ
+ui_navigaterightalt_label	التنقل يمينًا (بديل)	(ﻞﻳﺪﺑ) ﺎﻨﻴﻤﻳ ﻞﻘﻨﺘﻟﺍ
+ui_applychanges_label	تطبيق التغييرات	ﺕﺍﺮﻴﻴﻐﺘﻟﺍ ﻖﻴﺒﻄﺗ
+ui_movesmallhandleft_label	حرّك العقرب الصغير يسارًا	ﺍﺭﺎﺴﻳ ﺮﻴﻐﺼﻟﺍ ﺏﺮﻘﻌﻟﺍ ﻙﺮﺣ
+ui_movesmallhandright_label	حرّك العقرب الصغير يمينًا	ﺎﻨﻴﻤﻳ ﺮﻴﻐﺼﻟﺍ ﺏﺮﻘﻌﻟﺍ ﻙﺮﺣ
+ui_movebighandleft_label	حرّك العقرب الكبير يسارًا	ﺍﺭﺎﺴﻳ ﺮﻴﺒﻜﻟﺍ ﺏﺮﻘﻌﻟﺍ ﻙﺮﺣ
+ui_movebighandright_label	حرّك العقرب الكبير يمينًا	ﺎﻨﻴﻤﻳ ﺮﻴﺒﻜﻟﺍ ﺏﺮﻘﻌﻟﺍ ﻙﺮﺣ
+ui_selectflower_label	اختر الزهرة	ﺓﺮﻫﺰﻟﺍ ﺮﺘﺧﺍ
+ui_plantflower_label	ازرع الزهرة	ﺓﺮﻫﺰﻟﺍ ﻉﺭﺯﺍ
+ui_resetpuzzle_label	إعادة ضبط اللغز	ﺰﻐﻠﻟﺍ ﻂﺒﺿ ﺓﺩﺎﻋﺇ
+ui_toggleequipment_label	تبديل العتاد	ﺩﺎﺘﻌﻟﺍ ﻞﻳﺪﺒﺗ
+ui_switchparchlist_label	تبديل قائمة القطع	ﻊﻄﻘﻟﺍ ﺔﻤﺋﺎﻗ ﻞﻳﺪﺒﺗ
+ui_sortinventory_label	ترتيب المخزون	ﻥﻭﺰﺨﻤﻟﺍ ﺐﻴﺗﺮﺗ
+ui_deletesave_label	حذف الحفظ	ﻆﻔﺤﻟﺍ ﻑﺬﺣ
+ui_toggleview_label	تبديل العرض	ﺽﺮﻌﻟﺍ ﻞﻳﺪﺒﺗ
+ui_windowed_label	نافذة	ﺓﺬﻓﺎﻧ
+ui_borderlesswindowed_label	نافذة بلا حدود	ﺩﻭﺪﺣ ﻼﺑ ﺓﺬﻓﺎﻧ
+ui_fullscreen_label	ملء الشاشة	ﺔﺷﺎﺸﻟﺍ ءﻞﻣ
+ui_far_label	بعيد	ﺪﻴﻌﺑ
+ui_veryfar_label	بعيد جدًا	ﺍﺪﺟ ﺪﻴﻌﺑ
+ui_clean_label	نظيفة	ﺔﻔﻴﻈﻧ
+ui_sweaty_label	متعرقة	ﺔﻗﺮﻌﺘﻣ
+ui_dirty_label	متسخة	ﺔﺨﺴﺘﻣ
+ui_minordamage_label	إصابات طفيفة	ﺔﻔﻴﻔﻃ ﺕﺎﺑﺎﺻﺇ
+ui_majordamage_label	إصابات جسيمة	ﺔﻤﻴﺴﺟ ﺕﺎﺑﺎﺻﺇ
+ui_white_label	أبيض	ﺾﻴﺑﺃ
+ui_red_label	أحمر	ﺮﻤﺣﺃ
+ui_yellow_label	أصفر	ﺮﻔﺻﺃ
+ui_green_label	أخضر	ﺮﻀﺧﺃ
+ui_blue_label	أزرق	ﻕﺭﺯﺃ
+ui_small_label	صغير	ﺮﻴﻐﺻ
+ui_large_label	كبير	ﺮﻴﺒﻛ
+ui_alwaysvisible_label	ظاهر دائمًا	ﺎﻤﺋﺍﺩ ﺮﻫﺎﻇ
+ui_onlyincombat_label	أثناء القتال فقط	ﻂﻘﻓ ﻝﺎﺘﻘﻟﺍ ءﺎﻨﺛﺃ
+ui_dynamic_label	ديناميكي	ﻲﻜﻴﻣﺎﻨﻳﺩ
+ui_alwayshide_label	مخفي دائمًا	ﺎﻤﺋﺍﺩ ﻲﻔﺨﻣ
+ui_prevpage_label	الصفحة السابقة	ﺔﻘﺑﺎﺴﻟﺍ ﺔﺤﻔﺼﻟﺍ
+ui_nextpage_label	الصفحة التالية	ﺔﻴﻟﺎﺘﻟﺍ ﺔﺤﻔﺼﻟﺍ
+ui_move_label	تحريك	ﻚﻳﺮﺤﺗ
+ui_takescreenshot_label	التقاط صورة	ﺓﺭﻮﺻ ﻁﺎﻘﺘﻟﺍ
+ui_exitphotomode_label	الخروج من وضع التصوير	ﺮﻳﻮﺼﺘﻟﺍ ﻊﺿﻭ ﻦﻣ ﺝﻭﺮﺨﻟﺍ
+ui_photomove_desc	يتيح تحريك الكاميرا.	.ﺍﺮﻴﻣﺎﻜﻟﺍ ﻚﻳﺮﺤﺗ ﺢﻴﺘﻳ
+ui_photocamera_desc	اضبط الإعدادات المتعلقة بالكاميرا.	.ﺍﺮﻴﻣﺎﻜﻟﺎﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻂﺒﺿﺍ
+ui_photoshutter_desc	اضبط الإعدادات المتعلقة بالغالق.	.ﻖﻟﺎﻐﻟﺎﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻂﺒﺿﺍ
+ui_photodisplay_desc	اضبط الإعدادات المتعلقة بالعرض.	.ﺽﺮﻌﻟﺎﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻂﺒﺿﺍ
+ui_photocharacter_desc	اضبط الإعدادات المتعلقة بالشخصية.	.ﺔﻴﺼﺨﺸﻟﺎﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺕﺍﺩﺍﺪﻋﻹﺍ ﻂﺒﺿﺍ
+ui_cameraroll_label	دوران الكاميرا	ﺍﺮﻴﻣﺎﻜﻟﺍ ﻥﺍﺭﻭﺩ
+ui_depthoffielddistance_label	مسافة عمق المجال	ﻝﺎﺠﻤﻟﺍ ﻖﻤﻋ ﺔﻓﺎﺴﻣ
+ui_filterpreset_label	مرشح جاهز	ﺰﻫﺎﺟ ﺢﺷﺮﻣ
+ui_contrast_label	التباين	ﻦﻳﺎﺒﺘﻟﺍ
+ui_saturation_label	التشبع	ﻊﺒﺸﺘﻟﺍ
+ui_hue_label	درجة اللون	ﻥﻮﻠﻟﺍ ﺔﺟﺭﺩ
+ui_bloom_label	توهج الإضاءة	ﺓءﺎﺿﻹﺍ ﺞﻫﻮﺗ
+ui_vignette_label	تعتيم الأطراف	ﻑﺍﺮﻃﻷﺍ ﻢﻴﺘﻌﺗ
+ui_pose_label	الوضعية	ﺔﻴﻌﺿﻮﻟﺍ
+ui_backlight_label	الإضاءة الخلفية	ﺔﻴﻔﻠﺨﻟﺍ ﺓءﺎﺿﻹﺍ
+ui_filllight_label	الإضاءة المكمّلة	ﺔﻠﻤﻜﻤﻟﺍ ﺓءﺎﺿﻹﺍ
+ui_keylight_label	الإضاءة الرئيسية	ﺔﻴﺴﻴﺋﺮﻟﺍ ﺓءﺎﺿﻹﺍ
+ui_showweapons_label	إظهار الأسلحة	ﺔﺤﻠﺳﻷﺍ ﺭﺎﻬﻇﺇ
+ui_lookatcamera_label	النظر إلى الكاميرا	ﺍﺮﻴﻣﺎﻜﻟﺍ ﻰﻟﺇ ﺮﻈﻨﻟﺍ
+ui_photo_expression_label	تعبير الوجه	ﻪﺟﻮﻟﺍ ﺮﻴﺒﻌﺗ
+ui_photo_selfie_label	وضع السيلفي	ﻲﻔﻠﻴﺴﻟﺍ ﻊﺿﻭ
+ui_photo_selfiehand_label	يد السيلفي	ﻲﻔﻠﻴﺴﻟﺍ ﺪﻳ
+ui_vintage_label	قديم الطراز	ﺯﺍﺮﻄﻟﺍ ﻢﻳﺪﻗ
+ui_warm_label	دافئ	ﺊﻓﺍﺩ
+ui_cool_label	بارد	ﺩﺭﺎﺑ
+ui_blackandwhite_label	أبيض وأسود	ﺩﻮﺳﺃﻭ ﺾﻴﺑﺃ
+ui_noir_label	نوار	ﺭﺍﻮﻧ
+ui_cartoon_label	كرتوني	ﻲﻧﻮﺗﺮﻛ
+ui_sepia_label	بني داكن	ﻦﻛﺍﺩ ﻲﻨﺑ
+ui_horror_label	رعب	ﺐﻋﺭ
+ui_none_label	بلا	ﻼﺑ
+ui_bored_label	ملل	ﻞﻠﻣ
+ui_floorpose_label	وضعية أرضية	ﺔﻴﺿﺭﺃ ﺔﻴﻌﺿﻭ
+ui_relaxing_label	استرخاء	ءﺎﺧﺮﺘﺳﺍ
+ui_idle_label	وقوف عادي	ﻱﺩﺎﻋ ﻑﻮﻗﻭ
+ui_flirty_label	غزل	ﻝﺰﻏ
+ui_bendover_label	انحناء	ءﺎﻨﺤﻧﺍ
+ui_sidelook_label	نظرة جانبية	ﺔﻴﺒﻧﺎﺟ ﺓﺮﻈﻧ
+ui_showingoff1_label	استعراض 1	1 ﺽﺍﺮﻌﺘﺳﺍ
+ui_showingoff2_label	استعراض 2	2 ﺽﺍﺮﻌﺘﺳﺍ
+ui_dance_label	رقص	ﺺﻗﺭ
+ui_casual_label	عفوي	ﻱﻮﻔﻋ
+ui_confident_label	ثقة	ﺔﻘﺛ
+ui_kiss_label	قبلة	ﺔﻠﺒﻗ
+ui_lean_label	اتكاء	ءﺎﻜﺗﺍ
+ui_ammo_label	ذخيرة	ﺓﺮﻴﺧﺫ
+ui_consumable_label	عنصر قابل للاستهلاك	ﻙﻼﻬﺘﺳﻼﻟ ﻞﺑﺎﻗ ﺮﺼﻨﻋ
+ui_keyitem_label	عنصر أساسي	ﻲﺳﺎﺳﺃ ﺮﺼﻨﻋ
+ui_skillbook_label	كتاب مهارة	ﺓﺭﺎﻬﻣ ﺏﺎﺘﻛ
+ui_tool_label	أداة	ﺓﺍﺩﺃ
+ui_newlocationdiscovered_label	اكتُشف موقع جديد	ﺪﻳﺪﺟ ﻊﻗﻮﻣ ﻒﺸﺘﻛﺍ
+ui_notecollected_label	تم جمع الملاحظة: {0}	{0} :ﺔﻈﺣﻼﻤﻟﺍ ﻊﻤﺟ ﻢﺗ
+ui_newitemfound_label	تم العثور على {0} جديد	ﺪﻳﺪﺟ {0} ﻰﻠﻋ ﺭﻮﺜﻌﻟﺍ ﻢﺗ
+ui_close_label	إغلاق	ﻕﻼﻏﺇ
+ui_challengecompleted_label	تم إنجاز التحدي!	!ﻱﺪﺤﺘﻟﺍ ﺯﺎﺠﻧﺇ ﻢﺗ
+ui_challengeprogress_label	تقدم التحدي	ﻱﺪﺤﺘﻟﺍ ﻡﺪﻘﺗ
+ui_bestiaryunlocked_label	فُتح سجل في موسوعة الوحوش	ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻞﺠﺳ ﺢﺘﻓ
+ui_bestiaryweaknessunlocked_label	كُشفت نقطة ضعف في موسوعة الوحوش	ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﻲﻓ ﻒﻌﺿ ﺔﻄﻘﻧ ﺖﻔﺸﻛ
+ui_bestiarybonusunlocked_label	فُتحت مكافأة موسوعة الوحوش!	!ﺵﻮﺣﻮﻟﺍ ﺔﻋﻮﺳﻮﻣ ﺓﺄﻓﺎﻜﻣ ﺖﺤﺘﻓ
+ui_flankmessage1_label	تعرّض {0} لإصابة بالغة!	!ﺔﻐﻟﺎﺑ ﺔﺑﺎﺻﻹ {0} ﺽﺮﻌﺗ
+ui_flankmessage2_label	تم تدمير كيس بيض {0}!	!{0} ﺾﻴﺑ ﺲﻴﻛ ﺮﻴﻣﺪﺗ ﻢﺗ
+ui_flankmessage3_label	تم تدمير أكياس حمض {0}!	!{0} ﺾﻤﺣ ﺱﺎﻴﻛﺃ ﺮﻴﻣﺪﺗ ﻢﺗ
+ui_flankmessage4_label	أُصيب ذيل {0} بالشلل!	!ﻞﻠﺸﻟﺎﺑ {0} ﻞﻳﺫ ﺐﻴﺻﺃ
+ui_flankmessage5_label	أصبح {0} ضعيفًا مؤقتًا!	!ﺎﺘﻗﺆﻣ ﺎﻔﻴﻌﺿ {0} ﺢﺒﺻﺃ
+ui_flankmessage6_label	استشاط {0} غضبًا!	!ﺎﺒﻀﻏ {0} ﻁﺎﺸﺘﺳﺍ
+ui_demonlung1_label	بدأت أغشية {0} بالانتفاخ.	.ﺥﺎﻔﺘﻧﻻﺎﺑ {0} ﺔﻴﺸﻏﺃ ﺕﺃﺪﺑ
+ui_demonlung2_label	تتمدد أغشية {0} وتتوسع.	.ﻊﺳﻮﺘﺗﻭ {0} ﺔﻴﺸﻏﺃ ﺩﺪﻤﺘﺗ
+ui_demonlung3_label	تنتفخ أغشية {0} إلى حجم خطير.	.ﺮﻴﻄﺧ ﻢﺠﺣ ﻰﻟﺇ {0} ﺔﻴﺸﻏﺃ ﺦﻔﺘﻨﺗ
+ui_demonlung4_label	أغشية {0} على وشك الانفجار...	...ﺭﺎﺠﻔﻧﻻﺍ ﻚﺷﻭ ﻰﻠﻋ {0} ﺔﻴﺸﻏﺃ
+ui_demonlung5_label	ستتمزق أغشية {0} في أي لحظة!	!ﺔﻈﺤﻟ ﻱﺃ ﻲﻓ {0} ﺔﻴﺸﻏﺃ ﻕﺰﻤﺘﺘﺳ
+ui_incinerated_label	احترق {0} تمامًا!	!ﺎﻣﺎﻤﺗ {0} ﻕﺮﺘﺣﺍ
+ui_causticsummon_label	ينزلق {0} من فم {1}!	!{1} ﻢﻓ ﻦﻣ {0} ﻖﻟﺰﻨﻳ
+ui_bloodloss_label	فقد {0} الكثير من الدم بسبب الهجمات المتكررة.	.ﺓﺭﺮﻜﺘﻤﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ ﺐﺒﺴﺑ ﻡﺪﻟﺍ ﻦﻣ ﺮﻴﺜﻜﻟﺍ {0} ﺪﻘﻓ
+ui_phoridstagger_label	هرعت التعزيزات لمساعدة {0} بعد ترنّحه!	!ﻪﺤﻧﺮﺗ ﺪﻌﺑ {0} ﺓﺪﻋﺎﺴﻤﻟ ﺕﺍﺰﻳﺰﻌﺘﻟﺍ ﺖﻋﺮﻫ
+ui_phoridreinforcements_label	استدعى {0} تعزيزات بعد أن تعافى من الترنّح.	.ﺢﻧﺮﺘﻟﺍ ﻦﻣ ﻰﻓﺎﻌﺗ ﻥﺃ ﺪﻌﺑ ﺕﺍﺰﻳﺰﻌﺗ {0} ﻰﻋﺪﺘﺳﺍ
+ui_reinforcements_label	يحاول {0} استدعاء التعزيزات!	!ﺕﺍﺰﻳﺰﻌﺘﻟﺍ ءﺎﻋﺪﺘﺳﺍ {0} ﻝﻭﺎﺤﻳ
+ui_calledforhelp_label	استدعى {0} المساعدة!	!ﺓﺪﻋﺎﺴﻤﻟﺍ {0} ﻰﻋﺪﺘﺳﺍ
+ui_enamored_label	فُتن {0} بحضور {1}!	!{1} ﺭﻮﻀﺤﺑ {0} ﻦﺘﻓ
+ui_enragedeath_label	أثار موت {0} غضب حلفائه!	!ﻪﺋﺎﻔﻠﺣ ﺐﻀﻏ {0} ﺕﻮﻣ ﺭﺎﺛﺃ
+ui_healthondeath_label	استعاد {0} صحته عند مشاهدة موت رفيقه!	!ﻪﻘﻴﻓﺭ ﺕﻮﻣ ﺓﺪﻫﺎﺸﻣ ﺪﻨﻋ ﻪﺘﺤﺻ {0} ﺩﺎﻌﺘﺳﺍ
+ui_mourn_label	يحزن {0} لفقدان رفاقه.	.ﻪﻗﺎﻓﺭ ﻥﺍﺪﻘﻔﻟ {0} ﻥﺰﺤﻳ
+ui_gainarmor_label	حصل {0} على {1} من الدروع.	.ﻉﻭﺭﺪﻟﺍ ﻦﻣ {1} ﻰﻠﻋ {0} ﻞﺼﺣ
+ui_makeprogress_label	أحرز تقدمًا أو أنهِ اللعبة لفتح معلومات التحديات.	.ﺕﺎﻳﺪﺤﺘﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ ﺢﺘﻔﻟ ﺔﺒﻌﻠﻟﺍ ﻪﻧﺃ ﻭﺃ ﺎﻣﺪﻘﺗ ﺯﺮﺣﺃ
+ui_combineprompt_label	مع أي عنصر تريد دمج {0}؟	؟{0} ﺞﻣﺩ ﺪﻳﺮﺗ ﺮﺼﻨﻋ ﻱﺃ ﻊﻣ
+ui_transfer_label	نقل	ﻞﻘﻧ
+ui_equip_label	تجهيز	ﺰﻴﻬﺠﺗ
+ui_recycleheader_label	إعادة تدوير {0}	{0} ﺮﻳﻭﺪﺗ ﺓﺩﺎﻋﺇ
+ui_recycleprompt_label	هل تريد إعادة تدوير ({0}) {1} مقابل {2} من الخردة؟	؟ﺓﺩﺮﺨﻟﺍ ﻦﻣ {2} ﻞﺑﺎﻘﻣ {1} ({0}) ﺮﻳﻭﺪﺗ ﺓﺩﺎﻋﺇ ﺪﻳﺮﺗ ﻞﻫ
+ui_recyclepartsnotice_label	(ستُزال جميع القطع المركّبة تلقائيًا.)	(.ﺎﻴﺋﺎﻘﻠﺗ ﺔﺒﻛﺮﻤﻟﺍ ﻊﻄﻘﻟﺍ ﻊﻴﻤﺟ ﻝﺍﺰﺘﺳ)
+ui_newitemtype_label	{0} جديد	ﺪﻳﺪﺟ {0}
+ui_creatureappeared_label	ظهرت مخلوقات لمساعدة {0}!	!{0} ﺓﺪﻋﺎﺴﻤﻟ ﺕﺎﻗﻮﻠﺨﻣ ﺕﺮﻬﻇ
+ui_ralliedbrood_label	استنفر {0} ذريته!	!ﻪﺘﻳﺭﺫ {0} ﺮﻔﻨﺘﺳﺍ
+ui_phoridspawndeath_label	أضعفت رؤية موت صغارها {0}!	!{0} ﺎﻫﺭﺎﻐﺻ ﺕﻮﻣ ﺔﻳﺅﺭ ﺖﻔﻌﺿﺃ
+ui_cannotusefinality_label	لا يمكن استخدام الحسم على {0}.	.{0} ﻰﻠﻋ ﻢﺴﺤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﻦﻜﻤﻳ ﻻ
+ui_newcostume_label	زي جديد	ﺪﻳﺪﺟ ﻱﺯ
+ui_newdifficulty_label	صعوبة جديدة	ﺓﺪﻳﺪﺟ ﺔﺑﻮﻌﺻ
+ui_newgamemode_label	وضع لعب جديد	ﺪﻳﺪﺟ ﺐﻌﻟ ﻊﺿﻭ
+ui_rallyonstagger_label	استنفر {0} حلفاءه عند ترنّحه!	!ﻪﺤﻧﺮﺗ ﺪﻨﻋ ﻩءﺎﻔﻠﺣ {0} ﺮﻔﻨﺘﺳﺍ
+ui_rallyafterstagger_label	استنفر {0} حلفاءه بعد التعافي من الترنّح!	!ﺢﻧﺮﺘﻟﺍ ﻦﻣ ﻲﻓﺎﻌﺘﻟﺍ ﺪﻌﺑ ﻩءﺎﻔﻠﺣ {0} ﺮﻔﻨﺘﺳﺍ
+ui_rallyondeath_label	استنفر {0} حلفاءه بآخر ما تبقّى لديه من قوة!	!ﺓﻮﻗ ﻦﻣ ﻪﻳﺪﻟ ﻰﻘﺒﺗ ﺎﻣ ﺮﺧﺂﺑ ﻩءﺎﻔﻠﺣ {0} ﺮﻔﻨﺘﺳﺍ
+ui_vendingmachine_label	آلة البيع	ﻊﻴﺒﻟﺍ ﺔﻟﺁ
+ui_itempickups_label	العناصر القابلة للالتقاط	ﻁﺎﻘﺘﻟﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺮﺻﺎﻨﻌﻟﺍ
+ui_arena_label	الحلبة	ﺔﺒﻠﺤﻟﺍ
+ui_staggeronblock_label	أدى صدّ {0} للهجوم إلى فقدان {1} توازنه!	!ﻪﻧﺯﺍﻮﺗ {1} ﻥﺍﺪﻘﻓ ﻰﻟﺇ ﻡﻮﺠﻬﻠﻟ {0} ﺪﺻ ﻯﺩﺃ
+ui_staggeropening_label	أصيب {0} بالترنّح. هذه فرصتك!	!ﻚﺘﺻﺮﻓ ﻩﺬﻫ .ﺢﻧﺮﺘﻟﺎﺑ {0} ﺐﻴﺻﺃ
+ui_lostbalance_label	فقد {0} توازنه!	!ﻪﻧﺯﺍﻮﺗ {0} ﺪﻘﻓ
+ui_staggeronparries_label	أصيب {0} بالترنّح بسبب التصدّي المتكرر للمقذوفات!	!ﺕﺎﻓﻭﺬﻘﻤﻠﻟ ﺭﺮﻜﺘﻤﻟﺍ ﻱﺪﺼﺘﻟﺍ ﺐﺒﺴﺑ ﺢﻧﺮﺘﻟﺎﺑ {0} ﺐﻴﺻﺃ
+ui_readytolayeggs_label	يستعد {0} لوضع البيض!	!ﺾﻴﺒﻟﺍ ﻊﺿﻮﻟ {0} ﺪﻌﺘﺴﻳ
+ui_vendingreward1_label	{0} (درع)	(ﻉﺭﺩ) {0}
+ui_vendingreward2_label	{0} (إكسسوار)	(ﺭﺍﻮﺴﺴﻛﺇ) {0}
+ui_vendingreward3_label	{0} (قطعة {1})	({1} ﺔﻌﻄﻗ) {0}
+ui_vendingreward4_label	{0} (زي)	(ﻱﺯ) {0}
+ui_enemyjoined_label	انضم {0} قريب إلى القتال!	!ﻝﺎﺘﻘﻟﺍ ﻰﻟﺇ ﺐﻳﺮﻗ {0} ﻢﻀﻧﺍ
+ui_severelywounded_label	تعرّض {0} لإصابة بالغة!	!ﺔﻐﻟﺎﺑ ﺔﺑﺎﺻﻹ {0} ﺽﺮﻌﺗ
+ui_enemytransform_label	خرج {0} من {1}!	!{1} ﻦﻣ {0} ﺝﺮﺧ
+ui_stomachexposed_label	انكشف بطن {0}!	!{0} ﻦﻄﺑ ﻒﺸﻜﻧﺍ
+ui_flankbreak_label	كسر الجانب!	!ﺐﻧﺎﺠﻟﺍ ﺮﺴﻛ
+ui_armorbreak_label	تحطيم الدرع!	!ﻉﺭﺪﻟﺍ ﻢﻴﻄﺤﺗ
+ui_combattutorial1_label	هاجم العدو من داخل نطاق الهجوم	ﻡﻮﺠﻬﻟﺍ ﻕﺎﻄﻧ ﻞﺧﺍﺩ ﻦﻣ ﻭﺪﻌﻟﺍ ﻢﺟﺎﻫ
+ui_combattutorial2_label	انتظر هجوم العدو وابتعد عن مساره	ﻩﺭﺎﺴﻣ ﻦﻋ ﺪﻌﺘﺑﺍﻭ ﻭﺪﻌﻟﺍ ﻡﻮﺠﻫ ﺮﻈﺘﻧﺍ
+ui_combattutorial3_label	هاجم العدو المترنّح بثلاثة إجراءات هجومية متتالية	ﺔﻴﻟﺎﺘﺘﻣ ﺔﻴﻣﻮﺠﻫ ﺕﺍءﺍﺮﺟﺇ ﺔﺛﻼﺜﺑ ﺢﻧﺮﺘﻤﻟﺍ ﻭﺪﻌﻟﺍ ﻢﺟﺎﻫ
+ui_lucky_label	ضربة حظ!	!ﻆﺣ ﺔﺑﺮﺿ
+ui_miss_label	أخطأت!	!ﺕﺄﻄﺧﺃ
+ui_flawless_label	دون إصابات:	:ﺕﺎﺑﺎﺻﺇ ﻥﻭﺩ
+ui_parries_label	عمليات التصدّي:	:ﻱﺪﺼﺘﻟﺍ ﺕﺎﻴﻠﻤﻋ
+ui_counterhits_label	الهجمات المضادة:	:ﺓﺩﺎﻀﻤﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ
+ui_flankingattacks_label	الهجمات الجانبية:	:ﺔﻴﺒﻧﺎﺠﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ
+ui_actioncombo_label	سلسلة الإجراءات:	:ﺕﺍءﺍﺮﺟﻹﺍ ﺔﻠﺴﻠﺳ
+ui_use_label	استخدام	ﻡﺍﺪﺨﺘﺳﺍ
+ui_inspect_label	فحص	ﺺﺤﻓ
+ui_combine_label	دمج	ﺞﻣﺩ
+ui_combineprompt_label	مع أي عنصر تريد دمج {0}؟	؟{0} ﺞﻣﺩ ﺪﻳﺮﺗ ﺮﺼﻨﻋ ﻱﺃ ﻊﻣ
+ui_recycle_label	إعادة التدوير	ﺮﻳﻭﺪﺘﻟﺍ ﺓﺩﺎﻋﺇ
+ui_upgrade_label	ترقية	ﺔﻴﻗﺮﺗ
+ui_parts_label	القطع	ﻊﻄﻘﻟﺍ
+ui_disassemble_label	تفكيك	ﻚﻴﻜﻔﺗ
+ui_toolbenchtoggle_label	تبديل السلاح/الدرع	ﻉﺭﺪﻟﺍ/ﺡﻼﺴﻟﺍ ﻞﻳﺪﺒﺗ
+ui_weaponlevel_label	مستوى السلاح: {0} / {1}	{0} / {1} :ﺡﻼﺴﻟﺍ ﻯﻮﺘﺴﻣ
+ui_masterytraitnotice_label	تُفتح سمة الإتقان عند بلوغ السلاح المستوى {0}	{0} ﻯﻮﺘﺴﻤﻟﺍ ﺡﻼﺴﻟﺍ ﻍﻮﻠﺑ ﺪﻨﻋ ﻥﺎﻘﺗﻹﺍ ﺔﻤﺳ ﺢﺘﻔﺗ
+ui_maximumupgradelevel_label	الحد الأقصى للترقية: {0}	{0} :ﺔﻴﻗﺮﺘﻠﻟ ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ
+ui_rewards_label	المكافآت	ﺕﺂﻓﺎﻜﻤﻟﺍ
+ui_shoot_label	إطلاق النار	ﺭﺎﻨﻟﺍ ﻕﻼﻃﺇ
+ui_featobjective1_label	تصدَّ لهجوم	ﻡﻮﺠﻬﻟ ﺪﺼﺗ
+ui_featobjective2_label	أنهِ المواجهة دون تلقي الضرر	ﺭﺮﻀﻟﺍ ﻲﻘﻠﺗ ﻥﻭﺩ ﺔﻬﺟﺍﻮﻤﻟﺍ ﻪﻧﺃ
+ui_featobjective3_label	نفّذ سلسلة من 5 إجراءات	ﺕﺍءﺍﺮﺟﺇ 5 ﻦﻣ ﺔﻠﺴﻠﺳ ﺬﻔﻧ
+ui_featobjective4_label	نفّذ 3 هجمات مضادة	ﺓﺩﺎﻀﻣ ﺕﺎﻤﺠﻫ 3 ﺬﻔﻧ
+ui_featobjective5_label	اقضِ على عدو أثناء ترنّحه	ﻪﺤﻧﺮﺗ ءﺎﻨﺛﺃ ﻭﺪﻋ ﻰﻠﻋ ﺾﻗﺍ
+ui_featobjective6_label	نفّذ 5 ضربات جانبية	ﺔﻴﺒﻧﺎﺟ ﺕﺎﺑﺮﺿ 5 ﺬﻔﻧ
+ui_featobjective7_label	نفّذ هجومًا ساحقًا	ﺎﻘﺣﺎﺳ ﺎﻣﻮﺠﻫ ﺬﻔﻧ
+ui_maxstaminaincrease_label	أقصى تحمّل +{0}	+{0} ﻞﻤﺤﺗ ﻰﺼﻗﺃ
+ui_uniquerewards_label	المكافآت الفريدة: {0}	{0} :ﺓﺪﻳﺮﻔﻟﺍ ﺕﺂﻓﺎﻜﻤﻟﺍ
+ui_readytoplay_label	هل أنت مستعد للعب؟	؟ﺐﻌﻠﻟ ﺪﻌﺘﺴﻣ ﺖﻧﺃ ﻞﻫ
+ui_motd6_label	هل أنت مستعد للعب قصر الموتى 6؟<br>(سيؤدي ذلك إلى إنهاء اليوم الحالي)	؟6 ﻰﺗﻮﻤﻟﺍ ﺮﺼﻗ ﺐﻌﻠﻟ ﺪﻌﺘﺴﻣ ﺖﻧﺃ ﻞﻫ<br>(ﻲﻟﺎﺤﻟﺍ ﻡﻮﻴﻟﺍ ءﺎﻬﻧﺇ ﻰﻟﺇ ﻚﻟﺫ ﻱﺩﺆﻴﺳ)
+location_tranquilisle_name	الجزيرة الهادئة	ﺔﺋﺩﺎﻬﻟﺍ ﺓﺮﻳﺰﺠﻟﺍ
+ui_wickedseedconvulse_label	تتلوى البذرة الشريرة من الألم!	!ﻢﻟﻷﺍ ﻦﻣ ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ ﻯﻮﻠﺘﺗ
+ui_wickedseedbrink_label	البذرة الشريرة على وشك الموت!	!ﺕﻮﻤﻟﺍ ﻚﺷﻭ ﻰﻠﻋ ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ
+ui_wickedseedunphased_label	لا تكترث البذرة الشريرة لحضورك.	.ﻙﺭﻮﻀﺤﻟ ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ ﺙﺮﺘﻜﺗ ﻻ
+ui_wickedseedconcerned_label	يقلق حضورك البذرة الشريرة.	.ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ ﻙﺭﻮﻀﺣ ﻖﻠﻘﻳ
+ui_wickedseedsilent_label	غرقت البذرة الشريرة في الصمت والسكون.	.ﻥﻮﻜﺴﻟﺍﻭ ﺖﻤﺼﻟﺍ ﻲﻓ ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ ﺖﻗﺮﻏ
+ui_wickedseedcling_label	تتشبث البذرة الشريرة بالحياة.	.ﺓﺎﻴﺤﻟﺎﺑ ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ ﺚﺒﺸﺘﺗ
+ui_caustictrigger1_label	بدأ {0} بتخزين اللعاب الحمضي.	.ﻲﻀﻤﺤﻟﺍ ﺏﺎﻌﻠﻟﺍ ﻦﻳﺰﺨﺘﺑ {0} ﺃﺪﺑ
+ui_caustictrigger2_label	امتلأ {0} باللعاب الحمضي!	!ﻲﻀﻤﺤﻟﺍ ﺏﺎﻌﻠﻟﺎﺑ {0} ﻸﺘﻣﺍ
+ui_caustictrigger3_label	يوشك {0} على قذف سيل من الحمض!	!ﺾﻤﺤﻟﺍ ﻦﻣ ﻞﻴﺳ ﻑﺬﻗ ﻰﻠﻋ {0} ﻚﺷﻮﻳ
+ui_ultimateselection1_label	هل تختار {0}؟	؟{0} ﺭﺎﺘﺨﺗ ﻞﻫ
+ui_ultimateselection2_label	هل أنت متأكد من اختيار {0}؟<br>لا يمكنك اختيار أكثر من سلاح واحد في كل جولة لعب.	؟{0} ﺭﺎﻴﺘﺧﺍ ﻦﻣ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ<br>.ﺐﻌﻟ ﺔﻟﻮﺟ ﻞﻛ ﻲﻓ ﺪﺣﺍﻭ ﺡﻼﺳ ﻦﻣ ﺮﺜﻛﺃ ﺭﺎﻴﺘﺧﺍ ﻚﻨﻜﻤﻳ ﻻ
+ui_fasttravel_desc	تنقل سريعًا إلى {0}. ستُستعاد صحتك وسيظهر الأعداء مجددًا.	.ﺍﺩﺪﺠﻣ ءﺍﺪﻋﻷﺍ ﺮﻬﻈﻴﺳﻭ ﻚﺘﺤﺻ ﺩﺎﻌﺘﺴﺘﺳ .{0} ﻰﻟﺇ ﺎﻌﻳﺮﺳ ﻞﻘﻨﺗ
+ui_unknownitem_label	عنصر مجهول	ﻝﻮﻬﺠﻣ ﺮﺼﻨﻋ
+ui_gluttonoustickspawn_label	ظهر قراد شره وحدّق في بركة الدم.	.ﻡﺪﻟﺍ ﺔﻛﺮﺑ ﻲﻓ ﻕﺪﺣﻭ ﻩﺮﺷ ﺩﺍﺮﻗ ﺮﻬﻇ
+ui_gluttonoustickhiding_label	القراد الشره مختبئ.	.ﺊﺒﺘﺨﻣ ﻩﺮﺸﻟﺍ ﺩﺍﺮﻘﻟﺍ
+ui_screenshotsaved_label	حُفظت لقطة الشاشة في: {0}	{0} :ﻲﻓ ﺔﺷﺎﺸﻟﺍ ﺔﻄﻘﻟ ﺖﻈﻔﺣ
+ui_demonotice_label	شكرًا للعبك النسخة التجريبية من البذرة الشريرة.<br><br>يمكن نقل كل التقدم الذي أحرزته في النسخة التجريبية إلى اللعبة الكاملة.	.ﺓﺮﻳﺮﺸﻟﺍ ﺓﺭﺬﺒﻟﺍ ﻦﻣ ﺔﻴﺒﻳﺮﺠﺘﻟﺍ ﺔﺨﺴﻨﻟﺍ ﻚﺒﻌﻠﻟ ﺍﺮﻜﺷ<br><br>.ﺔﻠﻣﺎﻜﻟﺍ ﺔﺒﻌﻠﻟﺍ ﻰﻟﺇ ﺔﻴﺒﻳﺮﺠﺘﻟﺍ ﺔﺨﺴﻨﻟﺍ ﻲﻓ ﻪﺗﺯﺮﺣﺃ ﻱﺬﻟﺍ ﻡﺪﻘﺘﻟﺍ ﻞﻛ ﻞﻘﻧ ﻦﻜﻤﻳ
+ui_daybreak_label	بزوغ الفجر	ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ
+ui_reflect_label	تنعكس هجماتك عليك!	!ﻚﻴﻠﻋ ﻚﺗﺎﻤﺠﻫ ﺲﻜﻌﻨﺗ
+ui_accessorize_label	تخصيص الإكسسوارات	ﺕﺍﺭﺍﻮﺴﺴﻛﻹﺍ ﺺﻴﺼﺨﺗ
+ui_haircolor_label	لون الشعر	ﺮﻌﺸﻟﺍ ﻥﻮﻟ
+ui_glasses_label	النظارات	ﺕﺍﺭﺎﻈﻨﻟﺍ
+ui_accessorize_notice	يجب شراء تخصيص الإكسسوارات من متجر الإضافات.	.ﺕﺎﻓﺎﺿﻹﺍ ﺮﺠﺘﻣ ﻦﻣ ﺕﺍﺭﺍﻮﺴﺴﻛﻹﺍ ﺺﻴﺼﺨﺗ ءﺍﺮﺷ ﺐﺠﻳ
+ui_accessorize_unlock	يتيح تغيير لون الشعر والنظارات من شاشة الأزياء.	.ءﺎﻳﺯﻷﺍ ﺔﺷﺎﺷ ﻦﻣ ﺕﺍﺭﺎﻈﻨﻟﺍﻭ ﺮﻌﺸﻟﺍ ﻥﻮﻟ ﺮﻴﻴﻐﺗ ﺢﻴﺘﻳ
+ui_stashuses_label	مرات استخدام المستودع	ﻉﺩﻮﺘﺴﻤﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺕﺍﺮﻣ
+main_menu_epilogue	الخاتمة: بزوغ الفجر	ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ
+ui_epilogueoption_desc	العب الخاتمة: بزوغ الفجر.	.ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ ﺐﻌﻟﺍ
+ui_exitdaybreakoption_desc	عُد إلى القائمة الرئيسية.	.ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻰﻟﺇ ﺪﻋ
+ui_daybreaknormaldiff_desc	صعوبة اعتيادية.<br><br>لا تتغير مكافآت الأعداء.<br>لا تتغير مواد التصنيع.<br>يزداد الأعداء قوةً قليلًا كل يوم.	.ﺔﻳﺩﺎﻴﺘﻋﺍ ﺔﺑﻮﻌﺻ<br><br>.ءﺍﺪﻋﻷﺍ ﺕﺂﻓﺎﻜﻣ ﺮﻴﻐﺘﺗ ﻻ<br>.ﻊﻴﻨﺼﺘﻟﺍ ﺩﺍﻮﻣ ﺮﻴﻐﺘﺗ ﻻ<br>.ﻡﻮﻳ ﻞﻛ ﻼﻴﻠﻗ ﺓﻮﻗ ءﺍﺪﻋﻷﺍ ﺩﺍﺩﺰﻳ
+ui_daybreakharddiff_desc	صعوبة قاسية.<br><br>تزداد مكافآت الأعداء قليلًا.<br>يصبح الأعداء أكثر عدوانية.<br>يزداد الأعداء قوةً كثيرًا كل يوم.	.ﺔﻴﺳﺎﻗ ﺔﺑﻮﻌﺻ<br><br>.ﻼﻴﻠﻗ ءﺍﺪﻋﻷﺍ ﺕﺂﻓﺎﻜﻣ ﺩﺍﺩﺰﺗ<br>.ﺔﻴﻧﺍﻭﺪﻋ ﺮﺜﻛﺃ ءﺍﺪﻋﻷﺍ ﺢﺒﺼﻳ<br>.ﻡﻮﻳ ﻞﻛ ﺍﺮﻴﺜﻛ ﺓﻮﻗ ءﺍﺪﻋﻷﺍ ﺩﺍﺩﺰﻳ
+ui_nightfall_label	حلول الظلام	ﻡﻼﻈﻟﺍ ﻝﻮﻠﺣ
+ui_daybreakmainobjective1_label	اعثر على مفاتيح الشاحنة	ﺔﻨﺣﺎﺸﻟﺍ ﺢﻴﺗﺎﻔﻣ ﻰﻠﻋ ﺮﺜﻋﺍ
+ui_daybreakmainobjective2_label	استبدل العجلة المفقودة	ﺓﺩﻮﻘﻔﻤﻟﺍ ﺔﻠﺠﻌﻟﺍ ﻝﺪﺒﺘﺳﺍ
+ui_daybreakmainobjective3_label	اجمع المؤن ({0}%)	({0}%) ﻥﺆﻤﻟﺍ ﻊﻤﺟﺍ
+ui_daybreak_daytracker_label	اليوم {0}	{0} ﻡﻮﻴﻟﺍ
+ui_daybreak_weather1_label	سماء صافية	ﺔﻴﻓﺎﺻ ءﺎﻤﺳ
+ui_daybreak_weather2_label	غائم جزئيًا	ﺎﻴﺋﺰﺟ ﻢﺋﺎﻏ
+ui_daybreak_weather3_label	غائم	ﻢﺋﺎﻏ
+ui_townimprovement_label	تطوير البلدة	ﺓﺪﻠﺒﻟﺍ ﺮﻳﻮﻄﺗ
+ui_cost_label	التكلفة	ﺔﻔﻠﻜﺘﻟﺍ
+ui_ownedresources_label	الموارد المملوكة	ﺔﻛﻮﻠﻤﻤﻟﺍ ﺩﺭﺍﻮﻤﻟﺍ
+ui_timepass_label	الساعات اللازمة للترقية: {0}<br>ساعات النهار المتبقية: {1}	{0} :ﺔﻴﻗﺮﺘﻠﻟ ﺔﻣﺯﻼﻟﺍ ﺕﺎﻋﺎﺴﻟﺍ<br>{1} :ﺔﻴﻘﺒﺘﻤﻟﺍ ﺭﺎﻬﻨﻟﺍ ﺕﺎﻋﺎﺳ
+ui_upgrade_workbench_effect	ابنِ طاولة عمل يمكنك استخدامها لترقية العتاد.	.ﺩﺎﺘﻌﻟﺍ ﺔﻴﻗﺮﺘﻟ ﺎﻬﻣﺍﺪﺨﺘﺳﺍ ﻚﻨﻜﻤﻳ ﻞﻤﻋ ﺔﻟﻭﺎﻃ ﻦﺑﺍ
+ui_upgrade_campgear_effect	تستعيد صحتك وطاقتك بالكامل عند بدء يوم جديد.	.ﺪﻳﺪﺟ ﻡﻮﻳ ءﺪﺑ ﺪﻨﻋ ﻞﻣﺎﻜﻟﺎﺑ ﻚﺘﻗﺎﻃﻭ ﻚﺘﺤﺻ ﺪﻴﻌﺘﺴﺗ
+ui_upgrade_lamp_effect	ستُضاء عدة أعمدة إنارة أثناء الليل.	.ﻞﻴﻠﻟﺍ ءﺎﻨﺛﺃ ﺓﺭﺎﻧﺇ ﺓﺪﻤﻋﺃ ﺓﺪﻋ ءﺎﻀﺘﺳ
+ui_upgrade_bat_effect	يزيد ضرر التدمير بمقدار {0} وضرر الهجمات الساحقة بنسبة {1}% لكل مستوى.	.ﻯﻮﺘﺴﻣ ﻞﻜﻟ {1}% ﺔﺒﺴﻨﺑ ﺔﻘﺣﺎﺴﻟﺍ ﺕﺎﻤﺠﻬﻟﺍ ﺭﺮﺿﻭ {0} ﺭﺍﺪﻘﻤﺑ ﺮﻴﻣﺪﺘﻟﺍ ﺭﺮﺿ ﺪﻳﺰﻳ
+ui_upgrade_spiketrap_effect	يقلل الصحة الابتدائية للأعداء بنسبة {0}%.	.{0}% ﺔﺒﺴﻨﺑ ءﺍﺪﻋﻸﻟ ﺔﻴﺋﺍﺪﺘﺑﻻﺍ ﺔﺤﺼﻟﺍ ﻞﻠﻘﻳ
+ui_upgrade_beartrap_effect	لدى الأعداء احتمال بنسبة {0}% لتفويت دورهم.	.ﻢﻫﺭﻭﺩ ﺖﻳﻮﻔﺘﻟ {0}% ﺔﺒﺴﻨﺑ ﻝﺎﻤﺘﺣﺍ ءﺍﺪﻋﻷﺍ ﻯﺪﻟ
+ui_upgrade_bait_effect	يقلل هجوم الأعداء ودفاعهم بنسبة {0}%.	.{0}% ﺔﺒﺴﻨﺑ ﻢﻬﻋﺎﻓﺩﻭ ءﺍﺪﻋﻷﺍ ﻡﻮﺠﻫ ﻞﻠﻘﻳ
+ui_upgrade_workbench_label	طاولة العمل	ﻞﻤﻌﻟﺍ ﺔﻟﻭﺎﻃ
+ui_upgrade_campgear_label	معدات التخييم	ﻢﻴﻴﺨﺘﻟﺍ ﺕﺍﺪﻌﻣ
+ui_upgrade_lamp_label	تحويل الكهرباء	ءﺎﺑﺮﻬﻜﻟﺍ ﻞﻳﻮﺤﺗ
+ui_upgrade_bat_label	ترقية المضرب	ﺏﺮﻀﻤﻟﺍ ﺔﻴﻗﺮﺗ
+ui_upgrade_spiketrap_label	أفخاخ مسننة	ﺔﻨﻨﺴﻣ ﺥﺎﺨﻓﺃ
+ui_upgrade_beartrap_label	أفخاخ الدببة	ﺔﺒﺑﺪﻟﺍ ﺥﺎﺨﻓﺃ
+ui_upgrade_bait_label	طُعم مسموم	ﻡﻮﻤﺴﻣ ﻢﻌﻃ
+ui_effect_label	التأثير	ﺮﻴﺛﺄﺘﻟﺍ
+ui_crafting_label	التصنيع	ﻊﻴﻨﺼﺘﻟﺍ
+ui_cantmove_label	لا يستطيع {0} التحرك!	!ﻙﺮﺤﺘﻟﺍ {0} ﻊﻴﻄﺘﺴﻳ ﻻ
+ui_light_label	الضوء	ءﻮﻀﻟﺍ
+ui_daybreak_nighttracker_label	الليلة {0}	{0} ﺔﻠﻴﻠﻟﺍ
+ui_animalplacement_notice	يبدو أنه مكان يتغذى فيه أحد الوحوش.	.ﺵﻮﺣﻮﻟﺍ ﺪﺣﺃ ﻪﻴﻓ ﻯﺬﻐﺘﻳ ﻥﺎﻜﻣ ﻪﻧﺃ ﻭﺪﺒﻳ
+ui_animalplaced_notice	تضع جثة الحيوان بين العظام.	.ﻡﺎﻈﻌﻟﺍ ﻦﻴﺑ ﻥﺍﻮﻴﺤﻟﺍ ﺔﺜﺟ ﻊﻀﺗ
+ui_completiontime_label	وقت الإكمال	ﻝﺎﻤﻛﻹﺍ ﺖﻗﻭ
+ui_damagetaken_label	الضرر المتلقّى	ﻰﻘﻠﺘﻤﻟﺍ ﺭﺮﻀﻟﺍ
+ui_enemieskilled_label	الأعداء الذين قُضي عليهم	ﻢﻬﻴﻠﻋ ﻲﻀﻗ ﻦﻳﺬﻟﺍ ءﺍﺪﻋﻷﺍ
+ui_day_label	اليوم	ﻡﻮﻴﻟﺍ
+ui_option_bgm_desc	اضبط مستوى صوت الموسيقى.	.ﻰﻘﻴﺳﻮﻤﻟﺍ ﺕﻮﺻ ﻯﻮﺘﺴﻣ ﻂﺒﺿﺍ
+ui_option_sfx_desc	اضبط مستوى المؤثرات الصوتية.	.ﺔﻴﺗﻮﺼﻟﺍ ﺕﺍﺮﺛﺆﻤﻟﺍ ﻯﻮﺘﺴﻣ ﻂﺒﺿﺍ
+ui_option_voice_desc	اضبط مستوى أصوات الشخصيات.	.ﺕﺎﻴﺼﺨﺸﻟﺍ ﺕﺍﻮﺻﺃ ﻯﻮﺘﺴﻣ ﻂﺒﺿﺍ
+ui_option_menu_desc	اضبط مستوى المؤثرات الصوتية المتعلقة بالقوائم.	.ﻢﺋﺍﻮﻘﻟﺎﺑ ﺔﻘﻠﻌﺘﻤﻟﺍ ﺔﻴﺗﻮﺼﻟﺍ ﺕﺍﺮﺛﺆﻤﻟﺍ ﻯﻮﺘﺴﻣ ﻂﺒﺿﺍ
+ui_option_ambient_desc	اضبط مستوى الأصوات المحيطة، مثل الرياح والأشجار.	.ﺭﺎﺠﺷﻷﺍﻭ ﺡﺎﻳﺮﻟﺍ ﻞﺜﻣ ،ﺔﻄﻴﺤﻤﻟﺍ ﺕﺍﻮﺻﻷﺍ ﻯﻮﺘﺴﻣ ﻂﺒﺿﺍ
+ui_option_footstep_desc	اضبط مستوى صوت خطواتك.	.ﻚﺗﺍﻮﻄﺧ ﺕﻮﺻ ﻯﻮﺘﺴﻣ ﻂﺒﺿﺍ
+ui_option_barefoot_desc	حدد ما إذا كنت تريد سماع أصوات الأقدام الحافية عند ارتداء أزياء بلا أحذية.	.ﺔﻳﺬﺣﺃ ﻼﺑ ءﺎﻳﺯﺃ ءﺍﺪﺗﺭﺍ ﺪﻨﻋ ﺔﻴﻓﺎﺤﻟﺍ ﻡﺍﺪﻗﻷﺍ ﺕﺍﻮﺻﺃ ﻉﺎﻤﺳ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_showtutorials_desc	حدد ما إذا كنت تريد ظهور رسائل شرح جديدة أثناء اللعب.	.ﺐﻌﻠﻟﺍ ءﺎﻨﺛﺃ ﺓﺪﻳﺪﺟ ﺡﺮﺷ ﻞﺋﺎﺳﺭ ﺭﻮﻬﻇ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_huddisplay_desc	اضبط كيفية عرض واجهة اللعب أثناء اللعب.	.ﺐﻌﻠﻟﺍ ءﺎﻨﺛﺃ ﺐﻌﻠﻟﺍ ﺔﻬﺟﺍﻭ ﺽﺮﻋ ﺔﻴﻔﻴﻛ ﻂﺒﺿﺍ
+ui_option_skipcutscenes_desc	حدد ما إذا كنت تريد تخطي المشاهد تلقائيًا.	.ﺎﻴﺋﺎﻘﻠﺗ ﺪﻫﺎﺸﻤﻟﺍ ﻲﻄﺨﺗ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_autoreload_desc	حدد ما إذا كنت تريد إعادة تلقيم سلاحك المجهّز تلقائيًا بعد انتهاء القتال.	.ﻝﺎﺘﻘﻟﺍ ءﺎﻬﺘﻧﺍ ﺪﻌﺑ ﺎﻴﺋﺎﻘﻠﺗ ﺰﻬﺠﻤﻟﺍ ﻚﺣﻼﺳ ﻢﻴﻘﻠﺗ ﺓﺩﺎﻋﺇ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_foundnewitem_desc	حدد ما إذا كنت تريد ظهور نافذة تحتوي على معلومات العنصر عند العثور على عنصر جديد.	.ﺪﻳﺪﺟ ﺮﺼﻨﻋ ﻰﻠﻋ ﺭﻮﺜﻌﻟﺍ ﺪﻨﻋ ﺮﺼﻨﻌﻟﺍ ﺕﺎﻣﻮﻠﻌﻣ ﻰﻠﻋ ﻱﻮﺘﺤﺗ ﺓﺬﻓﺎﻧ ﺭﻮﻬﻇ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_autoreadlore_desc	حدد ما إذا كنت تريد قراءة الملاحظات الملتقطة تلقائيًا.	.ﺎﻴﺋﺎﻘﻠﺗ ﺔﻄﻘﺘﻠﻤﻟﺍ ﺕﺎﻈﺣﻼﻤﻟﺍ ﺓءﺍﺮﻗ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_hideaxe_desc	حدد ما إذا كنت تريد إخفاء الفأس أثناء وجودها على ظهرك.	.ﻙﺮﻬﻇ ﻰﻠﻋ ﺎﻫﺩﻮﺟﻭ ءﺎﻨﺛﺃ ﺱﺄﻔﻟﺍ ءﺎﻔﺧﺇ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_immersiveflashlight_desc	مفعّل: تمسك إيلا المصباح وتوجهه نحو ما تنظر إليه. غير مفعّل: يتبع المصباح اتجاه الكاميرا.	.ﺍﺮﻴﻣﺎﻜﻟﺍ ﻩﺎﺠﺗﺍ ﺡﺎﺒﺼﻤﻟﺍ ﻊﺒﺘﻳ :ﻞﻌﻔﻣ ﺮﻴﻏ .ﻪﻴﻟﺇ ﺮﻈﻨﺗ ﺎﻣ ﻮﺤﻧ ﻪﻬﺟﻮﺗﻭ ﺡﺎﺒﺼﻤﻟﺍ ﻼﻳﺇ ﻚﺴﻤﺗ :ﻞﻌﻔﻣ
+ui_option_allowattackall_desc	حدد ما إذا كنت تريد إمكانية التبديل بين الهجوم الفردي وهجوم الكل أثناء القتال.	.ﻝﺎﺘﻘﻟﺍ ءﺎﻨﺛﺃ ﻞﻜﻟﺍ ﻡﻮﺠﻫﻭ ﻱﺩﺮﻔﻟﺍ ﻡﻮﺠﻬﻟﺍ ﻦﻴﺑ ﻞﻳﺪﺒﺘﻟﺍ ﺔﻴﻧﺎﻜﻣﺇ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_language_desc	غيّر اللغة المستخدمة للنصوص.	.ﺹﻮﺼﻨﻠﻟ ﺔﻣﺪﺨﺘﺴﻤﻟﺍ ﺔﻐﻠﻟﺍ ﺮﻴﻏ
+ui_option_damagevisibility_desc	يمكنك تخصيص مظهر الإصابات الحالية لإيلا. يمكن شراء هذه الميزة من متجر الإضافات في قائمة الإيقاف المؤقت.	.ﺖﻗﺆﻤﻟﺍ ﻑﺎﻘﻳﻹﺍ ﺔﻤﺋﺎﻗ ﻲﻓ ﺕﺎﻓﺎﺿﻹﺍ ﺮﺠﺘﻣ ﻦﻣ ﺓﺰﻴﻤﻟﺍ ﻩﺬﻫ ءﺍﺮﺷ ﻦﻜﻤﻳ .ﻼﻳﻹ ﺔﻴﻟﺎﺤﻟﺍ ﺕﺎﺑﺎﺻﻹﺍ ﺮﻬﻈﻣ ﺺﻴﺼﺨﺗ ﻚﻨﻜﻤﻳ
+ui_option_glyphs_desc	غيّر مظهر الرموز المعروضة عند اللعب بوحدة تحكم.	.ﻢﻜﺤﺗ ﺓﺪﺣﻮﺑ ﺐﻌﻠﻟﺍ ﺪﻨﻋ ﺔﺿﻭﺮﻌﻤﻟﺍ ﺯﻮﻣﺮﻟﺍ ﺮﻬﻈﻣ ﺮﻴﻏ
+ui_option_reticle_desc	يضع مؤشر تصويب في وسط الشاشة، مما قد يساعد على تقليل دوار الحركة.	.ﺔﻛﺮﺤﻟﺍ ﺭﺍﻭﺩ ﻞﻴﻠﻘﺗ ﻰﻠﻋ ﺪﻋﺎﺴﻳ ﺪﻗ ﺎﻤﻣ ،ﺔﺷﺎﺸﻟﺍ ﻂﺳﻭ ﻲﻓ ﺐﻳﻮﺼﺗ ﺮﺷﺆﻣ ﻊﻀﻳ
+ui_option_reticlecolor_desc	اضبط لون مؤشر التصويب في وسط الشاشة.	.ﺔﺷﺎﺸﻟﺍ ﻂﺳﻭ ﻲﻓ ﺐﻳﻮﺼﺘﻟﺍ ﺮﺷﺆﻣ ﻥﻮﻟ ﻂﺒﺿﺍ
+ui_option_subtitlesize_desc	اضبط حجم الترجمة النصية.	.ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﻢﺠﺣ ﻂﺒﺿﺍ
+ui_option_subtitlecolor_desc	اضبط لون الترجمة النصية.	.ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﻥﻮﻟ ﻂﺒﺿﺍ
+ui_option_subtitlebackground_desc	حدد ما إذا كنت تريد إظهار لون خلف الترجمة النصية.	.ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﻒﻠﺧ ﻥﻮﻟ ﺭﺎﻬﻇﺇ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_showsubtitles_desc	حدد ما إذا كنت تريد إظهار الترجمة النصية للكلام المنطوق.	.ﻕﻮﻄﻨﻤﻟﺍ ﻡﻼﻜﻠﻟ ﺔﻴﺼﻨﻟﺍ ﺔﻤﺟﺮﺘﻟﺍ ﺭﺎﻬﻇﺇ ﺪﻳﺮﺗ ﺖﻨﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺣ
+ui_option_simulatedgi_desc	يفعّل تأثير محاكاة الإضاءة الشاملة اللحظية في المعالجة اللاحقة. تأثيره على الأداء متوسط.	.ﻂﺳﻮﺘﻣ ءﺍﺩﻷﺍ ﻰﻠﻋ ﻩﺮﻴﺛﺄﺗ .ﺔﻘﺣﻼﻟﺍ ﺔﺠﻟﺎﻌﻤﻟﺍ ﻲﻓ ﺔﻴﻈﺤﻠﻟﺍ ﺔﻠﻣﺎﺸﻟﺍ ﺓءﺎﺿﻹﺍ ﺓﺎﻛﺎﺤﻣ ﺮﻴﺛﺄﺗ ﻞﻌﻔﻳ
+ui_option_simulatedgi_name	محاكاة الإضاءة الشاملة	ﺔﻠﻣﺎﺸﻟﺍ ﺓءﺎﺿﻹﺍ ﺓﺎﻛﺎﺤﻣ
+ui_variant_label	التنويعات	ﺕﺎﻌﻳﻮﻨﺘﻟﺍ
+unlock_gu_daybreakunlocked_desc	تم فتح الخاتمة: بزوغ الفجر.<br><br>اختر وضع اللعب هذا من القائمة الرئيسية لتكتشف مصير إيلا.	.ﺮﺠﻔﻟﺍ ﻍﻭﺰﺑ :ﺔﻤﺗﺎﺨﻟﺍ ﺢﺘﻓ ﻢﺗ<br><br>.ﻼﻳﺇ ﺮﻴﺼﻣ ﻒﺸﺘﻜﺘﻟ ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻤﺋﺎﻘﻟﺍ ﻦﻣ ﺍﺬﻫ ﺐﻌﻠﻟﺍ ﻊﺿﻭ ﺮﺘﺧﺍ
+ui_depthmilestone_label	يمكنك الآن البدء من العمق {0} عند المخيم.	.ﻢﻴﺨﻤﻟﺍ ﺪﻨﻋ {0} ﻖﻤﻌﻟﺍ ﻦﻣ ءﺪﺒﻟﺍ ﻥﻵﺍ ﻚﻨﻜﻤﻳ
+ui_option_masterbgm_desc	اضبط مستوى الصوت الرئيسي.	.ﻲﺴﻴﺋﺮﻟﺍ ﺕﻮﺼﻟﺍ ﻯﻮﺘﺴﻣ ﻂﺒﺿﺍ
+ui_mastervolume_label	مستوى الصوت الرئيسي	ﻲﺴﻴﺋﺮﻟﺍ ﺕﻮﺼﻟﺍ ﻯﻮﺘﺴﻣ
+ui_near_label	قريب	ﺐﻳﺮﻗ
+ui_welcome_label	مرحبًا بك في ولاية مين	ﻦﻴﻣ ﺔﻳﻻﻭ ﻲﻓ ﻚﺑ ﺎﺒﺣﺮﻣ
+ui_welcomeback_label	حمدًا لله على السلامة أيها الملازم هيل! ترقية مستحقة.	.ﺔﻘﺤﺘﺴﻣ ﺔﻴﻗﺮﺗ !ﻞﻴﻫ ﻡﺯﻼﻤﻟﺍ ﺎﻬﻳﺃ ﺔﻣﻼﺴﻟﺍ ﻰﻠﻋ ﻪﻠﻟ ﺍﺪﻤﺣ
+ui_stairtoggle_label	تبديل حركة الدرج	ﺝﺭﺪﻟﺍ ﺔﻛﺮﺣ ﻞﻳﺪﺒﺗ
+ui_stairtoggle_desc	فعّل أو عطّل حركة صعود الدرج ونزوله.	.ﻪﻟﻭﺰﻧﻭ ﺝﺭﺪﻟﺍ ﺩﻮﻌﺻ ﺔﻛﺮﺣ ﻞﻄﻋ ﻭﺃ ﻞﻌﻓ
+ui_choosestartingdepth_label	اختر العمق الابتدائي	ﻲﺋﺍﺪﺘﺑﻻﺍ ﻖﻤﻌﻟﺍ ﺮﺘﺧﺍ
+ui_gluttonoustickfrenzy_label	أصاب القراد الشره هياج عند شم رائحة الدم.	.ﻡﺪﻟﺍ ﺔﺤﺋﺍﺭ ﻢﺷ ﺪﻨﻋ ﺝﺎﻴﻫ ﻩﺮﺸﻟﺍ ﺩﺍﺮﻘﻟﺍ ﺏﺎﺻﺃ
+ui_gluttonoustickgorging_label	انتهى القراد الشره من التهام الدم.	.ﻡﺪﻟﺍ ﻡﺎﻬﺘﻟﺍ ﻦﻣ ﻩﺮﺸﻟﺍ ﺩﺍﺮﻘﻟﺍ ﻰﻬﺘﻧﺍ
+ui_nowater_label	لا يوجد ماء لتصريفه.	.ﻪﻔﻳﺮﺼﺘﻟ ءﺎﻣ ﺪﺟﻮﻳ ﻻ
+ui_waterpressure_label	يتزايد الضغط بسبب تراكم المياه.	.ﻩﺎﻴﻤﻟﺍ ﻢﻛﺍﺮﺗ ﺐﺒﺴﺑ ﻂﻐﻀﻟﺍ ﺪﻳﺍﺰﺘﻳ
+ui_granitecarverambush_label	خرجت وحوش ناحتات الغرانيت من الأرض وانضمت إلى القتال!	!ﻝﺎﺘﻘﻟﺍ ﻰﻟﺇ ﺖﻤﻀﻧﺍﻭ ﺽﺭﻷﺍ ﻦﻣ ﺖﻴﻧﺍﺮﻐﻟﺍ ﺕﺎﺘﺣﺎﻧ ﺵﻮﺣﻭ ﺖﺟﺮﺧ
+ui_grasperambush_label	خرج الماسك من الأرض وانضم إلى القتال!	!ﻝﺎﺘﻘﻟﺍ ﻰﻟﺇ ﻢﻀﻧﺍﻭ ﺽﺭﻷﺍ ﻦﻣ ﻚﺳﺎﻤﻟﺍ ﺝﺮﺧ
+ui_corundumcarverambush_label	خرج ناحت الكوراندوم من الأرض وانضم إلى القتال!	!ﻝﺎﺘﻘﻟﺍ ﻰﻟﺇ ﻢﻀﻧﺍﻭ ﺽﺭﻷﺍ ﻦﻣ ﻡﻭﺪﻧﺍﺭﻮﻜﻟﺍ ﺖﺣﺎﻧ ﺝﺮﺧ
+ui_fasttravelpoint_label	فُتحت نقطة تنقل سريع	ﻊﻳﺮﺳ ﻞﻘﻨﺗ ﺔﻄﻘﻧ ﺖﺤﺘﻓ
+ui_controllerneedsconnected_label	يجب توصيل وحدة تحكم لتغيير أزرار التحكم المخصصة لها.	.ﺎﻬﻟ ﺔﺼﺼﺨﻤﻟﺍ ﻢﻜﺤﺘﻟﺍ ﺭﺍﺭﺯﺃ ﺮﻴﻴﻐﺘﻟ ﻢﻜﺤﺗ ﺓﺪﺣﻭ ﻞﻴﺻﻮﺗ ﺐﺠﻳ
+ui_bindingaction_label	تعيين {0}	{0} ﻦﻴﻴﻌﺗ
+ui_localization_label	التعريب	ﺐﻳﺮﻌﺘﻟﺍ
+ui_toggleitemvisual_name	تبديل ظهور العناصر	ﺮﺻﺎﻨﻌﻟﺍ ﺭﻮﻬﻇ ﻞﻳﺪﺒﺗ
+ui_toggleitemvisual_desc	يحدد ما إذا كانت العناصر القابلة للالتقاط ظاهرة.	.ﺓﺮﻫﺎﻇ ﻁﺎﻘﺘﻟﻼﻟ ﺔﻠﺑﺎﻘﻟﺍ ﺮﺻﺎﻨﻌﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ ﺎﻣ ﺩﺪﺤﻳ
+ui_green_label		
+ui_bloody_label	ملطخة بالدماء	ءﺎﻣﺪﻟﺎﺑ ﺔﺨﻄﻠﻣ
+ui_weaponswitch_name	تبديل السلاح	ﺡﻼﺴﻟﺍ ﻞﻳﺪﺒﺗ
+ui_weaponswitch_desc	عند انتهاء القتال، عُد إلى السلاح الذي كنت تجهّزه عند بدء المواجهة.	.ﺔﻬﺟﺍﻮﻤﻟﺍ ءﺪﺑ ﺪﻨﻋ ﻩﺰﻬﺠﺗ ﺖﻨﻛ ﻱﺬﻟﺍ ﺡﻼﺴﻟﺍ ﻰﻟﺇ ﺪﻋ ،ﻝﺎﺘﻘﻟﺍ ءﺎﻬﺘﻧﺍ ﺪﻨﻋ
+ui_notesfound_label	الملاحظات المكتشفة: {0} / {1}	{0} / {1} :ﺔﻔﺸﺘﻜﻤﻟﺍ ﺕﺎﻈﺣﻼﻤﻟﺍ
+ui_holster_name	إخفاء السلاح	ﺡﻼﺴﻟﺍ ءﺎﻔﺧﺇ
+ui_holster_desc	أخفِ سلاحك خارج القتال.	.ﻝﺎﺘﻘﻟﺍ ﺝﺭﺎﺧ ﻚﺣﻼﺳ ﻒﺧﺃ
+ui_hairstyle_label	تسريحة الشعر	ﺮﻌﺸﻟﺍ ﺔﺤﻳﺮﺴﺗ
+ui_shoe_label	الحذاء	ءﺍﺬﺤﻟﺍ
