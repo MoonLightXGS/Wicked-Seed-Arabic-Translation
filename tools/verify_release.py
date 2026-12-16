@@ -56,12 +56,13 @@ def delta_stats(data):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("exe", nargs="?", type=Path, default=ROOT / MANIFEST["installerFilename"],
-                        help="published or rebuilt v1.1 executable (optional)")
+                        help="published or rebuilt v1.3 executable (optional)")
     parser.add_argument("--data-only", action="store_true", help="check patch data without an executable")
     args = parser.parse_args()
     data = (ROOT / "installer/delta.bin").read_bytes()
     assert len(data) == MANIFEST["deltaSize"] and digest(data) == MANIFEST["deltaSha256"], "delta SHA-256 mismatch"
     assert sha_file(ROOT / "third_party/DejaVuSans.ttf") == MANIFEST["fontSha256"], "font SHA-256 mismatch"
+    assert sha_file(ROOT / "installer/setup_icon.ico") == MANIFEST["iconSha256"], "icon SHA-256 mismatch"
     delta_stats(data)
     if not args.data_only:
         exe = args.exe.read_bytes()
@@ -71,6 +72,6 @@ if __name__ == "__main__":
         assert actual == MANIFEST["installerSha256"], "installer SHA-256 mismatch"
         # The exact differential patch must be present as contiguous read-only data.
         assert exe.count(data) == 1, "embedded patch mismatch"
-        print("Exact released v1.1 installer verified.")
+        print("Exact released v1.3 installer verified.")
     else:
         print("Patch data and font SHA-256 verified.")

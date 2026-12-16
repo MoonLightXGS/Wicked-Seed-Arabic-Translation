@@ -102,10 +102,6 @@ def delta():
 def resources():
     # Windows resource data from earlier build; fix each data RVA through a COFF RVA relocation.
     res=bytearray((P/'resource_input.bin').read_bytes());va=0x410000
-    res=res.replace('1.0.0.0'.encode('utf-16le'),'1.1.0.0'.encode('utf-16le'))
-    fixed=res.find(pack('I',0xFEEF04BD))
-    if fixed>=0:
-        st.pack_into('<I',res,fixed+8,0x10001);st.pack_into('<I',res,fixed+16,0x10001)
     co=Coff();sec=co.section('.rsrc',res,len(res),0x40000040,4)
     def fix(o):
         nn,ni=get('HH',res,o+12)
@@ -130,10 +126,10 @@ for line in sym.splitlines():
     if len(p)==3 and p[2] in names:header.append(f'#define {p[2].upper()}_RVA 0x{int(p[0],16)-0x140000000:x}')
 assert len(header)==len(names),header
 (P/'symbols.h').write_text('\n'.join(header)+'\n')
-run('objcopy','--strip-all','setup_debug.exe','../Wicked_Seed_Arabic_Setup_v1.1.exe')
+run('objcopy','--strip-all','setup_debug.exe','../Wicked_Seed_Arabic_Setup_v1.3.exe')
 print('Built standard linked executable.')
 
-# Reproduce the public v1.1 file byte for byte. GNU objcopy writes the current
+# Reproduce the public v1.3 file byte for byte. GNU objcopy writes the current
 # time into the PE COFF header. Set the recorded original release timestamp
 # and calculate the standard PE checksum (not a signature).
 import hashlib

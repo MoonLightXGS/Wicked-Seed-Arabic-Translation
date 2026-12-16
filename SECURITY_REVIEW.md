@@ -1,4 +1,4 @@
-# Security and moderation review — installer v1.1
+# Security and moderation review — installer v1.3
 
 This file documents the **actual released binary**, not an unrelated rewritten
 installer. The exact executable was rebuilt from the included sources and
@@ -6,11 +6,11 @@ compared byte for byte.
 
 ## Release identity
 
-- File: `Wicked_Seed_Arabic_Setup_v1.1.exe`
-- Size: 1,277,952 bytes
-- SHA-256: `0c79d23333390fc2d6672cd2bf420b8622d82df3101a9332f9de3df90ed664d7`
-- Embedded patch: `installer/delta.bin`, 1,245,316 bytes
-- Patch SHA-256: `1dcdb84daf3025781febac6b190f9dbd34dc8a357b5f9c41eac7c00b010b7eb6`
+- File: `Wicked_Seed_Arabic_Setup_v1.3.exe`
+- Size: 1,389,568 bytes
+- SHA-256: `b8d7606437bcae30f9056e2801c5330f6efd0632be8f09d04a7de442af62ae4b`
+- Embedded patch: `installer/delta.bin`, 1,245,869 bytes
+- Patch SHA-256: `be7bb20e8bc53527dffdb74fb613f31c2cf7463d6d7ee6f2e59bc4bdb71e9eb1`
 
 The executable is **not digitally signed**. It is a small native Win32
 application built with GCC/GNU binutils; the build script converts verified
@@ -36,12 +36,12 @@ GUI, and the folder picker. The complete explicit import list is in
 
 The only game files targeted are:
 
-| Asset | Original SHA-256 | Arabic v1.1 SHA-256 |
+| Asset | Original SHA-256 | Arabic v1.3 SHA-256 |
 |---|---|---|
-| resources.assets | d56e041df1f1d97006ca2ca18fbb3afaf98698d0d413c896ba3dd6c326251e6b | 22e8decd0c08c5a8830506f31f163e14964ea90b3dd825a35915598451c421e9 |
+| resources.assets | d56e041df1f1d97006ca2ca18fbb3afaf98698d0d413c896ba3dd6c326251e6b | 2ea96913146abc83a001440cadc18cce8a657ab6410180b5a750512a8ef93143 |
 | sharedassets0.assets | 25146ee1c787c3ee7a6a42af178e8e9aa5fe7c8a1bd04e64d8f6d38390e38bbe | 40ba34a979015266d2293afe207787431e70ab3fb65d381ab17a6e4a9d33294b |
 
-Only matching original assets or recognized prior translation assets are
+Only matching original assets or recognized v1.1, v1.2, v1.2.1 or v1.3 translation assets are
 accepted, including verified backups. Staging and backup files use suffixes
 `.arabic-stage-*.tmp`, `.arabic-previous-*.tmp`, and
 `.arabic-original.bak` beside the selected files. The tool verifies available
@@ -67,9 +67,7 @@ small literal snippets needed for exact reconstruction. It is not a full
 original game asset. Run `python3 tools/verify_release.py --data-only` to parse
 the command streams without executing the installer.
 
-`resource_input.bin` contains only a Windows version-information resource and
-application manifest. Its exact input is reproducible from the textual resource
-generator `tools/generate_resource.py`.
+`resource_input.bin` contains Windows icon, version-information and application manifest resources. Its exact input is reproducible using the included `setup_icon.ico` and generator `tools/generate_resource.py`. The original artwork is not separately distributed.
 
 ## Independent checks
 
@@ -81,21 +79,24 @@ generator `tools/generate_resource.py`.
 5. If running dynamic tests, use a disposable Windows VM or test copy of the
    supported assets, not a player's live game install.
 
+## Scope of v1.3
+
+This release changes the visual-order text of 170 item/equipment/effect
+descriptions only. Logical Arabic text and all other tables are unchanged.
+The font asset, installer artwork and seven icon sizes are identical to
+v1.2.1. The installer allows the exact old v1.2/v1.2.1 resource hash in
+addition to the previous v1.1 hash, and still requires valid original backups.
+
 ## Test record and limitations
 
-- The released v1.1 executable was rebuilt byte-for-byte from this source on
+- The released v1.3 executable was rebuilt byte-for-byte from this source on
   Linux using the documented toolchain.
 - All 3,522 localization records were regenerated and checked, including
   3,520 non-empty strings.
 - The patch regeneration independently reproduced the exact release delta and
   verified both output SHA-256 hashes.
-- The native installer engine was exercised against separate copies of the
-  original assets with mock Win32 file APIs on Linux. Installation and removal
-  restored the expected hashes. Earlier builds also tested mismatch rejection,
-  upgrade and a simulated failed replacement/rollback.
-- The mod author confirmed the v1.1 Windows installer launches on their PC.
-  That is not an independent security scan or a claim of malware-scanner
-  clearance.
+- The native installer engine is tested with mock Win32 file APIs on Linux. The harness exercises clean installation, direct upgrade from v1.1 and v1.2.1, and restoration; all target and original asset hashes are verified. v1.2 and v1.2.1 use identical game-file hashes.
+- Actual Windows GUI and in-game appearance of the new lines have not been tested in this environment. The width budget is an estimate. These checks do not claim malware-scanner or Nexus moderator clearance.
 
 The test-only `installer/test_pe.c` maps the built PE into a local Linux test
 process and supplies mock API functions. It is **not linked into or shipped as
@@ -105,8 +106,8 @@ part of the Windows installer**. For an optional engine test, build
 ```bash
 gcc -O2 installer/test_pe.c -o test_pe
 # Assume ./test-fixture/Wicked Seed_Data contains ONLY copies of matching assets.
-./test_pe ./Wicked_Seed_Arabic_Setup_v1.1.exe "$(pwd)/test-fixture" 0
-./test_pe ./Wicked_Seed_Arabic_Setup_v1.1.exe "$(pwd)/test-fixture" 1
+./test_pe ./Wicked_Seed_Arabic_Setup_v1.3.exe "$(pwd)/test-fixture" 0
+./test_pe ./Wicked_Seed_Arabic_Setup_v1.3.exe "$(pwd)/test-fixture" 1
 ```
 
 The third argument means 0 = install; 1 = restore. An optional fourth argument

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate the exact v1.1 data-only delta from a matching, privately owned game copy.
+"""Regenerate the exact v1.3 data-only delta from a matching, privately owned game copy.
 Never writes to the game directory; original assets are not distributed in this repo.
 """
 from pathlib import Path
@@ -182,7 +182,7 @@ def generate(folder):
     assert len(result)==RELEASE["deltaSize"]
     assert sha(result).lower()==RELEASE["deltaSha256"]
     assert result==(ROOT/"installer/delta.bin").read_bytes()
-    print("Exact v1.1 delta verified:",sha(result).lower())
+    print("Exact v1.3 delta verified:",sha(result).lower())
     return result
 
 if __name__=="__main__":

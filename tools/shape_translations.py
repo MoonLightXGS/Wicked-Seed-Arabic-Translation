@@ -3,7 +3,7 @@
 Uses FriBidi, Pillow, and fontTools. The release builder uses the checked-in
 visual values; shaping dependencies are only necessary when editing/localizing.
 """
-import argparse, csv, re, ctypes, collections
+import argparse, csv, re, ctypes, collections, functools
 from pathlib import Path
 from fontTools.ttLib import TTFont
 from PIL import ImageFont
@@ -61,6 +61,34 @@ def wrap_shape(s, limit=None):
   if current:logical.append(current)
   parts[i]='<br>'.join(shape_line(x) for x in logical)
  return ''.join(parts)
+# Item tooltips: balance short lines to avoid one-word orphan endings, and
+# prefer existing sentence boundaries. Never reorder the logical lines.
+def wrap_item(s, limit=16):
+    def paragraph(part):
+        if ff.getlength(shape_line(part)) <= limit*48:
+            return shape_line(part)
+        words = part.split(' ')
+        @functools.lru_cache(None)
+        def best(i):
+            if i == len(words):
+                return (0, 0, ())
+            options = []
+            for j in range(i+1, len(words)+1):
+                line = ' '.join(words[i:j])
+                visual = shape_line(line)
+                width = ff.getlength(visual)/48
+                if width > limit and j > i+1:
+                    break
+                rest = best(j)
+                # Minimize number of lines first, then balance widths and
+                # discourage separating a preposition from the next phrase.
+                awkward = 6 if words[j-1] in {'من','في','على','إلى','حتى','عند','مع','عن','أو','و'} else 0
+                boundary = -10 if j < len(words) and words[j-1].endswith(('.', '!', '؟', '،')) else 0
+                options.append((1+rest[0], (limit-width)**2+awkward+boundary+rest[1], (visual,)+rest[2]))
+            return min(options)
+        return '<br>'.join(best(0)[2])
+    return ''.join(part if part.lower().startswith('<br') else paragraph(part)
+                   for part in re.split(r'(<br\s*/?>)', s, flags=re.I))
 def token_counts(s):return collections.Counter(re.findall(r'\{\d+[^{}]*\}',s))
 def tags(s):return re.findall(r'<[^>]+>',s)
 def numeric(s):return collections.Counter(re.findall(r'(?<![A-Za-z])\d+(?:[,.:/-]\d+)*',s))
@@ -75,6 +103,34 @@ def wrap_budget(name,key,arabic):
  if name=='challenges' and '_desc' in key:return 36
  return None
 
+# Skills use a narrower panel than general combat descriptions. Keep each
+# logical sentence segment short enough to avoid TMP auto-wrapping visual RTL.
+# These breaks preserve the original Arabic wording exactly.
+SKILL_LINES = {
+    "skill_finality_desc": ["اسحق هدفك بوابل متواصل", "من الهجمات المدمرة."],
+    "skill_focus_desc": ["يزيد ضرر كل هجمات السلاح اللاحقة", "في سلسلة الإجراءات."],
+    "skill_improvisedflash_desc": ["اصنع قنبلة وميض وارمها بسرعة", "نحو جميع الأعداء لتسبب ضرر ترنّح كبيرًا."],
+    "skill_throwstone_desc": ["التقط حجرًا وارمه على عدو واحد", "لتسبب ضرر ترنّح كبيرًا."],
+    "skill_throwingknives_desc": ["ارمِ 3 سكاكين بدائية الصنع على العدو", "لإلحاق ضرر هجومي.", "مكافأة ضرر هائلة ضد الأعداء المترنّحين."],
+    "skill_vengeance_desc": ["ألْغِ ضرر الهجوم التالي وأعد الضرر إلى العدو", "إذا كان الهجوم قريب المدى."],
+}
+
+def render_text(name,key,text):
+    if name=="combat" and key.startswith("skill_") and key.endswith("_desc"):
+        parts=SKILL_LINES.get(key,[text])
+        assert " ".join(parts)==text, ("update skill line breaks",key)
+        visual=[shape_line(part) for part in parts]
+        assert all(ff.getlength(part)<=20*48 for part in visual), ("skill line too wide",key)
+        return "<br>".join(visual)
+    # Item tooltips can be narrower than the skill panel. Always wrap in
+    # logical order first, even for short strings (e.g. the empty coffee cup).
+    # Include item effects and costume descriptions, but preserve the separate
+    # large weapon-unlock paragraphs and acquisition screens.
+    if name == "items" and (key.endswith("_desc") or key in
+                            {"effect_vagabond2", "effect_lastword2", "effect_soldier2"}):
+        return wrap_item(text, 16)
+    return wrap_shape(text,wrap_budget(name,key,text))
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir",type=Path,help="Export regenerated TSVs to a NEW directory; otherwise verify the checked-in visual text")
@@ -86,7 +142,7 @@ def main():
             rows=list(csv.DictReader(stream,delimiter="\t"))
         for row in rows:
             text=row["Arabic"]
-            visual=wrap_shape(text,wrap_budget(f.stem,row["string_key_id"],text))
+            visual=render_text(f.stem,row["string_key_id"],text)
             assert token_counts(text)==token_counts(visual)
             assert numeric(text)==numeric(visual)
             assert not {c for c in visual if ord(c)>127 and ord(c) not in cmap}

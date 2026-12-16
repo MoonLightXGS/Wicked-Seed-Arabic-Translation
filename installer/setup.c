@@ -24,7 +24,7 @@
 #define MOVE_WRITE 8
 #define WM_PROGRESS (WM_APP+1)
 #define WM_FINISHED (WM_APP+2)
-typedef struct {W name[32];U32 origSize,fullSize,testSize;U8 orig[32],full[32],test[32];U32 off,len;} Entry;
+typedef struct {W name[32];U32 origSize,fullSize,testSize;U8 orig[32],full[32],test[32];U32 off,len,previousSize;U8 previousHash[32];} Entry;
 #include "entries.h"
 extern const U8 _binary_delta_bin_start[] __attribute__((visibility("hidden")));
 extern const U8 _binary_delta_bin_end[] __attribute__((visibility("hidden")));
@@ -124,6 +124,7 @@ static int identify(int i){
  if(n==e->origSize&&equalhash(h,e->orig))j->state=1;
  else if(n==e->fullSize&&equalhash(h,e->full))j->state=2;
  else if(n==e->testSize&&equalhash(h,e->test))j->state=3;
+ else if(n==e->previousSize&&equalhash(h,e->previousHash))j->state=4;
  else return 0;
  j->hasBackup=exists(j->backup);
  if(j->hasBackup&&!check(j->backup,e->origSize,e->orig))return 0;
@@ -132,7 +133,7 @@ static int identify(int i){
 }
 static int statecheck(int i){
  Job *j=&jobs[i];const Entry *e=&entries[i];
- if(!check(j->base,j->state==1?e->origSize:j->state==2?e->fullSize:e->testSize,j->state==1?e->orig:j->state==2?e->full:e->test))return 0;
+ if(!check(j->base,j->state==1?e->origSize:j->state==2?e->fullSize:j->state==3?e->testSize:e->previousSize,j->state==1?e->orig:j->state==2?e->full:j->state==3?e->test:e->previousHash))return 0;
  if(exists(j->backup)!=j->hasBackup)return 0;
  return !j->hasBackup||check(j->backup,e->origSize,e->orig);
 }
@@ -245,7 +246,7 @@ void API entry(void){
  mutex=CreateMutexW(NULL,0,L"Local\\WickedSeedArabicSetup_1_1");
  if(!mutex||GetLastError()==183){MessageBoxW(NULL,L"يوجد مثبت آخر قيد التشغيل. أغلقه أولاً.",title,MB_AR|0x30);ExitProcess(1);return;}
  instance=GetModuleHandleW(NULL);OleInitialize(NULL);
- WC cls={0};cls.fn=wndproc;cls.inst=instance;cls.icon=LoadIconW(NULL,(CW)(UP)32512);cls.cursor=LoadCursorW(NULL,(CW)(UP)32512);cls.brush=GetSysColorBrush(15);cls.name=L"WSArabicSetup";
+ WC cls={0};cls.fn=wndproc;cls.inst=instance;cls.icon=LoadIconW(instance,(CW)(UP)101);if(!cls.icon)cls.icon=LoadIconW(NULL,(CW)(UP)32512);cls.cursor=LoadCursorW(NULL,(CW)(UP)32512);cls.brush=GetSysColorBrush(15);cls.name=L"WSArabicSetup";
  if(!RegisterClassW(&cls)){ExitProcess(1);return;}
  cls.fn=licenseProc;cls.name=L"WSArabicLicense";RegisterClassW(&cls);
  RECT r={0,0,620,312};AdjustWindowRectEx(&r,WINDOW_STYLE,0,0);
@@ -255,7 +256,7 @@ void API entry(void){
  font=CreateFontW(-17,0,0,0,400,0,0,0,1,0,0,5,0,L"Segoe UI");
  headerFont=CreateFontW(-27,0,0,0,700,0,0,0,1,0,0,5,0,L"Segoe UI");
  control(EX_RTLREADING,L"STATIC",L"تعريب Wicked Seed",2,20,18,580,37,0,mainwin,headerFont);
- control(EX_RTLREADING,L"STATIC",L"النسخة 1.1 • تعريب غير رسمي • Windows 64-bit",2,20,57,580,27,0,mainwin,font);
+ control(EX_RTLREADING,L"STATIC",L"النسخة 1.3 • تعريب غير رسمي • Windows 64-bit",2,20,57,580,27,0,mainwin,font);
  control(EX_RTLREADING,L"STATIC",L"مجلد اللعبة (يفضّل اختيار المجلد الرئيسي):",2,20,99,580,26,0,mainwin,font);
  pathBox=control(0,L"EDIT",L"",WS_TABSTOP|WS_BORDER|0x80,20,129,460,30,0,mainwin,font);
  btnBrowse=control(EX_RTLREADING,L"BUTTON",L"استعراض...",WS_TABSTOP,490,129,110,30,1,mainwin,font);
