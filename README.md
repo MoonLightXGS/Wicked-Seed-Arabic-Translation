@@ -1,7 +1,7 @@
-# Wicked Seed — Arabic Translation Mod (v1.3 source)
+# Wicked Seed — Arabic Translation Mod (v1.4 source)
 
 Unofficial fan localization of **Wicked Seed**. This repository is a source and
-reproducibility package for the **Windows x64 installer version 1.3** released for
+reproducibility package for the **Windows x64 installer version 1.4** released for
 the Arabic translation mod. It is intended to let users and moderation teams
 inspect and independently rebuild the exact executable.
 
@@ -9,20 +9,24 @@ The localization includes 3,520 non-empty Arabic text entries in six tables
 (3,522 records including two empty entries). It does not include audio dubbing,
 the game itself, or complete original game assets.
 
-## Version 1.3 — Item description wrapping fix
+## Version 1.4 — Tutorial and full text-layout audit
 
-- Reviewed 375 item/gear/costume/effect descriptions and reflowed 170 visual strings to prevent the same right-to-left line-order issue seen in skill descriptions.
-- Includes empty coffee cup, hot coffee, jar of coffee, and other long descriptions. Lines are explicitly broken before shaping and balanced to a conservative 16-em width. Original Arabic wording, names, skill fixes, messages and dialogue are unchanged.
-- Kept the v1.2.1 multi-resolution installer icon and the same supported game version.
-- Direct upgrade from v1.1, v1.2 and v1.2.1 is supported when the verified original backups are intact. No manual restore is needed for these versions.
-- In-game rendering/available panel height still needs visual testing; the separate weapon-unlock paragraphs and acquisition texts are unchanged.
+- Audited all 3,522 localization records in the six existing game tables; 3,520 non-empty entries, two intentionally empty originals.
+- Corrected wrapping in 266 entries across all six tables. Reworded 35 tutorial entries more concisely, retaining game mechanics, numbers and placeholders.
+- Reviewed 33 combat tutorial pages (95 body entries) and introductory UI tutorials. Each ordinary combat tutorial paragraph fits at most two estimated lines; the time tutorial uses three. The original Arabic is shaped per logical line before insertion.
+- Checked 45 keys explicitly containing `daybreak`, including the epilogue's dialogue, objectives, difficulties, completion and challenge texts. Other Daybreak strings in the same tables were included in the general audit.
+- The original game is not included. Actual visual layout requires playtesting on Windows; width and height budgets are estimates. The audit covers the two original assets supplied for this game version, not other game files or a future update.
+- Direct upgrade from v1.1, v1.2, v1.2.1 or v1.3 is supported with intact verified original backups.
+- Retains the v1.3 item fixes, v1.2 skill fixes, and v1.2.1 installer icon.
+
+See [TEXT_LAYOUT_AUDIT.md](TEXT_LAYOUT_AUDIT.md) for the detailed scope.
 
 ## Version 1.2 — Skill description wrapping fix
 
 - Corrected right-to-left line ordering in six long skill descriptions in the combat panel.
 - Reviewed all eleven skill descriptions, preserving their Arabic wording.
 - At the time of v1.2, all other localization entries were unchanged from v1.1.
-- The installer accepts a clean supported installation or v1.1 with verified original backups. Close the game and run the new installer to upgrade; no manual restoration is needed for v1.1.
+- At the time of v1.2, direct upgrade from v1.1 was introduced.
 
 ## Source layout
 
@@ -46,19 +50,19 @@ the game itself, or complete original game assets.
 
 ## Verify and build the released installer
 
-The actual v1.3 installer is an unsigned Windows PE32+ GUI application. This
+The actual v1.4 installer is an unsigned Windows PE32+ GUI application. This
 package contains no precompiled installer or game executables.
 
-Expected SHA-256 of `Wicked_Seed_Arabic_Setup_v1.3.exe` (1,389,568 bytes):
+Expected SHA-256 of `Wicked_Seed_Arabic_Setup_v1.4.exe` (1,388,032 bytes):
 
 ```text
-b8d7606437bcae30f9056e2801c5330f6efd0632be8f09d04a7de442af62ae4b
+23f3ff28b2bfe02ee0ebb172c4fefdfc725a7c1eb3c3faa45a953d75b0830670
 ```
 
 Inspect the local copy of the distributed installer without executing it:
 
 ```bash
-python3 tools/verify_release.py /path/to/Wicked_Seed_Arabic_Setup_v1.3.exe
+python3 tools/verify_release.py /path/to/Wicked_Seed_Arabic_Setup_v1.4.exe
 ```
 
 Build requirements: Linux x86-64, Python 3, GCC with Microsoft x64 ABI support,
@@ -76,7 +80,7 @@ python3 installer/build_standard.py
 python3 tools/verify_release.py
 ```
 
-The output is `Wicked_Seed_Arabic_Setup_v1.3.exe` at the root. The build uses a
+The output is `Wicked_Seed_Arabic_Setup_v1.4.exe` at the root. The build uses a
 recorded release timestamp and recalculates the PE checksum for reproducibility.
 The final printed SHA-256 must match the above. Different compiler or linker
 versions may produce a different binary; a mismatching build is not presented
@@ -97,7 +101,7 @@ metadata and font data, creates copy/literal commands, and verifies the resultin
 patch against the actual release. The exact patch SHA-256 is:
 
 ```text
-be7bb20e8bc53527dffdb74fb613f31c2cf7463d6d7ee6f2e59bc4bdb71e9eb1
+30e32d6d4661accd9df0474b1fb548ca73024d8ea2993abc09ae7ca58168424a
 ```
 
 Optional shaping check (requires Python Pillow, fontTools, and system
@@ -112,7 +116,7 @@ The logical Arabic strings are in the `Arabic` columns. The
 When editing translations, export newly shaped tables into a separate folder
 with `--output-dir`. Edited translations create a **different** patch/release,
 which needs new asset hashes, a new delta, and a new release manifest. The
-strict v1.3 verification scripts intentionally reject changes to the release.
+strict v1.4 verification scripts intentionally reject changes to the release.
 
 ## Runtime behavior
 

@@ -1,9 +1,9 @@
 Hello Nexus Mods team,
 
-Thank you for reviewing my Wicked Seed Arabic translation mod. Version 1.3 fixes right-to-left line order in 170 item descriptions, retains the prior skill-description fix and installer icon, and supports direct upgrade with verified backups.
+Thank you for reviewing my Wicked Seed Arabic translation mod. Version 1.4 corrects text layout across all six localization tables, including tutorial and Daybreak text, and supports direct upgrade with verified backups.
 
 I have published the complete source and reproducible build instructions for
-the actual v1.3 Windows installer here:
+the actual v1.4 Windows installer here:
 https://github.com/MoonLightXGS/Wicked-Seed-Arabic-Translation
 
 The repository includes the installer C source, the exact embedded
@@ -11,8 +11,8 @@ differential patch, the Arabic localization source, file and release hashes,
 the deterministic build script, and a SECURITY_REVIEW.md entry point for
 reviewers.
 
-The v1.3 release SHA-256 is:
-b8d7606437bcae30f9056e2801c5330f6efd0632be8f09d04a7de442af62ae4b
+The v1.4 release SHA-256 is:
+23f3ff28b2bfe02ee0ebb172c4fefdfc725a7c1eb3c3faa45a953d75b0830670
 
 The installer can be rebuilt byte-for-byte from the repository using the
 documented toolchain. It is unsigned, operates offline, checks the original

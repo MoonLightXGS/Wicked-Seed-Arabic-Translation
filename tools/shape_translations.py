@@ -92,16 +92,39 @@ def wrap_item(s, limit=16):
 def token_counts(s):return collections.Counter(re.findall(r'\{\d+[^{}]*\}',s))
 def tags(s):return re.findall(r'<[^>]+>',s)
 def numeric(s):return collections.Counter(re.findall(r'(?<![A-Za-z])\d+(?:[,.:/-]\d+)*',s))
+# Different panels need different widths. These em budgets are based on
+# the supplied screenshots and conservative estimates, not measured Unity
+# RectTransforms. Keep the previously tested dialogue/note budgets.
 def wrap_budget(name,key,arabic):
- if name=='ui' or len(arabic)<72:return None
- if name=='dialogue':
-  if key.startswith('note_') and ('_text_' in key):return 32
-  if key.startswith('text_'):return 49
- if name=='items':return 33
- if name=='bestiary':return 34
- if name=='combat' and ('_desc' in key or '_message' in key):return 38
- if name=='challenges' and '_desc' in key:return 36
- return None
+    if name == 'dialogue':
+        if key.startswith('note_') and '_text_' in key: return 32
+        if key.startswith('text_'): return 49
+        if key.startswith('params_'): return 26
+    if name == 'items':
+        if key.endswith('_obtain'): return 22
+        if key.endswith('_unlockdesc'): return 31
+    if name == 'bestiary' and key.startswith('bestiary_'):
+        return 27
+    if name == 'combat':
+        if key.startswith('tutorial_') and '_desc' in key: return 18
+        if key.startswith('unlock_') and key.endswith('_desc'): return 25
+        if key.startswith('difficulty_') and '_desc' in key: return 26
+        if key.startswith('params_') and key.endswith('_message'): return 24
+    if name == 'challenges':
+        if key.endswith('_desc'): return 26
+        if key.endswith('_unlock'): return 24
+    if name == 'ui':
+        if re.match(r'ui_(combatintro|dream)tutorial\d+_label$',key): return 24
+        if key == 'ui_tutorials_notice': return 27
+        if key in {'ui_health_desc','ui_energy_desc','ui_stamina_desc',
+                   'ui_level_desc','ui_offense_desc','ui_upgrade_bat_effect'}:
+            return 24
+        if key.startswith('ui_randomizer') and key.endswith('_label') and len(arabic)>70: return 28
+        if key.startswith('ui_ellafinal') and key.endswith('_label') and len(arabic)>65: return 28
+        if key.startswith('ui_loadingtip'): return 38
+        if key.endswith(('_desc','_notice','_effect')): return 31
+        if key.endswith('_label') and len(arabic)>75: return 31
+    return None
 
 # Skills use a narrower panel than general combat descriptions. Keep each
 # logical sentence segment short enough to avoid TMP auto-wrapping visual RTL.
@@ -129,7 +152,18 @@ def render_text(name,key,text):
     if name == "items" and (key.endswith("_desc") or key in
                             {"effect_vagabond2", "effect_lastword2", "effect_soldier2"}):
         return wrap_item(text, 16)
-    return wrap_shape(text,wrap_budget(name,key,text))
+    budget=wrap_budget(name,key,text)
+    if budget is not None:
+        # Dialogue and notes already passed player testing. Preserve their
+        # known wrapping unless the old length shortcut left an overwide line.
+        if name == 'dialogue':
+            return wrap_shape(text,budget)
+        result=wrap_item(text,budget)
+        if name=='combat' and key.startswith('tutorial_') and '_desc' in key:
+            max_lines=3 if key=='tutorial_tutorialtime_desc0' else 2
+            assert result.count('<br>')+1 <= max_lines, (key,'too many tutorial lines')
+        return result
+    return wrap_shape(text,None)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

@@ -1,5 +1,5 @@
 #define EXECUTE_RVA 0x2610
-#define ENTRY_RVA 0x3620
+#define ENTRY_RVA 0x36c0
 #define SUCCESS_RVA 0x13a000
 #define RESULT_RVA 0x13a008
 #define MODE_RVA 0x13a014

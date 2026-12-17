@@ -1,69 +1,69 @@
 {
-  "release": "1.3",
-  "installerFilename": "Wicked_Seed_Arabic_Setup_v1.3.exe",
-  "installerSha256": "b8d7606437bcae30f9056e2801c5330f6efd0632be8f09d04a7de442af62ae4b",
-  "installerSize": 1389568,
-  "releaseCoffTimestamp": 1797439969,
-  "releasePeChecksum": 1445095,
-  "deltaSha256": "be7bb20e8bc53527dffdb74fb613f31c2cf7463d6d7ee6f2e59bc4bdb71e9eb1",
-  "deltaSize": 1245869,
+  "release": "1.4",
+  "installerFilename": "Wicked_Seed_Arabic_Setup_v1.4.exe",
+  "installerSha256": "23f3ff28b2bfe02ee0ebb172c4fefdfc725a7c1eb3c3faa45a953d75b0830670",
+  "installerSize": 1388032,
+  "releaseCoffTimestamp": 1797470820,
+  "releasePeChecksum": 1420616,
+  "deltaSha256": "30e32d6d4661accd9df0474b1fb548ca73024d8ea2993abc09ae7ca58168424a",
+  "deltaSize": 1244148,
   "fontSha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
   "files": [
     {
       "file": "resources.assets",
       "originalSize": 181282600,
       "originalSha256": "D56E041DF1F1D97006CA2CA18FBB3AFAF98698D0D413C896BA3DD6C326251E6B",
-      "patchedSize": 181453336,
-      "patchedSha256": "2EA96913146ABC83A001440CADC18CCE8A657AB6410180B5A750512A8EF93143",
+      "patchedSize": 181451608,
+      "patchedSha256": "B9D42ADBB5816F08588362464901463B8BCF94BC37E56ABACF0F2F3ABBE04275",
       "operations": [
         {
           "offset": 0,
           "oldLength": 50160,
           "newLength": 50160,
           "blob": "resources.assets.metadata.bin",
-          "sha256": "BE103C3581726037317BA234E17DABA925800E0B0FEC8FFAC45CBA06D2CB4E40"
+          "sha256": "4269A074C6BF772EC20832168085395A78F3FA904E4B9E4EC640AF3B038CB54A"
         },
         {
           "offset": 104196480,
           "oldLength": 92632,
-          "newLength": 106264,
+          "newLength": 104568,
           "blob": "resources.assets.139.bin",
-          "sha256": "7122E9B717FD534E0BD6D7CD5711C8F408EB2FB0107D548504CCF66BCB31996E"
+          "sha256": "784910CCB21343135C89D68F02D0C78998209439E8AB3399E64852E36518AD1D"
         },
         {
           "offset": 104292408,
           "oldLength": 176120,
-          "newLength": 204128,
+          "newLength": 203912,
           "blob": "resources.assets.141.bin",
-          "sha256": "AE959269F7EFAF4C3CD144E0247F65EDDCE0D620210C0D91E686792311610AFE"
+          "sha256": "0C376FC66833F026810A2248EA0680F86BB60A039006CB9EEF2AA1D5606BE3AA"
         },
         {
           "offset": 104468528,
           "oldLength": 110624,
-          "newLength": 127328,
+          "newLength": 127440,
           "blob": "resources.assets.142.bin",
-          "sha256": "B1839AD8B3FE4D16DF74DE68BD0B4E45372695A7E3C3C464BDA05B8690772987"
+          "sha256": "6A30FE484CF0D0068347B7FCB0BFAD1401E895EF8AC627D03EA5B544457BF832"
         },
         {
           "offset": 104579152,
           "oldLength": 204184,
-          "newLength": 236760,
+          "newLength": 236792,
           "blob": "resources.assets.143.bin",
-          "sha256": "38B3C6D2ADB36E2923DFB2F4CD72B1CBBB582C9DAB10E8878BF96C0B0BA8E504"
+          "sha256": "269F08A5C7FD7E101F3FEFE6B5E17105C61DDD32B4BAB28013CE237FE54D19B7"
         },
         {
           "offset": 104788568,
           "oldLength": 87976,
-          "newLength": 100448,
+          "newLength": 100480,
           "blob": "resources.assets.147.bin",
-          "sha256": "E2195092CDD3A29CE039FED1A681001615A3EEB7660E580C61C929D3A73676F7"
+          "sha256": "A606E54BCE223BEBE89EEB1853F960A54EC2A34EE636B8AEC3F40B21AABBBCB1"
         },
         {
           "offset": 104876544,
           "oldLength": 468144,
-          "newLength": 535472,
+          "newLength": 535480,
           "blob": "resources.assets.148.bin",
-          "sha256": "937FCE337EA821DAB99961EB2E340EF534BB031DC18370B327010281F9D5571E"
+          "sha256": "60FE55425E7310140A55480FDA135E95E32E3811D54A5BAD17CE9C39BDA72AC0"
         },
         {
           "offset": 108913904,
@@ -76,9 +76,11 @@
       "testSize": 181452776,
       "testSha256": "22E8DECD0C08C5A8830506F31F163E14964EA90B3DD825A35915598451C421E9",
       "deltaOffset": 0,
-      "deltaLength": 424090,
+      "deltaLength": 422369,
       "previousSize": 181452792,
-      "previousSha256": "002BB5077DEB3A3BC53670EF0E05599AA82386C9D065DEE711D69AB9666BAE9A"
+      "previousSha256": "002BB5077DEB3A3BC53670EF0E05599AA82386C9D065DEE711D69AB9666BAE9A",
+      "recentSize": 181453336,
+      "recentSha256": "2EA96913146ABC83A001440CADC18CCE8A657AB6410180B5A750512A8EF93143"
     },
     {
       "file": "sharedassets0.assets",
@@ -111,13 +113,15 @@
       ],
       "testSize": 371308680,
       "testSha256": "40BA34A979015266D2293AFE207787431E70AB3FB65D381AB17A6E4A9D33294B",
-      "deltaOffset": 424090,
+      "deltaOffset": 422369,
       "deltaLength": 821779,
       "previousSize": 371308680,
-      "previousSha256": "40BA34A979015266D2293AFE207787431E70AB3FB65D381AB17A6E4A9D33294B"
+      "previousSha256": "40BA34A979015266D2293AFE207787431E70AB3FB65D381AB17A6E4A9D33294B",
+      "recentSize": 371308680,
+      "recentSha256": "40BA34A979015266D2293AFE207787431E70AB3FB65D381AB17A6E4A9D33294B"
     }
   ],
-  "previousRelease": "1.2.1",
-  "previousInstallerSha256": "08571d0c9feb33e0bca7022f87779dc2bacc8af0016e88e0029453b495fba66b",
+  "previousRelease": "1.3",
+  "previousInstallerSha256": "b8d7606437bcae30f9056e2801c5330f6efd0632be8f09d04a7de442af62ae4b",
   "iconSha256": "002a2c2363015d72e818a988cd159f4f5c675c312e90b02bb9141873c62d4004"
 }

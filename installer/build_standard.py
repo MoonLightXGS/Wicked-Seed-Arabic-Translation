@@ -126,10 +126,10 @@ for line in sym.splitlines():
     if len(p)==3 and p[2] in names:header.append(f'#define {p[2].upper()}_RVA 0x{int(p[0],16)-0x140000000:x}')
 assert len(header)==len(names),header
 (P/'symbols.h').write_text('\n'.join(header)+'\n')
-run('objcopy','--strip-all','setup_debug.exe','../Wicked_Seed_Arabic_Setup_v1.3.exe')
+run('objcopy','--strip-all','setup_debug.exe','../Wicked_Seed_Arabic_Setup_v1.4.exe')
 print('Built standard linked executable.')
 
-# Reproduce the public v1.3 file byte for byte. GNU objcopy writes the current
+# Reproduce the public v1.4 file byte for byte. GNU objcopy writes the current
 # time into the PE COFF header. Set the recorded original release timestamp
 # and calculate the standard PE checksum (not a signature).
 import hashlib
